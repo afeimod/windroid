@@ -1,0 +1,1010 @@
+package com.anwindmusic.music
+
+import android.content.ContentUris
+import android.content.Context
+import android.media.MediaMetadataRetriever
+import android.net.Uri
+import android.os.Build
+import android.provider.MediaStore
+import java.io.File
+import androidx.compose.foundation.background
+import androidx.compose.foundation.horizontalScroll
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.ui.graphics.RectangleShape
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.lazy.rememberLazyListState
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.itemsIndexed
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Download
+import androidx.compose.material.icons.filled.DownloadDone
+import androidx.compose.material.icons.filled.Favorite
+import androidx.compose.material.icons.filled.FavoriteBorder
+import androidx.compose.material.icons.filled.PlayArrow
+import androidx.compose.material.icons.filled.Refresh
+import androidx.compose.material3.CircularProgressIndicator
+import androidx.compose.material3.Icon
+import androidx.compose.material3.LinearProgressIndicator
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.focus.FocusRequester
+import androidx.compose.ui.focus.focusProperties
+import androidx.compose.ui.focus.focusRequester
+import androidx.compose.ui.focus.onFocusChanged
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.input.key.Key
+import androidx.compose.ui.input.key.KeyEventType
+import androidx.compose.ui.input.key.key
+import androidx.compose.ui.input.key.onPreviewKeyEvent
+import androidx.compose.ui.input.key.type
+import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import kotlinx.coroutines.delay
+
+/**
+ * 云音乐各页面（v2.17）：
+ * - [SearchPage] 在线搜索（热门关键词 + 结果列表 + 加载更多）
+ * - [LibraryPage] 我喜欢 / 最近播放（播放全部 + 列表）
+ * - [LocalPage] 本地音乐（MediaStore 扫描）
+ * - [DownloadsPage] 下载管理（进度 / 完成 / 失败重试）
+ * - [SongRow] 统一歌曲行（序号/封面/标题歌手/收藏/下载/时长）
+ */
+
+// ==================== 搜索页 ====================
+
+private val HOT_KEYWORDS = listOf("周杰伦", "林俊杰", "陈奕迅", "邓紫棋", "经典粤语", "轻音乐", "抖音热歌", "夏日限定")
+
+@Composable
+fun SearchPage(
+    query: String,
+    onQueryChange: (String) -> Unit,
+    /** v2.24：当前搜索音源（0=酷我 / 1=简音） */
+    searchSource: Int,
+    /** v2.24：切换搜索音源（选择持久化） */
+    onSourceChange: (Int) -> Unit,
+    onSearch: (String) -> Unit,
+    results: List<SongInfo>,
+    searching: Boolean,
+    error: String?,
+    /** v2.24：是否显示“加载更多”（简音源一次返回全部结果，无分页） */
+    canLoadMore: Boolean = true,
+    onLoadMore: () -> Unit,
+    favKeys: Set<String>,
+    currentKey: String?,
+    isPlaying: Boolean,
+    onPlay: (SongInfo) -> Unit,
+    onToggleFav: (SongInfo) -> Unit,
+    onDownload: (SongInfo) -> Unit,
+    // v2.21.4：直接下载该曲歌词（.lrc 存下载目录，无需播放）
+    onDownloadLyric: (SongInfo) -> Unit,
+    downloadOf: (String) -> DownloadItem?
+) {
+    // v1.2：自定义主页背景激活时热门词芯片/列表文字随明暗自适应+光晕
+    val sch = LocalAdaptiveScheme.current
+    // v1.4 TV 焦点修复：搜索后遥控不再卡死 ——
+    // ① 芯片行/首条结果行各持焦点请求器；首行按上键必回芯片行；
+    // ② 首次搜索出结果自动聚焦首行（OK 直接播放）；加载更多不抢焦点
+    val sourceRowFocus = remember { FocusRequester() }
+    val firstRowFocus = remember { FocusRequester() }
+    var firstRowHasFocus by remember { mutableStateOf(false) }
+    var prevResultsCount by remember { mutableStateOf(-1) }
+    LaunchedEffect(searching) {
+        if (TvCompat.isTv && !searching && results.isNotEmpty() && prevResultsCount == 0) {
+            delay(80)
+            runCatching { firstRowFocus.requestFocus() }
+        }
+        prevResultsCount = results.size
+    }
+    Column(Modifier.fillMaxSize()) {
+        // 顶部搜索框
+        McSearchField(
+            query = query,
+            onQueryChange = onQueryChange,
+            onSearch = onSearch,
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(horizontal = 16.dp, vertical = 10.dp)
+        )
+
+        // v2.24：搜索音源切换（酷我 / 简音），选择持久化到设置
+        Row(
+            Modifier
+                .fillMaxWidth().musicSurface().padding(vertical = 4.dp)
+                .padding(horizontal = 8.dp)
+                // v1.4 TV：芯片行可被首行上键直接定位；下键定向到首条结果
+                .focusRequester(sourceRowFocus)
+                .focusProperties { down = firstRowFocus },
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(8.dp)
+        ) {
+            Text(
+                text = "音源",
+                fontSize = 12.sp,
+                color = if (sch.isCustom) sch.textSecondary else Mc.textSecondary,
+                style = TextStyle(shadow = sch.shadow)
+            )
+            listOf(
+                MusicSettings.SEARCH_SOURCE_KUWO to "酷我",
+                MusicSettings.SEARCH_SOURCE_METING to "聚合"
+            ).forEach { (src, label) ->
+                val selected = searchSource == src
+                Box(
+                    Modifier
+                        .clip(RectangleShape)
+                        .background(
+                            when {
+                                selected -> Mc.red
+                                sch.isCustom -> sch.glassField
+                                else -> Mc.hover
+                            }
+                        )
+                        // TV：音源芯片聚焦描边（选中态用白描边避免红底叠红边）
+                        .tvFocus(RectangleShape, accent = if (selected) Color.White else Mc.red)
+                        .clickable { onSourceChange(src) }
+                        .padding(horizontal = 14.dp, vertical = 5.dp)
+                ) {
+                    Text(
+                        text = label,
+                        fontSize = 12.sp,
+                        fontWeight = if (selected) FontWeight.Bold else FontWeight.Normal,
+                        color = when {
+                            selected -> Color.White
+                            sch.isCustom -> sch.textPrimary
+                            else -> Mc.textSecondary
+                        },
+                        style = TextStyle(shadow = sch.shadow)
+                    )
+                }
+            }
+            Text(
+                text = if (searchSource == MusicSettings.SEARCH_SOURCE_METING)
+                    "聚合音源 · 网易云/酷狗直连"
+                else
+                    "默认曲库",
+                fontSize = 10.sp,
+                color = if (sch.isCustom) sch.textSecondary else Mc.textTertiary,
+                style = TextStyle(shadow = sch.shadow),
+                maxLines = 1
+            )
+        }
+
+        if (results.isEmpty()) {
+            // 空态：热门关键词
+            if (!searching && error == null) {
+                Column(Modifier.fillMaxWidth().musicSurface().padding(horizontal = 10.dp, vertical = 7.dp)) {
+                    Text(
+                        text = "热门搜索",
+                        fontSize = 13.sp,
+                        fontWeight = FontWeight.Bold,
+                        color = sch.textPrimary,
+                        style = TextStyle(shadow = sch.shadow)
+                    )
+                    Spacer(Modifier.height(10.dp))
+                    // 两行流式排布的简化版：分行排列
+                    HOT_KEYWORDS.chunked(4).forEach { rowKeywords ->
+                        Row(
+                            Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()).padding(vertical = 4.dp),
+                            horizontalArrangement = Arrangement.spacedBy(8.dp)
+                        ) {
+                            rowKeywords.forEach { kw ->
+                                Box(
+                                    Modifier
+                                        .clip(RectangleShape)
+                                        .musicSurface()
+                                        .tvFocus(RectangleShape)
+                                        .clickable {
+                                            onQueryChange(kw)
+                                            onSearch(kw)
+                                        }
+                                        .padding(horizontal = 12.dp, vertical = 6.dp)
+                                ) {
+                                    // v1.2：芯片更透，文字实心自适应色+光晕保证可读
+                                    Text(
+                                        text = kw,
+                                        fontSize = 12.sp,
+                                        color = if (sch.isCustom) sch.textPrimary else Mc.textSecondary,
+                                        style = TextStyle(shadow = sch.shadow)
+                                    )
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+            if (searching) {
+                Row(
+                    Modifier.fillMaxWidth().padding(top = 20.dp),
+                    horizontalArrangement = Arrangement.Center
+                ) {
+                    CircularProgressIndicator(color = Mc.red, strokeWidth = 2.dp, modifier = Modifier.size(20.dp))
+                }
+            }
+            if (error != null) {
+                Text(
+                    text = error,
+                    fontSize = 12.sp,
+                    color = if (sch.isCustom) sch.textSecondary else Mc.textTertiary,
+                    style = TextStyle(shadow = sch.shadow),
+                    modifier = Modifier.padding(16.dp)
+                )
+            }
+        } else {
+            // 表头（对照图2：# / 标题 / 专辑 / 时长；v1.2 自适应+光晕）
+            Row(
+                Modifier
+                    .fillMaxWidth().musicSurface()
+                    .padding(horizontal = 10.dp, vertical = 4.dp),
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                val headerColor = if (sch.isCustom) sch.textSecondary else Mc.textTertiary
+                Text("#", fontSize = 11.sp, color = headerColor, style = TextStyle(shadow = sch.shadow), modifier = Modifier.width(30.dp))
+                Text("标题", fontSize = 11.sp, color = headerColor, style = TextStyle(shadow = sch.shadow), modifier = Modifier.weight(1f))
+                Box(Modifier.weight(0.32f))
+                Text("时长", fontSize = 11.sp, color = headerColor, style = TextStyle(shadow = sch.shadow), modifier = Modifier.width(46.dp))
+                Spacer(Modifier.width(112.dp)) // 收藏+词+下载按钮空间（v2.21.4 加词芯片）
+            }
+            MusicLazyColumnWithScrollbar(
+                state = rememberLazyListState(),
+                listModifier = Modifier
+                    .fillMaxSize().padding(horizontal = 4.dp).musicListFrame()
+                    // v1.4 TV：首条结果聚焦时按上键直接回音源芯片行
+                    // （修复搜索后无法再点选聚合/酷吾：列表顶部焦点不再卡死；
+                    //   请求失败时返回 false 放行原生几何寻焦，双保险）
+                    .onPreviewKeyEvent { e ->
+                        if (TvCompat.isTv && e.type == KeyEventType.KeyDown &&
+                            e.key == Key.DirectionUp && firstRowHasFocus
+                        ) {
+                            runCatching { sourceRowFocus.requestFocus() }.isSuccess
+                        } else {
+                            false
+                        }
+                    }
+            ) {
+                itemsIndexed(results, key = { i, s -> "${s.key}_$i" }) { index, song ->
+                    SongRow(
+                        index = index + 1,
+                        song = song,
+                        isCurrent = song.key == currentKey,
+                        isPlaying = isPlaying,
+                        isFav = favKeys.contains(song.key),
+                        download = downloadOf(song.key),
+                        onPlay = { onPlay(song) },
+                        onToggleFav = { onToggleFav(song) },
+                        onDownload = { onDownload(song) },
+                        onDownloadLyric = { onDownloadLyric(song) },
+                        // v1.4 TV：首行可被芯片行下键定位/搜索后自动聚焦
+                        modifier = if (index == 0) {
+                            Modifier
+                                .focusRequester(firstRowFocus)
+                                .onFocusChanged { firstRowHasFocus = it.hasFocus }
+                        } else {
+                            Modifier
+                        }
+                    )
+                }
+                // 加载更多（v2.24：简音源无分页时隐藏）
+                if (canLoadMore) {
+                    item(key = "load_more") {
+                        Box(
+                            Modifier
+                                .fillMaxWidth()
+                                .tvFocus(RectangleShape)
+                                .clickable(onClick = onLoadMore)
+                                .padding(vertical = 14.dp),
+                            contentAlignment = Alignment.Center
+                        ) {
+                            if (searching) {
+                                CircularProgressIndicator(color = Mc.red, strokeWidth = 2.dp, modifier = Modifier.size(16.dp))
+                            } else {
+                                Text(
+                                    "加载更多",
+                                    fontSize = 12.sp,
+                                    color = if (sch.isCustom) sch.textSecondary else Mc.textTertiary,
+                                    style = TextStyle(shadow = sch.shadow)
+                                )
+                            }
+                        }
+                    }
+                } else {
+                    item(key = "list_footer") { Spacer(Modifier.height(20.dp)) }
+                }
+            }
+        }
+    }
+}
+
+// ==================== 歌单页（我喜欢 / 最近播放） ====================
+
+@Composable
+fun LibraryPage(
+    title: String,
+    songs: List<SongInfo>,
+    favKeys: Set<String>,
+    currentKey: String?,
+    isPlaying: Boolean,
+    onPlay: (SongInfo) -> Unit,
+    onPlayAll: () -> Unit,
+    onToggleFav: (SongInfo) -> Unit,
+    onDownload: (SongInfo) -> Unit,
+    downloadOf: (String) -> DownloadItem?
+) {
+    Column(Modifier.fillMaxSize()) {
+        PageHeader(
+            title = title,
+            subtitle = "${songs.size} 首",
+            actionText = "播放全部",
+            onAction = onPlayAll
+        )
+        if (songs.isEmpty()) {
+            McEmpty(if (title == "我喜欢") "还没有喜欢的音乐，去搜索页发现好歌吧" else "暂无播放记录")
+        } else {
+            MusicLazyColumnWithScrollbar(state = rememberLazyListState(),
+                listModifier = Modifier.fillMaxSize().padding(horizontal = 4.dp).musicListFrame()) {
+                itemsIndexed(songs, key = { i, s -> "${s.key}_$i" }) { index, song ->
+                    SongRow(
+                        index = index + 1,
+                        song = song,
+                        isCurrent = song.key == currentKey,
+                        isPlaying = isPlaying,
+                        isFav = favKeys.contains(song.key),
+                        download = if (song.isLocal) null else downloadOf(song.key),
+                        onPlay = { onPlay(song) },
+                        onToggleFav = { onToggleFav(song) },
+                        onDownload = if (song.isLocal) null else ({ onDownload(song) })
+                    )
+                }
+                item { Spacer(Modifier.height(20.dp)) }
+            }
+        }
+    }
+}
+
+// ==================== 本地音乐页 ====================
+
+@Composable
+fun LocalPage(
+    songs: List<SongInfo>,
+    scanning: Boolean,
+    onScan: () -> Unit,
+    permissionGranted: Boolean = true,
+    onPickAudio: () -> Unit = {},
+    favKeys: Set<String>,
+    currentKey: String?,
+    isPlaying: Boolean,
+    onPlay: (SongInfo) -> Unit,
+    onPlayAll: () -> Unit,
+    onToggleFav: (SongInfo) -> Unit
+) {
+    Column(Modifier.fillMaxSize()) {
+        PageHeader(
+            title = "本地音乐",
+            subtitle = if (permissionGranted) "${songs.size} 首" else "允许后可扫描本机曲库",
+            actionText = "播放全部",
+            onAction = onPlayAll,
+            secondaryText = if (scanning) null else if (permissionGranted) "扫描" else "允许音乐权限",
+            onSecondary = onScan
+        )
+        Row(Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 4.dp), horizontalArrangement = Arrangement.End) {
+            Text("选择音频文件", modifier = Modifier.clip(RectangleShape).musicSurface().clickable(onClick = onPickAudio).padding(horizontal = 12.dp, vertical = 7.dp), color = Mc.textPrimary, fontSize = 12.sp)
+        }
+        if (!permissionGranted) {
+            McEmpty("本地曲库扫描需要音乐读取权限。点击右上角“允许音乐权限”后再扫描；也可直接选择一个音频文件播放。")
+        } else if (scanning) {
+            Row(
+                Modifier.fillMaxWidth().padding(20.dp),
+                horizontalArrangement = Arrangement.Center
+            ) {
+                CircularProgressIndicator(color = Mc.red, strokeWidth = 2.dp, modifier = Modifier.size(20.dp))
+            }
+        } else if (songs.isEmpty()) {
+            McEmpty("未找到本机音乐，点击右上角「扫描」读取手机曲库，或选择音频文件播放")
+        } else {
+            MusicLazyColumnWithScrollbar(state = rememberLazyListState(),
+                listModifier = Modifier.fillMaxSize().padding(horizontal = 4.dp).musicListFrame()) {
+                itemsIndexed(songs, key = { i, s -> "${s.key}_$i" }) { index, song ->
+                    SongRow(
+                        index = index + 1,
+                        song = song,
+                        isCurrent = song.key == currentKey,
+                        isPlaying = isPlaying,
+                        isFav = favKeys.contains(song.key),
+                        download = null,
+                        onPlay = { onPlay(song) },
+                        onToggleFav = { onToggleFav(song) },
+                        onDownload = null
+                    )
+                }
+                item { Spacer(Modifier.height(20.dp)) }
+            }
+        }
+    }
+}
+
+// ==================== 下载管理页 ====================
+
+@Composable
+fun DownloadsPage(items: List<DownloadItem>, saveDir: String, onRetry: (DownloadItem) -> Unit) {
+    // v1.2：自定义主页背景激活时进度轨道随明暗自适应
+    val sch = LocalAdaptiveScheme.current
+    val progressTrack = if (sch.isCustom) sch.track else Color(0xFFF0F0F2)
+    Column(Modifier.fillMaxSize()) {
+        Column(Modifier.musicSurface().padding(horizontal = 8.dp, vertical = 7.dp)) {
+            Text(
+                text = "下载管理",
+                fontSize = 13.sp,
+                fontWeight = FontWeight.Bold,
+                color = sch.textPrimary,
+                style = TextStyle(shadow = sch.shadow)
+            )
+            Spacer(Modifier.height(4.dp))
+            Text(
+                text = "保存目录：$saveDir",
+                fontSize = 10.sp,
+                color = if (sch.isCustom) sch.textSecondary else Mc.textTertiary,
+                style = TextStyle(shadow = sch.shadow),
+                maxLines = 2
+            )
+        }
+        if (items.isEmpty()) {
+            McEmpty("暂无下载任务，在歌曲行点击下载图标即可离线保存")
+        } else {
+            MusicLazyColumnWithScrollbar(state = rememberLazyListState(),
+                listModifier = Modifier.fillMaxSize().padding(horizontal = 4.dp).musicListFrame()) {
+                itemsIndexed(items, key = { i, it -> "${it.song.key}_$i" }) { _, item ->
+                    Column(
+                        Modifier
+                            .fillMaxWidth()
+                            .padding(horizontal = 16.dp, vertical = 8.dp)
+                    ) {
+                        Row(verticalAlignment = Alignment.CenterVertically) {
+                            AsyncCover(
+                                song = item.song,
+                                modifier = Modifier
+                                    .size(40.dp)
+                                    .clip(RectangleShape)
+                            )
+                            Spacer(Modifier.width(10.dp))
+                            Column(Modifier.weight(1f)) {
+                                EllipsisText(
+                                    text = "${item.song.name} - ${item.song.artist}",
+                                    fontSize = 13,
+                                    color = sch.textPrimary,
+                                    fontWeight = FontWeight.Medium,
+                                    shadow = sch.shadow
+                                )
+                                Spacer(Modifier.height(2.dp))
+                                when {
+                                    item.done -> EllipsisText(
+                                        text = "已完成：${item.file?.name ?: ""}（含歌词 .lrc）",
+                                        fontSize = 10,
+                                        color = if (sch.isCustom) sch.textSecondary else Mc.textTertiary,
+                                        shadow = sch.shadow
+                                    )
+                                    item.failed -> EllipsisText(
+                                        text = "失败：${item.error ?: "未知错误"}",
+                                        fontSize = 10,
+                                        color = Mc.red,
+                                        shadow = sch.shadow
+                                    )
+                                    else -> EllipsisText(
+                                        text = "下载中 ${(item.progress * 100).toInt()}%",
+                                        fontSize = 10,
+                                        color = sch.textSecondary,
+                                        shadow = sch.shadow
+                                    )
+                                }
+                            }
+                            if (item.done) {
+                                Icon(
+                                    Icons.Filled.DownloadDone,
+                                    contentDescription = "完成",
+                                    tint = Mc.red,
+                                    modifier = Modifier.size(18.dp)
+                                )
+                            } else if (item.failed) {
+                                Icon(
+                                    Icons.Filled.Refresh,
+                                    contentDescription = "重试",
+                                    tint = sch.textSecondary,
+                                    modifier = Modifier
+                                        .size(if (TvCompat.isTv) 24.dp else 18.dp)
+                                        .tvFocus(RectangleShape, scaleUp = true)
+                                        .clickable { onRetry(item) }
+                                )
+                            } else {
+                                CircularProgressIndicator(
+                                    color = Mc.red,
+                                    strokeWidth = 2.dp,
+                                    modifier = Modifier.size(16.dp)
+                                )
+                            }
+                        }
+                        if (!item.done && !item.failed) {
+                            LinearProgressIndicator(
+                                progress = { item.progress },
+                                color = Mc.red,
+                                trackColor = progressTrack,
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .padding(top = 6.dp)
+                                    .height(3.dp)
+                                    .clip(RectangleShape)
+                            )
+                        }
+                    }
+                }
+                item { Spacer(Modifier.height(20.dp)) }
+            }
+        }
+    }
+}
+
+// ==================== 页头（对照图2 标题+播放全部） ====================
+
+@Composable
+private fun PageHeader(
+    title: String,
+    subtitle: String,
+    actionText: String,
+    onAction: () -> Unit,
+    secondaryText: String? = null,
+    onSecondary: (() -> Unit)? = null
+) {
+    Column(Modifier.fillMaxWidth().musicSurface().padding(6.dp)) {
+        Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+            Text(title, fontSize = 13.sp, fontWeight = FontWeight.Bold, color = MusicInk)
+            Spacer(Modifier.width(8.dp))
+            Text(subtitle, fontSize = 10.sp, color = Mc.textSecondary)
+        }
+        Row(Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()).padding(top = 4.dp),
+            horizontalArrangement = Arrangement.spacedBy(5.dp)) {
+            androidx.compose.material3.TextButton(onClick = onAction) {
+                Icon(Icons.Filled.PlayArrow, contentDescription = null, tint = MusicInk, modifier = Modifier.size(14.dp))
+                Spacer(Modifier.width(4.dp))
+                Text(actionText, fontSize = 11.sp)
+            }
+            if (secondaryText != null && onSecondary != null) {
+                androidx.compose.material3.TextButton(onClick = onSecondary) {
+                    Icon(Icons.Filled.Refresh, contentDescription = null, tint = MusicInk, modifier = Modifier.size(14.dp))
+                    Spacer(Modifier.width(4.dp))
+                    Text(secondaryText, fontSize = 11.sp)
+                }
+            }
+        }
+    }
+}
+
+// ==================== 歌曲行（对照图2 列表行） ====================
+
+@Composable
+private fun SongRow(
+    index: Int,
+    song: SongInfo,
+    isCurrent: Boolean,
+    isPlaying: Boolean,
+    isFav: Boolean,
+    download: DownloadItem?,
+    onPlay: () -> Unit,
+    onToggleFav: () -> Unit,
+    onDownload: (() -> Unit)?,
+    // v2.21.4：歌词下载动作（词芯片，仅搜索页传入；null = 不显示）
+    onDownloadLyric: (() -> Unit)? = null,
+    // v1.4 TV：外部附加修饰符（首行焦点请求器等）
+    modifier: Modifier = Modifier
+) {
+    // v1.2：整行文字/图标随背景明暗自适应，直接压在背景上的文字加光晕
+    val sch = LocalAdaptiveScheme.current
+    Row(
+        modifier
+            .fillMaxWidth()
+            .height(47.dp)
+            .background(if (isCurrent) Mc.selectedRow else Color.Transparent)
+            // TV：整行聚焦红色描边 —— 遥控上下键在列表中移动的视觉主体
+            .tvFocus(RectangleShape)
+            .clickable(onClick = onPlay)
+            .padding(horizontal = 16.dp),
+        verticalAlignment = Alignment.CenterVertically
+    ) {
+        // 序号 / 均衡器
+        Box(Modifier.width(30.dp), contentAlignment = Alignment.Center) {
+            if (isCurrent && isPlaying) {
+                EqBars()
+            } else {
+                Text(
+                    text = "%02d".format(index),
+                    fontSize = 12.sp,
+                    color = if (isCurrent) Mc.red
+                            else if (sch.isCustom) sch.textSecondary else Mc.textTertiary,
+                    style = TextStyle(shadow = sch.shadow)
+                )
+            }
+        }
+        Spacer(Modifier.width(8.dp))
+        // 封面（自动解析在线网络图 / 本地内嵌封面，无图显示默认封面）
+        AsyncCover(
+            song = song,
+            modifier = Modifier
+                .size(32.dp)
+                .clip(RectangleShape)
+        )
+        Spacer(Modifier.width(12.dp))
+        // 标题 + 歌手
+        Column(Modifier.weight(1f)) {
+            EllipsisText(
+                text = song.name,
+                fontSize = 12,
+                color = if (isCurrent) Mc.red else sch.textPrimary,
+                fontWeight = FontWeight.Medium,
+                shadow = if (isCurrent) null else sch.shadow
+            )
+            Spacer(Modifier.height(2.dp))
+            EllipsisText(
+                text = listOf(song.artist, song.album)
+                    .filter { it.isNotBlank() }
+                    .joinToString(" · ")
+                    .ifBlank { "未知歌手" },
+                fontSize = 11,
+                color = if (sch.isCustom) sch.textSecondary else Mc.textTertiary,
+                shadow = sch.shadow
+            )
+        }
+        // 收藏
+        Icon(
+            imageVector = if (isFav) Icons.Filled.Favorite else Icons.Filled.FavoriteBorder,
+            contentDescription = "喜欢",
+            tint = if (isFav) Mc.red
+                   else if (sch.isCustom) sch.textTertiary else Color(0xFFC9C9CF),
+            modifier = Modifier
+                .size(if (TvCompat.isTv) 22.dp else 15.dp)
+                .tvFocus(RectangleShape, scaleUp = true)
+                .clickable(onClick = onToggleFav)
+        )
+        Spacer(Modifier.width(12.dp))
+        // v2.21.4：歌词下载（词芯片，仅搜索页显示；文字芯片避免新增图标依赖）
+        if (onDownloadLyric != null) {
+            Box(
+                Modifier
+                    .clip(RectangleShape)
+                    // v1.2：芯片随明暗自适应（更透+实心文字）
+                    .musicSurface()
+                    .tvFocus(RectangleShape)
+                    .clickable(onClick = onDownloadLyric)
+                    .padding(horizontal = 7.dp, vertical = 3.dp)
+            ) {
+                Text(
+                    text = "词",
+                    fontSize = 10.sp,
+                    fontWeight = FontWeight.Medium,
+                    color = if (sch.isCustom) sch.textPrimary else Mc.textSecondary,
+                    style = TextStyle(shadow = sch.shadow)
+                )
+            }
+            Spacer(Modifier.width(10.dp))
+        }
+        // 下载（仅在线歌曲）
+        Box(Modifier.size(16.dp)) {
+            when {
+                onDownload == null -> {}
+                download != null && !download.failed && !download.done ->
+                    CircularProgressIndicator(color = Mc.red, strokeWidth = 2.dp, modifier = Modifier.size(14.dp))
+                download?.done == true ->
+                    Icon(Icons.Filled.DownloadDone, contentDescription = "已下载", tint = Mc.red, modifier = Modifier.size(15.dp))
+                else ->
+                    Icon(
+                        Icons.Filled.Download,
+                        contentDescription = "下载",
+                        tint = if (sch.isCustom) sch.textTertiary else Color(0xFFC9C9CF),
+                        modifier = Modifier
+                            .size(if (TvCompat.isTv) 22.dp else 15.dp)
+                            .tvFocus(RectangleShape, scaleUp = true)
+                            .clickable(onClick = onDownload)
+                    )
+            }
+        }
+        Spacer(Modifier.width(12.dp))
+        // 时长
+        Text(
+            text = if (song.durationMs > 0) fmtTime(song.durationMs) else "--:--",
+            fontSize = 11.sp,
+            color = if (sch.isCustom) sch.textSecondary else Mc.textTertiary,
+            style = TextStyle(shadow = sch.shadow),
+            modifier = Modifier.width(44.dp),
+            textAlign = androidx.compose.ui.text.style.TextAlign.Right
+        )
+    }
+}
+
+// ==================== 本地音乐扫描（v2.18：全库 / 指定目录） ====================
+
+private val AUDIO_EXTENSIONS = setOf("mp3", "flac", "wav", "m4a", "ogg", "aac", "opus", "wma", "ape")
+
+/**
+ * 扫描本机音频（IO 线程调用）：
+ * - [MusicSettings.SCAN_DIRS]（v2.25.1 起为默认）：仅遍历指定目录 + 应用下载目录（File 递归，
+ *   依赖“所有文件访问”权限，避免把铃声/语音等无关音频扫进曲库）。
+ *   应用下载目录强制追加、不可被屏蔽（v2.25.1：下载的音乐天然在曲库内）
+ * - [MusicSettings.SCAN_ALL]：MediaStore 全库扫描（is_music != 0，时长 > 30s）
+ * - [downloadedPaths]：App 内下载完成的音频文件（v2.25 修复：搜索下载的音乐
+ *   自动加入本地音乐库）——无论 MediaStore 是否已异步索引、扫描模式为何，
+ *   下载的歌曲都会合并进结果，立即出现在「本地音乐」页
+ */
+fun queryLocalSongs(
+    context: Context,
+    scanMode: Int = MusicSettings.SCAN_DIRS,
+    scanDirs: List<String> = emptyList(),
+    downloadedPaths: List<String> = emptyList()
+): List<SongInfo> {
+    val base = if (scanMode == MusicSettings.SCAN_DIRS) {
+        // v2.25.1：指定目录模式强制追加应用下载目录（去重，scanSpecifiedDirs 内部亦有去重），
+        // 即使用户未选/删除了下载目录，下载的音乐也永不被目录过滤屏蔽
+        val dirs = scanDirs.toMutableList()
+        val dlDir = musicDownloadDir(context).absolutePath
+        if (dlDir.isNotEmpty() && dirs.none { it == dlDir }) dirs.add(dlDir)
+        scanSpecifiedDirs(context, dirs)
+    } else {
+        scanMediaStore(context)
+    }
+    return mergeDownloadedSongs(base, downloadedPaths)
+}
+
+/**
+ * 扫描结果合并 App 记录的已下载音频（v2.25）：
+ * - 跳过已删除/非音频文件；按绝对路径去重（MediaStore/目录扫描已覆盖的不重复加）
+ * - 下载的歌曲排在最前（最新下载在前），其余保持原扫描顺序
+ */
+private fun mergeDownloadedSongs(base: List<SongInfo>, downloadedPaths: List<String>): List<SongInfo> {
+    if (downloadedPaths.isEmpty()) return base
+    val knownPaths = base.mapNotNull { it.localPath }.toHashSet()
+    val extra = mutableListOf<SongInfo>()
+    for (path in downloadedPaths.asReversed()) {
+        val f = File(path)
+        if (!f.isFile) continue
+        if (f.extension.lowercase() !in AUDIO_EXTENSIONS) continue
+        if (!knownPaths.add(path)) continue
+        extra.add(localSongFromFile(f))
+    }
+    if (extra.isEmpty()) return base
+    return extra + base
+}
+
+/**
+ * 由音频文件构造本地歌曲（优先读音频内真实标签：标题/歌手/专辑/时长，
+ * 读取失败回退按文件名推断 "歌手 - 标题"；[mmr] 可传共享实例复用）。
+ */
+private fun localSongFromFile(f: File, mmr: MediaMetadataRetriever? = null): SongInfo {
+    val path = f.absolutePath
+    val meta = runCatching {
+        val own = mmr ?: MediaMetadataRetriever()
+        try {
+            own.setDataSource(path)
+            Triple(
+                own.extractMetadata(MediaMetadataRetriever.METADATA_KEY_TITLE),
+                own.extractMetadata(MediaMetadataRetriever.METADATA_KEY_ARTIST),
+                own.extractMetadata(MediaMetadataRetriever.METADATA_KEY_ALBUM)
+            ) to own.extractMetadata(MediaMetadataRetriever.METADATA_KEY_DURATION)
+        } finally {
+            if (mmr == null) runCatching { own.release() }
+        }
+    }.getOrNull()
+    val fromName = parseNamesFromFileName(f.nameWithoutExtension)
+    val title = meta?.first?.first?.takeIf { !it.isNullOrBlank() } ?: fromName.first
+    val artist = meta?.first?.second?.takeIf { !it.isNullOrBlank() } ?: fromName.second
+    val album = meta?.first?.third?.takeIf { !it.isNullOrBlank() } ?: f.parentFile?.name ?: "未知专辑"
+    val duration = meta?.second?.toLongOrNull() ?: 0L
+    return SongInfo(
+        id = "file_$path",
+        name = title,
+        artist = artist,
+        album = album,
+        durationMs = duration,
+        picUrl = "",
+        source = SongInfo.SOURCE_LOCAL,
+        localUri = Uri.fromFile(f).toString(),
+        localPath = path
+    )
+}
+
+/** MediaStore 全库扫描（读真实标签：标题/歌手/专辑/时长 + 绝对路径供内嵌封面提取） */
+private fun scanMediaStore(context: Context): List<SongInfo> {
+    val list = mutableListOf<SongInfo>()
+    val projection = arrayOf(
+        MediaStore.Audio.Media._ID,
+        MediaStore.Audio.Media.TITLE,
+        MediaStore.Audio.Media.ARTIST,
+        MediaStore.Audio.Media.ALBUM,
+        MediaStore.Audio.Media.DURATION,
+        MediaStore.Audio.Media.DATA
+    )
+    runCatching {
+        context.contentResolver.query(
+            MediaStore.Audio.Media.EXTERNAL_CONTENT_URI,
+            projection,
+            "${MediaStore.Audio.Media.IS_MUSIC} != 0 AND ${MediaStore.Audio.Media.DURATION} > 30000",
+            null,
+            "${MediaStore.Audio.Media.TITLE} ASC"
+        )?.use { c ->
+            val idCol = c.getColumnIndexOrThrow(MediaStore.Audio.Media._ID)
+            val titleCol = c.getColumnIndexOrThrow(MediaStore.Audio.Media.TITLE)
+            val artistCol = c.getColumnIndexOrThrow(MediaStore.Audio.Media.ARTIST)
+            val albumCol = c.getColumnIndexOrThrow(MediaStore.Audio.Media.ALBUM)
+            val durCol = c.getColumnIndexOrThrow(MediaStore.Audio.Media.DURATION)
+            val dataCol = c.getColumnIndexOrThrow(MediaStore.Audio.Media.DATA)
+            while (c.moveToNext()) {
+                val id = c.getLong(idCol)
+                val uri = ContentUris.withAppendedId(MediaStore.Audio.Media.EXTERNAL_CONTENT_URI, id)
+                val path = runCatching { c.getString(dataCol) }.getOrNull()
+                val fileNameTitle = path?.let { p -> File(p).nameWithoutExtension }
+                val name = c.getString(titleCol)?.takeIf { it.isNotBlank() } ?: fileNameTitle ?: "未知标题"
+                list.add(
+                    SongInfo(
+                        id = id.toString(),
+                        name = name,
+                        artist = (c.getString(artistCol) ?: "").ifBlank { "未知歌手" },
+                        album = (c.getString(albumCol) ?: "").ifBlank { "未知专辑" },
+                        durationMs = c.getLong(durCol),
+                        picUrl = "",
+                        source = SongInfo.SOURCE_LOCAL,
+                        localUri = uri.toString(),
+                        localPath = path?.takeIf { it.isNotBlank() }
+                    )
+                )
+            }
+        }
+    }
+    return list
+}
+
+/**
+ * 指定目录扫描（v1.4 权限瘦身）：
+ * - Android 11+：MediaStore DATA 路径前缀过滤查询 —— 只需 READ_MEDIA_AUDIO /
+ *   READ_EXTERNAL_STORAGE 普通媒体权限（系统已索引的音频全部可见），
+ *   彻底摆脱「所有文件访问」（MANAGE_EXTERNAL_STORAGE），手机/电视安全检测不再拦截；
+ * - Android 10 及以下：保持 File 递归遍历（requestLegacyExternalStorage +
+ *   READ_EXTERNAL_STORAGE 下行为与旧版一致）。
+ */
+private fun scanSpecifiedDirs(context: Context, dirs: List<String>): List<SongInfo> =
+    if (Build.VERSION.SDK_INT >= 30) {
+        scanDirsViaMediaStore(context, dirs)
+    } else {
+        scanDirsByFile(dirs)
+    }
+
+/**
+ * Android 11+：MediaStore 路径前缀过滤（DATA LIKE 'dir/%' 天然递归匹配子目录）。
+ * 目录数量上限 50（SQLite 绑定变量安全），按绝对路径去重。
+ */
+private fun scanDirsViaMediaStore(context: Context, dirs: List<String>): List<SongInfo> {
+    val normDirs = dirs.map { it.trimEnd('/') }.filter { it.isNotEmpty() }.distinct().take(50)
+    if (normDirs.isEmpty()) return emptyList()
+    val list = mutableListOf<SongInfo>()
+    val seen = HashSet<String>()
+    val selection = normDirs.joinToString(" OR ") { "${MediaStore.Audio.Media.DATA} LIKE ?" }
+    val args = normDirs.map { "$it/%" }.toTypedArray()
+    val projection = arrayOf(
+        MediaStore.Audio.Media._ID,
+        MediaStore.Audio.Media.TITLE,
+        MediaStore.Audio.Media.ARTIST,
+        MediaStore.Audio.Media.ALBUM,
+        MediaStore.Audio.Media.DURATION,
+        MediaStore.Audio.Media.DATA
+    )
+    runCatching {
+        context.contentResolver.query(
+            MediaStore.Audio.Media.EXTERNAL_CONTENT_URI,
+            projection,
+            selection,
+            args,
+            "${MediaStore.Audio.Media.TITLE} ASC"
+        )?.use { c ->
+            val idCol = c.getColumnIndexOrThrow(MediaStore.Audio.Media._ID)
+            val titleCol = c.getColumnIndexOrThrow(MediaStore.Audio.Media.TITLE)
+            val artistCol = c.getColumnIndexOrThrow(MediaStore.Audio.Media.ARTIST)
+            val albumCol = c.getColumnIndexOrThrow(MediaStore.Audio.Media.ALBUM)
+            val durCol = c.getColumnIndexOrThrow(MediaStore.Audio.Media.DURATION)
+            val dataCol = c.getColumnIndexOrThrow(MediaStore.Audio.Media.DATA)
+            while (c.moveToNext()) {
+                val path = runCatching { c.getString(dataCol) }.getOrNull()
+                    ?.takeIf { it.isNotBlank() } ?: continue
+                if (!seen.add(path)) continue
+                val id = c.getLong(idCol)
+                val uri = ContentUris.withAppendedId(MediaStore.Audio.Media.EXTERNAL_CONTENT_URI, id)
+                val fileNameTitle = File(path).nameWithoutExtension
+                list.add(
+                    SongInfo(
+                        id = id.toString(),
+                        name = c.getString(titleCol)?.takeIf { it.isNotBlank() } ?: fileNameTitle,
+                        artist = (c.getString(artistCol) ?: "").ifBlank { "未知歌手" },
+                        album = (c.getString(albumCol) ?: "").ifBlank { "未知专辑" },
+                        durationMs = c.getLong(durCol),
+                        picUrl = "",
+                        source = SongInfo.SOURCE_LOCAL,
+                        localUri = uri.toString(),
+                        localPath = path
+                    )
+                )
+            }
+        }
+    }
+    return list
+}
+
+/**
+ * Android 10 及以下：递归遍历目录下的音频文件，
+ * 用 MediaMetadataRetriever 读音频内真实标签（标题/歌手/专辑/时长），
+ * 读取失败时回退按文件名推断（"歌手 - 标题.mp3"）。
+ */
+private fun scanDirsByFile(dirs: List<String>): List<SongInfo> {
+    val seen = HashSet<String>()
+    val out = mutableListOf<SongInfo>()
+    val mmr = MediaMetadataRetriever()
+    try {
+        for (dirPath in dirs) {
+            val dir = File(dirPath)
+            if (!dir.isDirectory) continue
+            runCatching {
+                dir.walkTopDown()
+                    .filter { it.isFile && it.extension.lowercase() in AUDIO_EXTENSIONS }
+                    .forEach { f ->
+                        val path = f.absolutePath
+                        if (seen.add(path)) {
+                            // 优先读音频内真实标签；失败回退文件名解析
+                            out.add(localSongFromFile(f, mmr))
+                        }
+                    }
+            }
+        }
+    } finally {
+        runCatching { mmr.release() }
+    }
+    return out
+}
+
+/** 从文件名推断 歌手/标题：“歌手 - 标题.mp3” 优先拆分，否则标题=文件名 */
+private fun parseNamesFromFileName(base: String): Pair<String, String> {
+    // v2.20：先去掉开头的曲目序号（"01." / "01_" / "01 - "），避免序号被误认为歌手
+    val cleaned = base
+        .replace(Regex("^\\d{1,4}\\s*[._]\\s*"), "")
+        .replace(Regex("^\\d{1,4}\\s+-\\s+"), "")
+        .trim()
+    // 优先标准分隔："歌手 - 歌名"（含全角/长划变体）
+    for (sep in listOf(" - ", " – ", " — ")) {
+        val dash = cleaned.indexOf(sep)
+        if (dash > 0) {
+            val artist = cleaned.substring(0, dash).trim().ifBlank { "未知歌手" }
+            val title = cleaned.substring(dash + sep.length).trim().ifBlank { cleaned }
+            return title to artist
+        }
+    }
+    // v2.20：兼容无空格连字符 "歌手-歌名"（中文文件名常见）
+    val hyphen = cleaned.indexOf('-')
+    if (hyphen > 0) {
+        val artist = cleaned.substring(0, hyphen).trim()
+        val title = cleaned.substring(hyphen + 1).trim()
+        if (artist.isNotEmpty() && title.isNotEmpty() && artist.length <= 30) {
+            return title to artist
+        }
+    }
+    return cleaned to "未知歌手"
+}

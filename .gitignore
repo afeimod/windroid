@@ -1,0 +1,22 @@
+# Machine-specific Android/Gradle files
+.gradle/
+.kotlin/
+**/build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+captures/
+.externalNativeBuild/
+.cxx/
+node_modules/
+test-results/
+playwright-report/
+
+# Signing material must remain outside version control
+*.jks
+*.keystore
+keystore.properties
+
+# Keep the checked-in official Gradle wrapper
+!gradle/wrapper/gradle-wrapper.jar

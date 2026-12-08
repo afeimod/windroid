@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#245edb">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; frame-src 'none'">
+  <title>winoid · Windows XP</title>
+  <link rel="icon" href="assets/branding/winoid-icon.png">
+  <link rel="stylesheet" href="shell.css">
+  <link rel="stylesheet" href="apps.css">
+  <link rel="stylesheet" href="assets/vendor/xp-controls.css">
+  <link rel="stylesheet" href="theme-overrides.css">
+  <link rel="stylesheet" href="xp-features.css">
+  <link rel="stylesheet" href="desktop-services.css">
+  <link rel="stylesheet" href="phone-apps.css">
+  <link rel="stylesheet" href="camera-app.css">
+  <link rel="stylesheet" href="wordpad.css">
+  <script src="legacy-storage-migration.js" defer></script>
+  <script src="shell.js" defer></script>
+  <link rel="stylesheet" href="desktop-controls.css">
+  <script src="desktop-controls.js" defer></script>
+  <script src="browser-host.js" defer></script>
+  <link rel="stylesheet" href="desktop-scrollbars.css">
+  <script src="desktop-scrollbars.js" defer></script>
+  <link rel="stylesheet" href="file-previews.css">
+  <script src="file-previews.js" defer></script>
+  <script src="apps.js" defer></script>
+  <script src="xp-features.js" defer></script>
+  <script src="desktop-services.js" defer></script>
+  <link rel="stylesheet" href="desktop-picker.css">
+  <script src="desktop-picker.js" defer></script>
+  <script src="phone-apps.js" defer></script>
+  <script src="camera-app.js" defer></script>
+  <script src="wordpad.js" defer></script>
+  <link rel="stylesheet" href="image-app.css">
+  <script src="image-app.js" defer></script>
+  <link rel="stylesheet" href="media-app.css">
+  <script src="media-app.js" defer></script>
+  <link rel="stylesheet" href="background-app.css">
+  <script src="background-app.js" defer></script>
+  <link rel="stylesheet" href="music-app.css">
+  <script src="music-app.js" defer></script>
+  <script src="desktop-permissions.js" defer></script>
+  <link rel="stylesheet" href="launch-feedback.css">
+  <script src="launch-feedback.js" defer></script>
+  <link rel="stylesheet" href="minesweeper-game.css">
+  <link rel="stylesheet" href="card-games.css">
+  <link rel="stylesheet" href="pinball-game.css">
+  <link rel="stylesheet" href="games-catalog.css">
+  <script src="minesweeper-model.js" defer></script>
+  <script src="minesweeper-game.js" defer></script>
+  <script src="card-game-models.js" defer></script>
+  <script src="card-games.js" defer></script>
+  <script src="assets/sysgame/pinball/game-data.js" defer></script>
+  <script src="pinball-game.js" defer></script>
+  <script src="games-catalog.js" defer></script>
+</head>
+<body>
+  <main id="screen" aria-label="Windows XP 桌面">
+    <div id="desktop" tabindex="0" aria-label="桌面"></div>
+    <div id="selection-box" hidden></div>
+    <div id="windows"></div>
+    <aside id="start-menu" hidden aria-label="开始菜单"></aside>
+    <div id="programs-menu" class="xp-popup" hidden></div>
+    <div id="context-menu" class="xp-popup" hidden role="menu"></div>
+    <div id="tray-popup" class="xp-popup" hidden></div>
+    <div id="notification" hidden role="status"></div>
+    <footer id="taskbar">
+      <button id="start-button" aria-label="开始"><img src="assets/icons/windows-flag.png" alt=""><span>开始</span></button>
+      <div id="quick-launch" aria-label="快速启动"></div>
+      <div id="task-buttons" role="tablist" aria-label="任务栏"></div>
+      <div id="system-tray">
+        <button id="input-mode" class="tray-button" title="鼠标设置"><img src="assets/icons/mouse.png" alt=""></button>
+        <button id="language-button" class="tray-button language-indicator" title="切换语言">中</button>
+        <button id="volume-button" class="tray-button" title="音量"><img src="assets/icons/volume.png" alt=""></button>
+        <button id="clock-button" class="tray-button clock" title="日期和时间"></button>
+      </div>
+    </footer>
+    <img id="virtual-cursor" src="assets/cursors/xp-white-arrow.png" alt="" hidden>
+    <div id="session-overlay" hidden></div>
+  </main>
+</body>
+</html>

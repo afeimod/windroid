@@ -1,0 +1,14 @@
+AnWind Music launcher icon provenance
+
+Source project: /root/AnWindMusic-main
+Source license: MIT, Copyright (c) 2026 AnWind; see /root/AnWindMusic-main/LICENSE.
+Android launcher declaration: app/src/main/AndroidManifest.xml uses @mipmap/ic_launcher and @mipmap/ic_launcher_round.
+Adaptive icon definition: app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml combines @drawable/ic_launcher_background and @drawable/ic_launcher_foreground; the corresponding round definition is ic_launcher_round.xml.
+Exported source file: app/src/main/res/mipmap-xxxhdpi/ic_launcher.png (the original project's already-composited launcher raster).
+Export method: copied the PNG bytes directly without resizing, re-encoding, or changing transparency. This avoids recomposing Android adaptive layers and preserves the exact original launcher appearance.
+Destination: /root/windroid/app/src/main/assets/www/assets/icons/anwindmusic.png
+Dimensions/format: 192 x 192 pixels, PNG, RGBA, non-interlaced.
+Source SHA-256: 2fb7b842da60d410243bc5a4b6c7dd7cc3bd24149f91a25dd2cd14934503745c
+Destination SHA-256: 2fb7b842da60d410243bc5a4b6c7dd7cc3bd24149f91a25dd2cd14934503745c
+
+The AnWind name and icon remain attributed to AnWind / the AnWindMusic project and are provided under the source project's MIT license; see the license file above for the full notice and terms.

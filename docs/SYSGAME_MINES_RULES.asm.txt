@@ -1,0 +1,263 @@
+Source: sysGame/扫雷.exe
+SHA-256: 504177279992377c3c2c435c9340b9529e8060d1f09966defb5bf425aacfae20
+Machine: x86; ImageBase: 0x01000000
+These bounded rule blocks are actual disassembly, not recovered C/C++ source.
+Only the listed rule interpretations are asserted; this is not a complete game decompilation.
+
+; Custom field bounds: height 9..24, width 9..30; mines 10..min(999,(height-1)*(width-1))
+; VA 0x010015ed..0x0100163e (exclusive)
+010015ed  push     0x18
+010015ef  push     9
+010015f1  push     0x8d
+010015f6  push     esi
+010015f7  call     0x1003df6
+010015fc  push     0x1e
+010015fe  push     9
+01001600  push     0x8e
+01001605  push     esi
+01001606  mov      dword ptr [0x10056a8], eax
+0100160b  call     0x1003df6
+01001610  mov      ecx, dword ptr [0x10056a8]
+01001616  mov      dword ptr [0x10056ac], eax
+0100161b  dec      eax
+0100161c  dec      ecx
+0100161d  imul     eax, ecx
+01001620  mov      ecx, 0x3e7
+01001625  cmp      eax, ecx
+01001627  jle      0x100162b
+01001629  mov      eax, ecx
+0100162b  push     eax
+0100162c  push     0xa
+0100162e  push     0x8f
+01001633  push     esi
+01001634  call     0x1003df6
+01001639  mov      dword ptr [0x10056a4], eax
+
+; GetDlgItemInt clamp helper: arguments hwnd, controlId, lower, upper
+; VA 0x01003df6..0x01003e21 (exclusive)
+01003df6  push     ebp
+01003df7  mov      ebp, esp
+01003df9  push     0
+01003dfb  lea      eax, [ebp + 0xc]
+01003dfe  push     eax
+01003dff  push     dword ptr [ebp + 0xc]
+01003e02  push     dword ptr [ebp + 8]
+01003e05  call     dword ptr [0x10010c8]
+01003e0b  cmp      eax, dword ptr [ebp + 0x10]
+01003e0e  jge      0x1003e15
+01003e10  mov      eax, dword ptr [ebp + 0x10]
+01003e13  jmp      0x1003e1d
+01003e15  cmp      eax, dword ptr [ebp + 0x14]
+01003e18  jle      0x1003e1d
+01003e1a  mov      eax, dword ptr [ebp + 0x14]
+01003e1d  pop      ebp
+01003e1e  ret      0x10
+
+; New board: random row/column, retry occupied locations, set mine bit 0x80
+; VA 0x0100367a..0x0100374f (exclusive)
+0100367a  mov      eax, dword ptr [0x10056ac]
+0100367f  mov      ecx, dword ptr [0x10056a8]
+01003685  push     ebx
+01003686  push     esi
+01003687  push     edi
+01003688  xor      edi, edi
+0100368a  cmp      eax, dword ptr [0x1005334]
+01003690  mov      dword ptr [0x1005164], edi
+01003696  jne      0x10036a4
+01003698  cmp      ecx, dword ptr [0x1005338]
+0100369e  jne      0x10036a4
+010036a0  push     4
+010036a2  jmp      0x10036a6
+010036a4  push     6
+010036a6  pop      ebx
+010036a7  mov      dword ptr [0x1005334], eax
+010036ac  mov      dword ptr [0x1005338], ecx
+010036b2  call     0x1002ed5
+010036b7  mov      eax, dword ptr [0x10056a4]
+010036bc  mov      dword ptr [0x1005160], edi
+010036c2  mov      dword ptr [0x1005330], eax
+010036c7  push     dword ptr [0x1005334]
+010036cd  call     0x1003940
+010036d2  push     dword ptr [0x1005338]
+010036d8  mov      esi, eax
+010036da  inc      esi
+010036db  call     0x1003940
+010036e0  inc      eax
+010036e1  mov      ecx, eax
+010036e3  shl      ecx, 5
+010036e6  test     byte ptr [ecx + esi + 0x1005340], 0x80
+010036ee  jne      0x10036c7
+010036f0  shl      eax, 5
+010036f3  lea      eax, [eax + esi + 0x1005340]
+010036fa  or       byte ptr [eax], 0x80
+010036fd  dec      dword ptr [0x1005330]
+01003703  jne      0x10036c7
+01003705  mov      ecx, dword ptr [0x1005338]
+0100370b  imul     ecx, dword ptr [0x1005334]
+01003712  mov      eax, dword ptr [0x10056a4]
+01003717  sub      ecx, eax
+01003719  push     edi
+0100371a  mov      dword ptr [0x100579c], edi
+01003720  mov      dword ptr [0x1005330], eax
+01003725  mov      dword ptr [0x1005194], eax
+0100372a  mov      dword ptr [0x10057a4], edi
+01003730  mov      dword ptr [0x10057a0], ecx
+01003736  mov      dword ptr [0x1005000], 1
+01003740  call     0x100346a
+01003745  push     ebx
+01003746  call     0x1001950
+0100374b  pop      edi
+0100374c  pop      esi
+0100374d  pop      ebx
+0100374e  ret      
+
+; Reveal: first mine is moved to first eligible non-mine; later mine loses
+; VA 0x01003512..0x010035b7 (exclusive)
+01003512  mov      eax, dword ptr [esp + 8]
+01003516  push     ebx
+01003517  push     ebp
+01003518  push     esi
+01003519  mov      esi, dword ptr [esp + 0x10]
+0100351d  mov      ecx, eax
+0100351f  shl      ecx, 5
+01003522  lea      edx, [ecx + esi + 0x1005340]
+01003529  test     byte ptr [edx], 0x80
+0100352c  push     edi
+0100352d  je       0x1003595
+0100352f  cmp      dword ptr [0x10057a4], 0
+01003536  jne      0x1003588
+01003538  mov      ebp, dword ptr [0x1005338]
+0100353e  xor      eax, eax
+01003540  inc      eax
+01003541  cmp      ebp, eax
+01003543  jle      0x10035b0
+01003545  mov      ebx, dword ptr [0x1005334]
+0100354b  mov      edi, 0x1005360
+01003550  xor      ecx, ecx
+01003552  inc      ecx
+01003553  cmp      ebx, ecx
+01003555  jle      0x1003562
+01003557  test     byte ptr [edi + ecx], 0x80
+0100355b  je       0x100356c
+0100355d  inc      ecx
+0100355e  cmp      ecx, ebx
+01003560  jl       0x1003557
+01003562  inc      eax
+01003563  add      edi, 0x20
+01003566  cmp      eax, ebp
+01003568  jl       0x1003550
+0100356a  jmp      0x10035b0
+0100356c  push     dword ptr [esp + 0x18]
+01003570  shl      eax, 5
+01003573  lea      eax, [eax + ecx + 0x1005340]
+0100357a  mov      byte ptr [edx], 0xf
+0100357d  or       byte ptr [eax], 0x80
+01003580  push     esi
+01003581  call     0x1003084
+01003586  jmp      0x10035b0
+01003588  push     0x4c
+0100358a  push     eax
+0100358b  push     esi
+0100358c  call     0x1002eab
+01003591  push     0
+01003593  jmp      0x10035ab
+01003595  push     eax
+01003596  push     esi
+01003597  call     0x1003084
+0100359c  mov      eax, dword ptr [0x10057a4]
+010035a1  cmp      eax, dword ptr [0x10057a0]
+010035a7  jne      0x10035b0
+010035a9  push     1
+010035ab  call     0x100347c
+010035b0  pop      edi
+010035b1  pop      esi
+010035b2  pop      ebp
+010035b3  pop      ebx
+010035b4  ret      8
+
+; Win/loss: argument 1 wins, argument 0 loses; sound argument 2 wins, 3 loses
+; VA 0x0100347c..0x01003512 (exclusive)
+0100347c  and      dword ptr [0x1005164], 0
+01003483  push     esi
+01003484  mov      esi, dword ptr [esp + 8]
+01003488  xor      eax, eax
+0100348a  test     esi, esi
+0100348c  setne    al
+0100348f  inc      eax
+01003490  inc      eax
+01003491  push     eax
+01003492  mov      dword ptr [0x1005160], eax
+01003497  call     0x1002913
+0100349c  xor      eax, eax
+0100349e  test     esi, esi
+010034a0  setne    al
+010034a3  lea      eax, [eax*4 + 0xa]
+010034aa  push     eax
+010034ab  call     0x1002f80
+010034b0  test     esi, esi
+010034b2  je       0x10034c5
+010034b4  mov      eax, dword ptr [0x1005194]
+010034b9  test     eax, eax
+010034bb  je       0x10034c5
+010034bd  neg      eax
+010034bf  push     eax
+010034c0  call     0x100346a
+010034c5  mov      eax, esi
+010034c7  neg      eax
+010034c9  sbb      eax, eax
+010034cb  add      eax, 3
+010034ce  push     eax
+010034cf  call     0x10038ed
+010034d4  test     esi, esi
+010034d6  mov      dword ptr [0x1005000], 0x10
+010034e0  pop      esi
+010034e1  je       0x100350f
+010034e3  mov      ax, word ptr [0x10056a0]
+010034e9  cmp      ax, 3
+010034ed  je       0x100350f
+010034ef  mov      ecx, dword ptr [0x100579c]
+010034f5  movzx    eax, ax
+010034f8  lea      eax, [eax*4 + 0x10056cc]
+010034ff  cmp      ecx, dword ptr [eax]
+01003501  jge      0x100350f
+01003503  mov      dword ptr [eax], ecx
+01003505  call     0x1001b81
+0100350a  call     0x1001baa
+0100350f  ret      4
+
+; Timer: initial/periodic ticking uses sound argument 1
+; VA 0x01002fe0..0x01003008 (exclusive)
+01002fe0  cmp      dword ptr [0x1005164], 0
+01002fe7  je       0x1003007
+01002fe9  cmp      dword ptr [0x100579c], 0x3e7
+01002ff3  jge      0x1003007
+01002ff5  inc      dword ptr [0x100579c]
+01002ffb  call     0x10028b5
+01003000  push     1
+01003002  call     0x10038ed
+01003007  ret      
+
+; Sound routing: argument 1 -> WAV 432, argument 2 -> WAV 433, argument 3 -> WAV 434
+; VA 0x010038ed..0x01003940 (exclusive)
+010038ed  cmp      dword ptr [0x10056b8], 3
+010038f4  jne      0x100393d
+010038f6  mov      eax, dword ptr [esp + 4]
+010038fa  dec      eax
+010038fb  je       0x1003927
+010038fd  dec      eax
+010038fe  je       0x1003915
+01003900  dec      eax
+01003901  jne      0x100393d
+01003903  push     0x40005
+01003908  push     dword ptr [0x1005b30]
+0100390e  push     0x1b2
+01003913  jmp      0x1003937
+01003915  push     0x40005
+0100391a  push     dword ptr [0x1005b30]
+01003920  push     0x1b1
+01003925  jmp      0x1003937
+01003927  push     0x40005
+0100392c  push     dword ptr [0x1005b30]
+01003932  push     0x1b0
+01003937  call     dword ptr [0x1001168]
+0100393d  ret      4

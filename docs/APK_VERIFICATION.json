@@ -1,0 +1,59 @@
+{
+  "version": "1.0.7",
+  "versionCode": 8,
+  "bytes": 47139220,
+  "sha256": "119e6d3da4b2650bfb49474bdf5a94ae3ae10f4977949c1c8c9525faeda9f858",
+  "assetsExactMatches": 186,
+  "assetSourceRecordsVerified": 70,
+  "apkSignatureScheme": "v2",
+  "certificateSha256": "8f56c0cde13b671a96d799f209fd0349965bed9269257c3df02de5526c26b378",
+  "lint": {
+    "Error": 0,
+    "Fatal": 0,
+    "Warning": 169,
+    "Hint": 30
+  },
+  "androidUnitTests": {
+    "passed": 11,
+    "failures": 0,
+    "errors": 0,
+    "mouseProtocolModelTests": 4,
+    "startupPermissionPolicyTests": 3,
+    "imeLayoutTests": 0,
+    "skipped": 0
+  },
+  "playwright": {
+    "fullSuitePassed": 79,
+    "fullSuiteRunThisVersion": true,
+    "cameraBridgeTests": 5,
+    "desktopControlsAndPermissionsTests": 7
+  },
+  "renderedLanguageMenuVerified": true,
+  "imeLayoutPolicy": "fixed desktop window; consume IME inset in music subtree without applying keyboard-height padding; activity adjustNothing",
+  "musicPlaybackPolicy": "desktop playback without Android notification or foreground service; minimize keeps playback; X stops and releases engine; legacy service/notification cleaned up",
+  "musicForegroundServicePermissionsRemoved": true,
+  "cameraSessionPolicy": "TextureView without background drawable; failed attach cleans session and can reconnect; await attach before start; stale_session retry once; reject late callbacks",
+  "desktopControls": [
+    "select",
+    "color",
+    "date",
+    "time",
+    "datetime-local",
+    "month",
+    "week"
+  ],
+  "permissionsPolicy": "first trusted desktop launch requests camera, microphone, audio, contacts, calendar and location; version-specific storage follows; phone/SMS/notifications/default dialer stay on demand; attempted state persists",
+  "androidCameraDeviceTested": false,
+  "androidMusicNotificationDeviceTested": false,
+  "androidMusicCloseDeviceTested": false,
+  "androidImeDeviceTested": false,
+  "androidNativeInputDeviceTested": false,
+  "deviceTested": false,
+  "apk": "/root/windroid/releases/WinDroid-1.0.7-debug.apk",
+  "androidStartupPermissionsDeviceTested": false,
+  "androidInstrumentationApkBuilt": true,
+  "androidInstrumentationExecuted": false,
+  "cameraDiagnostics": "per-camera characteristics errors skipped and logged; initialization, preview and device errors logged",
+  "cameraPreviewConstructorCheck": "framework instrumentation compiled, not executed; shared production factory creates and lays out preview twice",
+  "cameraPersistentFailureAutoRetryUnchanged": true
+}

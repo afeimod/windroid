@@ -1,0 +1,665 @@
+[
+  {
+    "source": "Pinball (三维弹球)/Pinball/PINBALL.EXE",
+    "bytes": 275968,
+    "sha256": "d9819fa95c86c01e27fdb42308138d16cc77378a5c8fdd279def0ab6c2265c7e",
+    "menus": [
+      {
+        "id": "MENU_1",
+        "language": 2052,
+        "version": 0,
+        "items": [
+          {
+            "label": "游戏(&G)",
+            "id": null,
+            "flags": 16,
+            "items": [
+              {
+                "label": "开局(&N)\tF2",
+                "id": 101,
+                "flags": 0
+              },
+              {
+                "label": "发射球(&L)",
+                "id": 401,
+                "flags": 0
+              },
+              {
+                "label": "暂停/继续游戏(&P)\tF3",
+                "id": 402,
+                "flags": 0
+              },
+              {
+                "label": "",
+                "id": 0,
+                "flags": 0
+              },
+              {
+                "label": "高分(&H)...",
+                "id": 103,
+                "flags": 0
+              },
+              {
+                "label": "演示(&D)",
+                "id": 404,
+                "flags": 0
+              },
+              {
+                "label": "退出(&X)",
+                "id": 105,
+                "flags": 128
+              }
+            ]
+          },
+          {
+            "label": "选项(&O)",
+            "id": null,
+            "flags": 16,
+            "items": [
+              {
+                "label": "全屏显示(&F)\tF4",
+                "id": 403,
+                "flags": 0
+              },
+              {
+                "label": "选定桌面(&T)",
+                "id": 405,
+                "flags": 0
+              },
+              {
+                "label": "选定玩家(&P)",
+                "id": null,
+                "flags": 16,
+                "items": [
+                  {
+                    "label": "1 个玩家(&1)",
+                    "id": 408,
+                    "flags": 0
+                  },
+                  {
+                    "label": "2 个玩家(&2)",
+                    "id": 409,
+                    "flags": 0
+                  },
+                  {
+                    "label": "3 个玩家(&3)",
+                    "id": 410,
+                    "flags": 0
+                  },
+                  {
+                    "label": "4 个玩家(&4)",
+                    "id": 411,
+                    "flags": 128
+                  }
+                ]
+              },
+              {
+                "label": "",
+                "id": 0,
+                "flags": 0
+              },
+              {
+                "label": "声音(&S)",
+                "id": 201,
+                "flags": 0
+              },
+              {
+                "label": "音乐(&M)",
+                "id": 202,
+                "flags": 0
+              },
+              {
+                "label": "",
+                "id": 0,
+                "flags": 0
+              },
+              {
+                "label": "玩家控制(&L)...\tF8",
+                "id": 406,
+                "flags": 128
+              }
+            ]
+          },
+          {
+            "label": "帮助(&H)",
+            "id": null,
+            "flags": 144,
+            "items": [
+              {
+                "label": "帮助主题(&H)\tF1",
+                "id": 301,
+                "flags": 0
+              },
+              {
+                "label": "",
+                "id": 0,
+                "flags": 0
+              },
+              {
+                "label": "关于弹球(&A)",
+                "id": 102,
+                "flags": 128
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source": "cards.dll",
+    "bytes": 359936,
+    "sha256": "e00e640feb64897a3e7dcdc5b029aa9ec69b9f4bbcaa1b7b00d93344622d0551",
+    "menus": []
+  },
+  {
+    "source": "扫雷.exe",
+    "bytes": 119808,
+    "sha256": "504177279992377c3c2c435c9340b9529e8060d1f09966defb5bf425aacfae20",
+    "menus": [
+      {
+        "id": 500,
+        "language": 2052,
+        "version": 0,
+        "items": [
+          {
+            "label": "游戏(&G)",
+            "id": null,
+            "flags": 16,
+            "items": [
+              {
+                "label": "开局(&N)\tF2",
+                "id": 510,
+                "flags": 0
+              },
+              {
+                "label": "",
+                "id": 0,
+                "flags": 0
+              },
+              {
+                "label": "初级(&B)",
+                "id": 521,
+                "flags": 0
+              },
+              {
+                "label": "中级(&I)",
+                "id": 522,
+                "flags": 0
+              },
+              {
+                "label": "高级(&E)",
+                "id": 523,
+                "flags": 0
+              },
+              {
+                "label": "自定义(&C)...",
+                "id": 524,
+                "flags": 0
+              },
+              {
+                "label": "",
+                "id": 0,
+                "flags": 0
+              },
+              {
+                "label": "标记(?)(&M)",
+                "id": 527,
+                "flags": 0
+              },
+              {
+                "label": "颜色(&L)",
+                "id": 529,
+                "flags": 0
+              },
+              {
+                "label": "声音(&S)",
+                "id": 526,
+                "flags": 0
+              },
+              {
+                "label": "",
+                "id": 0,
+                "flags": 0
+              },
+              {
+                "label": "扫雷英雄榜(&T)...",
+                "id": 528,
+                "flags": 0
+              },
+              {
+                "label": "",
+                "id": 0,
+                "flags": 0
+              },
+              {
+                "label": "退出(&X)",
+                "id": 512,
+                "flags": 128
+              }
+            ]
+          },
+          {
+            "label": "帮助(&H)",
+            "id": null,
+            "flags": 144,
+            "items": [
+              {
+                "label": "目录(&C)\tF1",
+                "id": 590,
+                "flags": 0
+              },
+              {
+                "label": "查找帮助主题(&S)...",
+                "id": 591,
+                "flags": 0
+              },
+              {
+                "label": "使用帮助(&H)",
+                "id": 592,
+                "flags": 0
+              },
+              {
+                "label": "",
+                "id": 0,
+                "flags": 0
+              },
+              {
+                "label": "关于扫雷(&A)...",
+                "id": 593,
+                "flags": 128
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source": "空当接龙.exe",
+    "bytes": 55296,
+    "sha256": "3e1b0347a4e34722fd3e35999d73b948c8cb02883f3c3ec7efd7c45acc129b2e",
+    "menus": [
+      {
+        "id": "FREEMENU",
+        "language": 2052,
+        "version": 0,
+        "items": [
+          {
+            "label": "游戏(&G)",
+            "id": null,
+            "flags": 16,
+            "items": [
+              {
+                "label": "开局(&N)\tF2",
+                "id": 102,
+                "flags": 0
+              },
+              {
+                "label": "选局(&S)\tF3",
+                "id": 103,
+                "flags": 0
+              },
+              {
+                "label": "重玩(&R)",
+                "id": 107,
+                "flags": 1
+              },
+              {
+                "label": "",
+                "id": 0,
+                "flags": 0
+              },
+              {
+                "label": "战况(&T)...\tF4",
+                "id": 105,
+                "flags": 0
+              },
+              {
+                "label": "选项(&O)...\tF5",
+                "id": 109,
+                "flags": 0
+              },
+              {
+                "label": "",
+                "id": 0,
+                "flags": 0
+              },
+              {
+                "label": "撤销(&U)\tF10",
+                "id": 115,
+                "flags": 1
+              },
+              {
+                "label": "",
+                "id": 0,
+                "flags": 0
+              },
+              {
+                "label": "退出(&X)",
+                "id": 108,
+                "flags": 128
+              }
+            ]
+          },
+          {
+            "label": "帮助(&H)",
+            "id": null,
+            "flags": 144,
+            "items": [
+              {
+                "label": "目录(&C)\t F1",
+                "id": 106,
+                "flags": 0
+              },
+              {
+                "label": "查找帮助主题(&S)...",
+                "id": 110,
+                "flags": 0
+              },
+              {
+                "label": "如何使用帮助(&H)",
+                "id": 111,
+                "flags": 0
+              },
+              {
+                "label": "",
+                "id": 0,
+                "flags": 0
+              },
+              {
+                "label": "关于空当接龙(&A)...",
+                "id": 101,
+                "flags": 128
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source": "红心大战.exe",
+    "bytes": 126976,
+    "sha256": "d2ba6ab4ff76e79017443e7ce7af22159a13c146cc0ac0425856624a8591bd0a",
+    "menus": [
+      {
+        "id": "HEARTSMENU",
+        "language": 2052,
+        "version": 0,
+        "items": [
+          {
+            "label": "游戏(&G)",
+            "id": null,
+            "flags": 16,
+            "items": [
+              {
+                "label": "选项(&O)...\tF7",
+                "id": 128,
+                "flags": 0
+              },
+              {
+                "label": "声音(&S)\tF8",
+                "id": 124,
+                "flags": 0
+              },
+              {
+                "label": "得分(&C)...\tF9",
+                "id": 125,
+                "flags": 0
+              },
+              {
+                "label": "",
+                "id": 0,
+                "flags": 0
+              },
+              {
+                "label": "退出(&X)",
+                "id": 103,
+                "flags": 128
+              }
+            ]
+          },
+          {
+            "label": "帮助(&H)",
+            "id": null,
+            "flags": 144,
+            "items": [
+              {
+                "label": "帮助主题(&H)",
+                "id": 106,
+                "flags": 0
+              },
+              {
+                "label": "",
+                "id": 0,
+                "flags": 0
+              },
+              {
+                "label": "名言(&Q)...",
+                "id": 127,
+                "flags": 0
+              },
+              {
+                "label": "关于红心大战(&A)",
+                "id": 101,
+                "flags": 128
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source": "纸牌.exe",
+    "bytes": 56832,
+    "sha256": "72674bd05ea25476ede71953778f04c72d15e8ed98d97ef6d0fc6858bc714b7f",
+    "menus": [
+      {
+        "id": 1,
+        "language": 2052,
+        "version": 0,
+        "items": [
+          {
+            "label": "游戏(&G)",
+            "id": null,
+            "flags": 16,
+            "items": [
+              {
+                "label": "发牌(&D)\t F2",
+                "id": 1000,
+                "flags": 0
+              },
+              {
+                "label": "",
+                "id": 0,
+                "flags": 0
+              },
+              {
+                "label": "撤销(&U)",
+                "id": 1001,
+                "flags": 0
+              },
+              {
+                "label": "背面图案(&C)...",
+                "id": 1002,
+                "flags": 0
+              },
+              {
+                "label": "选项(&O)...",
+                "id": 1003,
+                "flags": 0
+              },
+              {
+                "label": "",
+                "id": 0,
+                "flags": 0
+              },
+              {
+                "label": "退出(&X)",
+                "id": 1004,
+                "flags": 128
+              }
+            ]
+          },
+          {
+            "label": "帮助(&H)",
+            "id": null,
+            "flags": 144,
+            "items": [
+              {
+                "label": "目录(&C)\t F1",
+                "id": 65506,
+                "flags": 0
+              },
+              {
+                "label": "查找帮助主题(&S)...",
+                "id": 65507,
+                "flags": 0
+              },
+              {
+                "label": "如何使用帮助(&H)",
+                "id": 65508,
+                "flags": 0
+              },
+              {
+                "label": "",
+                "id": 0,
+                "flags": 0
+              },
+              {
+                "label": "关于纸牌(&A)",
+                "id": 2000,
+                "flags": 128
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source": "蜘蛛纸牌.exe",
+    "bytes": 537088,
+    "sha256": "930b91fd55fabdbae2ddfb4b6b284b0e1f59c83cd7886fd9b7ae98023f31d6fc",
+    "menus": [
+      {
+        "id": 101,
+        "language": 2052,
+        "version": 0,
+        "items": [
+          {
+            "label": "游戏(&G)",
+            "id": null,
+            "flags": 16,
+            "items": [
+              {
+                "label": "开局(&N)\tF2",
+                "id": 40005,
+                "flags": 0
+              },
+              {
+                "label": "重新开局(&R)",
+                "id": 40006,
+                "flags": 1
+              },
+              {
+                "label": "",
+                "id": 0,
+                "flags": 0
+              },
+              {
+                "label": "撤销(&U)\tCtrl+Z",
+                "id": 40010,
+                "flags": 1
+              },
+              {
+                "label": "新一轮发牌(&D)\tD",
+                "id": 40007,
+                "flags": 1
+              },
+              {
+                "label": "显示可行的操作(&M)\tM",
+                "id": 40013,
+                "flags": 1
+              },
+              {
+                "label": "",
+                "id": 0,
+                "flags": 0
+              },
+              {
+                "label": "难易级别(&I)...\tF3",
+                "id": 40017,
+                "flags": 0
+              },
+              {
+                "label": "战况(&T)...\tF4",
+                "id": 40014,
+                "flags": 0
+              },
+              {
+                "label": "选项(&P)...\tF5",
+                "id": 40015,
+                "flags": 0
+              },
+              {
+                "label": "",
+                "id": 0,
+                "flags": 0
+              },
+              {
+                "label": "保存本次游戏(&S)\tCtrl+S",
+                "id": 40011,
+                "flags": 1
+              },
+              {
+                "label": "打开上次保存的游戏(&O)\tCtrl+O",
+                "id": 40012,
+                "flags": 0
+              },
+              {
+                "label": "",
+                "id": 0,
+                "flags": 0
+              },
+              {
+                "label": "退出(&X)",
+                "id": 40004,
+                "flags": 128
+              }
+            ]
+          },
+          {
+            "label": "发牌(&D)",
+            "id": 40016,
+            "flags": 1
+          },
+          {
+            "label": "帮助(&H)",
+            "id": null,
+            "flags": 144,
+            "items": [
+              {
+                "label": "目录(&C)\tF1",
+                "id": 40003,
+                "flags": 0
+              },
+              {
+                "label": "",
+                "id": 0,
+                "flags": 0
+              },
+              {
+                "label": "关于蜘蛛(&A)...",
+                "id": 40002,
+                "flags": 128
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

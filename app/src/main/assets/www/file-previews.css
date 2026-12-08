@@ -1,0 +1,13 @@
+/* Media thumbnails share the existing Explorer file controls and selection behavior. */
+.file-preview-slot{position:relative;display:inline-flex;align-items:center;justify-content:center;flex:none;width:76px;height:62px;overflow:hidden;vertical-align:middle;box-sizing:border-box;pointer-events:none}
+.file-preview-slot>img{display:block;width:32px;height:32px;margin:0;object-fit:contain;pointer-events:none}
+.file-preview-slot.ready{border:1px solid #aca899;background:#fff;box-shadow:1px 1px 0 #ddd}
+.file-preview-slot.ready>img{width:100%;height:100%;object-fit:contain}
+.file-preview-badge{display:none;position:absolute;right:1px;bottom:1px;padding:0 3px;border:1px solid #fff;background:#164591;color:#fff;font:11px/15px Tahoma,Arial,sans-serif;text-shadow:none}
+.file-preview-slot.ready>.file-preview-badge{display:block}
+.app-view-details .file-preview-slot{width:16px;height:16px;margin-left:4px;border:0;box-shadow:none;background:transparent}
+.app-view-details .file-preview-slot>img.app-file-icon{width:16px;height:16px;margin:0}
+.app-view-details .file-preview-badge{display:none!important}
+.ds-file.has-file-preview{min-height:118px}
+.app-picker-file>.file-preview-slot,.desktop-picker-file>.file-preview-slot,.app-image-item>.file-preview-slot,.app-search-result>.file-preview-slot{width:64px;height:48px;flex:none}
+.app-image-item>.file-preview-slot{white-space:normal}

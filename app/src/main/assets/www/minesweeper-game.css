@@ -1,0 +1,54 @@
+/* Original XP bitmap strips, nearest-neighbor scaled with the live square size. */
+.sysgame-minesweeper .app-mine-cell,
+.sysgame-minesweeper .app-mine-cell.open,
+.sysgame-minesweeper .app-mine-cell:hover:not(.open),
+.sysgame-minesweeper .app-mine-cell[data-number]{
+  border:0!important;color:transparent!important;font-size:0!important;
+  background-color:#c0c0c0;
+  background-image:url('assets/sysgame/minesweeper/2-410-2052.png');
+  background-repeat:no-repeat;background-size:100% 1600%;
+  background-position:0 calc(var(--tile-frame,0) * 100% / 15);
+  image-rendering:pixelated;
+}
+.sysgame-minesweeper .app-mine-cell:active:not(.open){filter:brightness(.93)}
+.sysgame-minesweeper .app-mine-cell:focus-visible{outline:2px dotted #000;outline-offset:-3px;z-index:1}
+.xp-app.sysgame-minesweeper .app-mine-face{
+  width:32px;height:32px;min-height:32px;border:0;padding:0;font-size:0;color:transparent;
+  background-image:url('assets/sysgame/minesweeper/2-430-2052.png');
+  background-size:100% 500%;background-position:0 100%;image-rendering:pixelated;
+}
+.sysgame-minesweeper .app-mine-face[data-face="0"]{background-position:0 0}
+.sysgame-minesweeper .app-mine-face[data-face="1"]{background-position:0 25%}
+.sysgame-minesweeper .app-mine-face[data-face="2"]{background-position:0 50%}
+.sysgame-minesweeper .app-mine-face[data-face="3"]{background-position:0 75%}
+.sysgame-minesweeper .sysgame-digits{
+  display:flex;flex:none;min-width:43px;width:43px;height:27px;padding:1px;border:1px inset #eee;gap:0;background:#000;letter-spacing:0;
+}
+.sysgame-minesweeper .mine-digit{
+  display:block;width:13px;height:23px;flex:none;font-size:0;color:transparent;
+  background-image:url('assets/sysgame/minesweeper/2-420-2052.png');
+  background-size:100% 1200%;background-position:0 calc(var(--digit-frame,11) * 100% / 11);image-rendering:pixelated;
+}
+.mine-custom{gap:10px;padding:16px}
+.mine-custom-row{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.mine-custom-row input{width:100px}
+.mine-custom-range{font-size:11px;margin:0;color:#333}
+/* The original window has only the menu, counter/face panel and minefield. */
+.sysgame-minesweeper .app-mine-panel{margin-bottom:8px}
+.sysgame-minesweeper .mine-announcement{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+.sysgame-minesweeper.mine-monochrome .app-mine-cell,
+.sysgame-minesweeper.mine-monochrome .app-mine-cell.open,
+.sysgame-minesweeper.mine-monochrome .app-mine-cell:hover:not(.open),
+.sysgame-minesweeper.mine-monochrome .app-mine-cell[data-number]{background-image:url('assets/sysgame/minesweeper/2-411-2052.png')}
+.xp-app.sysgame-minesweeper.mine-monochrome .app-mine-face{background-image:url('assets/sysgame/minesweeper/2-431-2052.png')}
+.sysgame-minesweeper.mine-monochrome .mine-digit{background-image:url('assets/sysgame/minesweeper/2-421-2052.png')}
+.mine-best-times{padding:16px;gap:18px}
+.mine-best-table{display:flex;flex-direction:column;gap:14px}
+.mine-best-row{display:grid;grid-template-columns:55px 70px minmax(0,1fr);gap:8px;align-items:center}
+.mine-best-name{overflow-wrap:anywhere}
+.mine-record{padding:14px;gap:10px}
+.mine-record p{margin:0}
+.mine-help{padding:12px;gap:10px;overflow:auto}
+.mine-help h3{font-size:12px;margin:12px 0 5px}
+.mine-help p{line-height:1.6;margin:0 0 10px}
+.mine-help input{flex:none}

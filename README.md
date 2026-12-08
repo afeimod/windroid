@@ -1,1 +1,93 @@
-# windroid
+# winoid — Android 上的 Windows XP 风格桌面
+
+> 本项目是运行于 Android 的离线桌面体验，重现 Windows XP Luna 的视觉风格与常见桌面交互；**不是微软原版 Windows，也不是 Windows 虚拟机，不能运行 `.exe` 或 Win32 程序。** 部分系统能力由 Android 原生入口提供，具体范围见下文。
+
+默认界面为简体中文，可从任务栏语言按钮切换 English。桌面采用经典 Bliss 云朵壁纸、XP 图标、开始菜单、任务栏、窗口控件与复古光标素材。
+
+## 预览
+
+| Bliss 桌面 | XP 开始菜单 | 多窗口与系统设置 |
+|---|---|---|
+| ![简体中文桌面](docs/screenshots/desktop-zh.png) | ![XP 开始菜单](docs/screenshots/start-menu-zh.png) | ![桌面窗口](docs/screenshots/windows-zh.png) |
+
+| 原版扫雷贴图 | 原始牌面纸牌重制 | 太空军校生球台重制 |
+|---|---|---|
+| ![扫雷](docs/screenshots/games-minesweeper.png) | ![纸牌](docs/screenshots/games-solitaire.png) | ![弹球](docs/screenshots/games-pinball.png) |
+
+[六款游戏目录预览](docs/screenshots/games-catalog.png)
+
+## 已实现功能
+
+- **开机画面**：采用归档的 XP SP2 开机位图，保留原旗帜与 Windows XP 字标，添加本地进度动画、启动音和淡出；来源、哈希及复现方式见 [开机资源记录](docs/XP_BOOT_ASSETS.md)。
+- **桌面与窗口**：XP 风格 Bliss 壁纸和图标、开始菜单、所有程序菜单、快速启动、系统托盘时钟/日历、虚拟音量与语言菜单；多窗口置顶、切换、最小化、最大化/还原、拖动、缩放、层叠和任务栏切换。打开桌面快捷方式时有图标启动反馈；应用启动期间显示鼠标忙碌转圈，覆盖桌面虚拟光标及浏览器/音乐的原生覆盖光标。
+- **鼠标与触控**：桌面框选、图标拖放、右键上下文菜单；默认直接触摸使用双指轻点打开右键菜单，单指长按不触发右键。可切换直接触控和触控板模式；触控板模式以桌面唯一指针状态机支持轻点/双击、双指轻点右键、双指滚动、按住至少 600 毫秒后移动拖动，快速第二次触点移动不会直接进入拖动，静止长按不发送鼠标按下或激活按钮；弹球球台和发射控制区域是明确例外，按住立即进入持续按压，让挡板保持动作，松开或取消即释放；标题栏和八方向边框长按后移动即可拖动、松手结束。蓝色外边框也能启动缩放；窗口右键“改变大小”直接固定右下角跟随指针，单击/触控板抬手确认、Esc/右键取消，不显示尺寸输入框。每次拖动固定输入通道和手势标识；原生触点结束时兜底释放，并拒绝结束后迟到的按下。收尾记录实际 DOM 指针编号与捕获目标，漏掉原生 UP 时仍结束桌面拖动；浏览器内容区不再吞掉不属于自己的松开事件。桌面控件在系统支持并通过检测时使用完整的原生鼠标按钮事件；不支持时回退到桌面事件以保留点击和拖动。所有桌面滚动区域有可拖动、可点轨道的滚动条。浏览器内容区的真实触点也交给同一桌面逻辑，悬浮球与控制面板共用持久设置；边缘图像按实际像素方向校正，原生覆盖区仅镜像桌面指针。所有模式均不再把单指或鼠标按住转换成右键；窗口边缘和标题栏拖动使用对应 XP 功能光标。
+- **内置应用**：资源管理器和本地虚拟文件系统、记事本、计算器、画图、扫雷、控制面板/显示设置、运行、命令提示符、搜索、帮助/关于、XP 风格本地网页门户和 XP 风格专用视频播放器。扫雷默认最大化铺满桌面，可手动还原、拖动缩放，棋盘随窗口可用空间缩放并保持正方格；高级难度在小窗口中可滚动访问全部格子。Android 上输入 HTTP(S) 地址后，网页显示在 XP 桌面 LinBrowser 窗口的内容区域内，支持多标签、前进/后退、书签和历史；网页使用受限 Android WebView，不提供 IE/Trident/ActiveX 兼容性。
+- **经典游戏**：开始菜单 → 所有程序 → 游戏，包含扫雷、纸牌、空当接龙、红心大战、蜘蛛纸牌和三维弹球。扫雷使用原版格子、数字与表情贴图，支持难度、自定义雷区、问号、展开周围、计时与最佳纪录。纸牌支持抽一/三张、拖牌、撤销和归位；空当接龙使用原版 1–32000 号发牌算法；蜘蛛支持 1/2/4 花色及整组归位；红心大战支持换牌、跟花色、三位 AI、射月和百点结算。弹球使用原始 DAT 球台、美术、音效与地面碰撞数据，提供三球、双挡板、蓄力、得分及暂停；多层坡道、原版完整任务/军衔和精确原版计分尚未复刻。二进制提取、反汇编证据和实现范围见[游戏分析记录](docs/SYSGAME_ANALYSIS.md)。
+- **本地文件**：文件夹、文本及图像保存在应用沙盒中的虚拟 C: 盘；支持复制、剪切、粘贴、拖放、重命名、回收站还原、桌面文件选择窗导入与保存导出。Android 安装版本的 **D:** 可在授予“所有文件访问”后直接管理手机共享存储，提供目录浏览、打开、新建文件夹、复制/剪切/粘贴、重命名与确认删除；未授权可明确选择应用文件夹；图片浏览器提供共享存储授权入口。常见音频、视频、图片和文本按格式优先交给桌面内应用，无法识别的格式显示桌面打开方式。Android/data、Android/obb 和其他应用私有目录仍受系统限制。C: 文件列表显示本地照片与视频缩略图；D: 目录支持原生照片缩略图、视频画面、有内嵌封面的音频和 PDF 首页。可见项目按需加载，缓存有容量限制；无法解码时保留文件图标，双击仍打开原文件。清除应用数据会移除此虚拟文件系统。
+- **参考浏览器**：将 AnwindWeb 参考快照的 Compose 浏览器嵌入 XP LinBrowser 窗口内容槽，沿用原项目的 LinBrowser 名称及原始启动图标，保留多标签、导航、主页、UA、书签/历史、下载、文件选择、资源发现、手机输入法和手柄等模块；后退、前进固定在地址栏左侧，按当前标签真实历史启用/禁用；窄窗口将地址输入框换到第二行，标签栏统一置于窗口顶部。设置齿轮在 LinBrowser 窗口内部打开五类 Internet 选项：常规、内容、隐私与安全、兼容与 3D、工具，支持确定/取消/应用与草稿保留。主页、搜索引擎、UA/浏览模式、JavaScript、图片、DOM 存储、弹窗、媒体自动播放、文字缩放/编码、Cookie/第三方 Cookie、历史、混合内容及相机/麦克风/定位请求均接入实际偏好和浏览器行为。提供独立选择的历史/缓存/Cookie/网站存储清理，并保留 XP 桌面存储。工具页收纳标签、书签、历史、会话内下载任务、Flash、背景与资源工具。网页右键按页面、链接、图片、文字/编辑器及音视频提供导航、打开/另存、复制/剪切/粘贴、查找、源码和媒体控制；在可读取范围内尊重站点右键接管，跨来源 iframe 按平台命中信息降级。网页有相应方向溢出时，鼠标靠近右侧/下侧才显示对应 XP 滚动条，支持滑块拖动、轨道翻页和箭头步进。原生工具栏、设置和弹窗使用浏览器自身主题，外观设置保留经典/XP/Windows 7/10/11、深浅模式与强调色的独立选择；滚动条颜色同步自身主题，不修改桌面。菜单、弹窗与视频 custom view 仍随 XP 外层窗口裁剪。Ruffle 0.4.1 的官方运行资源已纳入，保留网页及本地 SWF 播放入口，并附带上游许可与来源记录。源码纳入不等于所有能力已通过真机验收，具体记录见 [移植记录](docs/XP_FEATURE_AUDIT.md)。
+- **音乐与媒体**：将 `/root/AnWindMusic-main` 的 AnWind Music 1.4.3 音乐源码嵌入同一 Activity 的 XP 窗口，保留本地音频库、搜索源、播放队列、歌词、收藏/歌单、设置和下载。播放器内部恢复自身 Material 与自适应主题，保留各设置分区、原生滑动条和参数持久化；XP 样式用于外层桌面窗口。桌面歌词可在音乐设置开启，支持字号、当前行颜色、非当前歌词颜色和背景不透明度。双行模式固定成对显示：先高亮左上行，再在原位置高亮右下行，两行播完后切换下一对；多行模式按设置显示最多 15 行。当前行高亮并可启用桌面 KTV 进度，非高亮歌词及 KTV 未填充部分均使用所选颜色；桌面歌词不显示“播放中”等状态文案。拖动按实际桌面缩放换算并记忆位置，拖动期间使用合成变换，可拖到屏幕最底部并覆盖桌面任务栏。音乐设置中开启“锁定桌面歌词（点击穿透）”后，歌词保留显示，点击交给下方窗口；关闭该设置可重新拖动。最小化播放器后继续显示，关闭播放器时清理。桌面新增 AnWind 音乐入口，桌面、程序菜单和窗口使用原项目未经重编码的启动图标。音乐原生输入允许所属拖动在窗口外抬起，使用有效的 Android 指针编号，并在失焦、隐藏或布局失效时取消按压。音乐只在桌面内播放，不创建 Android 状态栏通知；点 X 停止并释放播放器，最小化保留当前播放。图片直接浏览授权存储；专用视频播放器在 Android 安装版使用 Android 平台 MediaPlayer、TextureView 和原生文件描述符播放视频，支持多选播放列表、播放/暂停/停止、定位、上下项、循环/随机/续播、A-B 循环、睡眠定时、外挂字幕（以当前控制器支持为准）、比例/亮度/音量/速度、全屏和后台音频选项；不把授权存储中的视频转成 WebView base64。最小化或切到后台时按设置暂停视频或尝试保留音频，解码失败显示实际错误；可播放格式取决于 Android 版本、设备厂商 codec、文件容器和内部编码、DRM 与文件完整性，不能承诺所有格式。MX Player Pro 2.12.6 只作为功能参考，没有移植其实现或资源。具体范围、未实现项及验证边界见 [视频播放器说明](docs/VIDEO_PLAYER.md) 和 [MX 功能参考](docs/MX_PLAYER_FUNCTIONAL_REFERENCE.md)。显示属性支持选择图片或静音循环视频背景，并保存私有副本。在线音源可用性、编解码和设备播放生命周期仍需真机验收，详见 [音乐移植记录](docs/ANWIND_MUSIC_PORT.md)。
+- **Android 系统入口与网络边界**：XP 桌面的主 WebView 仅加载 APK 内资源并阻断网络。同一 Activity 内的 ComposeView 与远程 WebView 提供浏览器，远程网页没有桌面 JS bridge 或 SAF 文档树接口。摄像头/麦克风/定位须经 HTTPS 网站来源提示及 Android 权限授权，网页上传经 XP 桌面文件选择窗进行。
+- **全桌面输入**：常驻悬浮球与手柄独立于浏览器窗口；键盘入口显式调用手机输入法，聚焦输入框不自动弹出，不渲染自制虚拟键盘；输入路由到当前桌面或前台浏览器，隐藏/关闭浏览器不移除输入层。透明输入层仅命中实际控件区域。悬浮球菜单按实际可用宽高分栏，以真实测量高度定位并限制在屏内；菜单外层与按钮间隙透明，移除整块灰色底板、外框及阴影；圆形按钮和短标签各有独立不透明底色，确保在网页或壁纸上清晰；横屏浏览器菜单的两栏独立滚动，以留白分隔、不画竖线；动作使用圆形图标按钮和单行短标签，按压时轻微缩放，避免按钮向下拉长，完整名称和开关状态保留在无障碍描述中。
+- **虚拟手柄布局**：经典与简单预设默认只包含按键、摇杆或十字键，鼠标触控板由用户手动添加；删除触控板、删除最后一个元素或清空整个布局后，重新显示和重启均保留保存结果。编辑后立即关闭设置也会完成已经提交的配置写入；手动保存的触控板和自定义布局继续保留。
+- **系统游戏模式识别**：应用默认声明为 Android 游戏类别，并提供旧版游戏标记，供系统游戏模式或厂商游戏空间识别。具体是否自动加入、是否启用游戏加速由设备系统决定。
+- **显示与方向**：显示属性提供 75%–150% 全局 UI 缩放和独立的 85%–140% 字体缩放，保存后同步桌面窗口、控件、浏览器、音乐及全局手柄界面；可选择自动横屏、反向横屏、竖屏或跟随设备方向。相机根据传感器和当前显示方向分别处理取景与 JPEG 方向，180° 翻转也会更新取景变换。浏览器主页采用紧凑字号和控件；默认站点、自定义站点与添加按钮根据窗口实际可用宽度自动换行，窄窗和矮窗仍可纵向滚动访问全部快捷方式。远程网页保留各自网页及标签缩放。
+- **设置**：新增 XP 分类/经典控制面板和 28 个目录项，包含鼠标、键盘、任务栏/开始菜单、用户显示、文件夹选项、日期时间、音量、辅助显示与屏保等属性页。语言、字体、鼠标等下拉选项，以及颜色、日期和时间选择器统一在 XP 桌面内显示；控制面板提供真实权限状态、单项申请及拒绝后的设置恢复入口。逐项行为和平台边界见 [XP 功能矩阵](docs/XP_FEATURE_MATRIX.md)。
+- **首次启动授权**：首次进入桌面时集中显示相机、麦克风、音频资料库、定位、通讯录和日历的 Android 授权选择，然后打开共享存储授权页；Android 8–10 使用读写存储授权，Android 11 及以上使用“所有文件访问”。电话、短信、来电通知和默认拨号器角色在使用对应功能时申请。首次流程仅自动执行一次，拒绝后不会每次启动重复弹出，可在控制面板“权限管理”中重试。网页仍需独立获得站点来源授权，详见[权限申请策略](docs/PERMISSIONS.md)。
+- **手机系统软件**：电话、短信、地址簿、日历和录音机在 XP 窗口内工作：访问真实联系人与日历并支持增删改，读取短信会话并在确认后发送、显示实际发送/送达状态；默认拨号器角色授权后通过 Telecom 拨出和控制实际通话；MediaRecorder/MediaPlayer 内部录音和播放；Camera2 取景、拍摄、前后镜和照片回看嵌入同一 Activity 的相机窗口。权限或设备能力不足会显示实际状态。邮件仍使用系统邮件界面。
+
+LinBrowser 图标打开同一 XP 窗口内嵌的参考浏览器，网页使用 Android WebView，不模拟旧版 IE、Trident 或 ActiveX。纯 Web 预览无法承载 Android Compose 浏览器，会把 HTTPS 地址交给外部浏览器。Windows 网络共享、打印、真实系统音量/电源管理、Windows 登录账户及 Win32/EXE 兼容性均未模拟。参考源码来源、未打包资源和验证边界见 [浏览器移植记录](docs/XP_FEATURE_AUDIT.md)。
+
+## 获取和运行
+
+### 在 Android Studio 构建
+
+要求 Android SDK Platform 36、Android Build Tools 35.0.0、JDK 17 及可用的 Android System WebView。打开仓库根目录并构建 `:app:assembleDebug`。
+
+### 命令行构建
+
+```bash
+./gradlew :app:assembleDebug
+```
+
+Debug APK：`app/build/outputs/apk/debug/app-debug.apk`。Release 任务默认生成**未签名** APK；请使用自己的密钥签名后再安装或分发。项目不包含签名私钥。
+
+### GitHub Actions
+
+`.github/workflows/android.yml` 只有 `workflow_dispatch` 手动入口，可在 Actions 页面选择 `debug` 或 `release`。没有 push、pull request 或 schedule 自动构建触发器。工作流构建 APK、运行 Android Lint 并上传短期构建产物。
+
+### 本地 Web 预览与测试
+
+要求 Node.js 20+。
+
+```bash
+npm ci
+npm run preview
+# 浏览器打开 http://127.0.0.1:4173
+
+npm run check
+npm test
+```
+
+Playwright 回归测试覆盖桌面及菜单资源、鼠标标题栏拖动与八方向缩放、任务切换、文件保存与回收站、中英切换、键盘计算器、运行/CMD、窄屏布局、六款游戏入口与规则、原版空当接龙编号发牌、扫雷窗口缩放/最大化及难度切换、弹球双指挡板/取消/生命周期、旧桌面存储迁移、触控板拖动、默认直接触摸的双指右键及取消、原生浏览器桥的输入取消、系统菜单直接右下角缩放/取消及双指捕获回收、多 UI 缩放下边框拖动、XP 属性页持久设置、全局虚拟输入、Android 通信/相机和可写存储协议等。测试截图位于 `docs/screenshots/`；Android WebView、系统输入法与实体外设仍需设备实测。
+
+## 技术说明
+
+- Android 主体使用 Kotlin `WebView` 和 `WebViewAssetLoader`；桌面 WebView 只加载 APK 本地资源并阻断网络请求。
+- 同一 Activity 的 XP LinBrowser 窗口内容槽显示参考 Compose 浏览器及其 WebView；菜单和弹窗保留在该槽内。远程网页没有桌面 JavaScript bridge 或 SAF 文档树接口；网页文件上传使用 XP 桌面文件选择窗，摄像头/麦克风/定位须经站点提示及 Android 权限授权；Internet 选项可进一步关闭对应请求。默认禁止混合内容与第三方 Cookie，用户可在隐私与安全页调整。
+- 桌面层使用本地 HTML/CSS/JavaScript；应用状态与虚拟文件系统使用 WebView 本地存储。
+- 内部源码目录及 namespace 统一为 `com.winoid.desktop`，桌面桥为 `WinoidNative`，项目名为 `winoid`；工作区根路径保持 `/root/windroid`。覆盖更新时，启动前兼容脚本将旧前缀桌面设置和虚拟 C: 盘复制到新前缀，不覆盖已有新值，并保留旧数据备份。Android applicationId 继续使用 `com.winoid`，原生偏好名称保持兼容。
+- 桌面 JS ↔ Android bridge 只接受有界、明确列出的请求，包括浏览窗口的几何/导航/输入、用户选择的 SAF 文档操作、设备信息和列出的 Android 系统入口；不接受任意 Intent 或文件路径。
+- 桌面默认横屏，支持显式切换方向；在适配视口的基础上应用用户选择的 UI 缩放，字体可独立调节。原生 Compose 窗口按桌面物理/逻辑宽度换算密度；缩放不等同于每款 Android 设备的逐像素 Windows 2001/XP 原生渲染。
+- 源码版本配置为 winoid 0.1.4（versionCode 30，applicationId `com.winoid`，minSdk 26）。桌面歌词拖动时以独立的轻量位移消息同步原生歌词绘制层，避免拖动期间逐帧重发整个播放器窗口布局。Debug APK 使用 Android Debug 签名；Release APK 默认未签名。最新自动化验证、APK 构建与真机验证边界见 [最新 APK 验证记录](docs/LATEST_APK_VALIDATION.md)。与 1.0.16 及更早的旧包 `com.windroid.desktop` 独立安装，不自动继承旧包私有文件、C: 设置、网页数据或权限。
+
+## 资源版权与来源
+
+Bliss 壁纸、Windows 图标/标志、头像、光标和启动音等素材仍归微软或相应权利人所有。它们来自可公开访问的资源库；本次新增的应用图标来自用户上传图片，游戏美术与音效来自用户提供的原始文件，提取依据见[游戏分析记录](docs/SYSGAME_ANALYSIS.md)。这些来源**并不表示已获得微软再分发授权，也不因上游仓库采用 MIT/GPL/Apache 而自动开源**。商用或再分发前请自行取得适当许可。每项资源的来源 URL、版本、哈希、处理方式和已核实许可边界记录于 [`docs/ASSETS.md`](docs/ASSETS.md) 与 [`sources.json`](app/src/main/assets/www/assets/sources.json)。
+
+XP.css 的 MIT 许可和其配套字体许可分别记录于资源目录。受限的 XP 控件样式选择器、使用范围和许可副本均已随项目提供。
+
+## English
+
+winoid is a bilingual Android desktop experience inspired by Windows XP Luna. It includes a Bliss wallpaper, desktop icons, Start menu, taskbar, resizable windows, mouse/touch interactions, local apps, and a persistent virtual file system. The reference AnwindWeb Compose browser is embedded as LinBrowser with its original launcher icon inside an XP-style window in the same Activity, including its browser, storage, download and input modules. Android device validation is still required. Official Ruffle 0.4.1 runtime assets are bundled with upstream licenses and provenance records for webpage and local SWF playback; compatibility depends on Ruffle and the device WebView. The browser uses Android System WebView and does not provide Internet Explorer, Trident or ActiveX compatibility.
+
+It is **not** Microsoft Windows or a virtual machine and does not run Windows executables. Android integration uses documented system entry points, explicit all-files access for shared storage, an app-folder fallback and user-selected documents. See the Chinese sections above for setup, build, features, and asset licensing details.

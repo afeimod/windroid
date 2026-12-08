@@ -1,0 +1,185 @@
+{
+  "apk": "/root/windroid/releases/winoid-1.0.21-debug.apk",
+  "bytes": 51018669,
+  "MiB": 48.66,
+  "sha256": "ad7936e886aa772a234e1c087b10659affba2e9bc01964c90ad8034b8f40bb52",
+  "versionName": "1.0.21",
+  "versionCode": 22,
+  "applicationId": "com.winoid",
+  "namespace": "com.winoid.desktop",
+  "workspace_root": "/root/windroid",
+  "web": {
+    "expected": 214,
+    "unexpected": 0,
+    "skipped": 0,
+    "flaky": 0
+  },
+  "web_runs": {
+    "full": {
+      "startTime": "2026-12-06T05:23:29.605Z",
+      "duration": 483084.484,
+      "expected": 213,
+      "skipped": 0,
+      "unexpected": 1,
+      "flaky": 0
+    },
+    "pinball_final": {
+      "startTime": "2026-12-06T05:33:24.204Z",
+      "duration": 37343.688,
+      "expected": 16,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    }
+  },
+  "junit": {
+    "tests": 114,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "test_suites": {
+    "com.linbox.core.input.gamepad.GamepadFloatingBallLayoutPolicyTest": {
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "com.anwindmusic.music.DesktopLyricsSnapshotTest": {
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "com.winoid.desktop.StartupPermissionPolicyTest": {
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "com.linbox.apps.browser.BrowserDataPolicyTest": {
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "com.linbox.apps.browser.BrowserSettingsPolicyTest": {
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "com.winoid.desktop.WebViewMouseInputTest": {
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "com.linbox.core.input.gamepad.GamepadConfigPersistenceTest": {
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "com.winoid.desktop.DesktopAppearancePolicyTest": {
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "com.winoid.desktop.MusicPointerStreamTest": {
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "com.linbox.apps.browser.BrowserHoverPolicyTest": {
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "com.winoid.desktop.TrackpadGestureSessionTest": {
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "com.linbox.apps.browser.BrowserContextPolicyTest": {
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "com.winoid.desktop.MediaByteRangeTest": {
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "com.linbox.apps.browser.BrowserScrollbarInputTest": {
+      "tests": 9,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "com.linbox.apps.browser.BrowserScrollbarGeometryTest": {
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "com.winoid.desktop.MediaThumbnailPolicyTest": {
+      "tests": 8,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "com.linbox.core.input.gamepad.GamepadConfigurationPersistenceTest": {
+      "tests": 14,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "com.linbox.apps.browser.BrowserPreferencesTest": {
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "com.winoid.desktop.CameraOrientationTest": {
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  },
+  "lint": {
+    "Warning": 171,
+    "Hint": 30
+  },
+  "packaged_assets_match_source": 983,
+  "changed_assets_from_1.0.20": [
+    "www/card-game-models.js",
+    "www/card-games.css",
+    "www/card-games.js",
+    "www/minesweeper-game.css",
+    "www/minesweeper-game.js",
+    "www/minesweeper-model.js",
+    "www/music-app.css",
+    "www/music-app.js",
+    "www/pinball-game.css",
+    "www/pinball-game.js",
+    "www/shell.js"
+  ],
+  "added_assets_from_1.0.20": [],
+  "extracted_game_outputs": 775,
+  "original_game_inputs_unchanged": 74,
+  "old_namespace_definitions": 0,
+  "supplied_icon_exact": true,
+  "launcher_bitmap_pixels_match": true,
+  "apk_v2_verified": true,
+  "certificate_sha256": "8f56c0cde13b671a96d799f209fd0349965bed9269257c3df02de5526c26b378",
+  "previous_apks_preserved": true,
+  "device_runtime_validation": false
+}

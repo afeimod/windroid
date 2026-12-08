@@ -1,0 +1,931 @@
+{
+  "downloaded_on": "2026-12-04",
+  "copyright_notice": "Windows icons, wallpapers, cursors, logos and sounds remain copyright of Microsoft and the original rights holders. Repository MIT/GPL/Apache notices do not establish permission to redistribute third-party Microsoft artwork. Publicly downloadable is not equivalent to open source.",
+  "assets": [
+    {
+      "file": "icons/linbrowser.png",
+      "bytes": 54930,
+      "sha256": "ad66d0452a77150c0c66e65d3317c5ebf7a09432fc6f50ee95ff375ee790a076",
+      "source_repository": "user-supplied LinBrowser / AnwindWeb-main project",
+      "source_revision": "local project snapshot",
+      "source_path": "app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "retrieval_url": "local byte copy from /root/AnwindWeb-main",
+      "transformation": "Unmodified original launcher PNG; no resampling or re-encoding",
+      "provenance": "icons/linbrowser.provenance.txt",
+      "width": 192,
+      "height": 192
+    },
+    {
+      "file": "icons/anwindmusic.png",
+      "bytes": 52317,
+      "sha256": "2fb7b842da60d410243bc5a4b6c7dd7cc3bd24149f91a25dd2cd14934503745c",
+      "source_repository": "user-supplied AnWindMusic-main project",
+      "source_revision": "local project snapshot",
+      "source_path": "app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "retrieval_url": "local byte copy from /root/AnWindMusic-main",
+      "transformation": "Unmodified original launcher PNG; no resampling or re-encoding",
+      "provenance": "icons/anwindmusic.provenance.txt",
+      "width": 192,
+      "height": 192
+    },
+    {
+      "file": "cursors/arrow.cur",
+      "bytes": 326,
+      "sha256": "78662de2c7f376b04bb8c6d54561a5e9e09747f0fc014049404d5bb13e69ee31",
+      "source_repository": "bartekl1/windows-ui-assets",
+      "source_revision": "21970f48b8f66b4d44742cb30388c1454512d681",
+      "source_url": "https://raw.githubusercontent.com/bartekl1/windows-ui-assets/21970f48b8f66b4d44742cb30388c1454512d681/Cursors/Windows%20XP/arrow_r.cur",
+      "retrieval_url": "local alias; upstream source URL recorded separately",
+      "transformation": "Exact byte-copy alias of normal.cur",
+      "alias_of": "cursors/normal.cur",
+      "width": 32,
+      "height": 32,
+      "hotspot": [
+        0,
+        0
+      ]
+    },
+    {
+      "file": "cursors/arrow.png",
+      "bytes": 152,
+      "sha256": "41c439345df08fac2c68996a28938b47283bc965030b5b1c80649b703b99347a",
+      "source_repository": "bartekl1/windows-ui-assets",
+      "source_revision": "21970f48b8f66b4d44742cb30388c1454512d681",
+      "source_url": "https://raw.githubusercontent.com/bartekl1/windows-ui-assets/21970f48b8f66b4d44742cb30388c1454512d681/Cursors/Windows%20XP/arrow_r.cur",
+      "retrieval_url": "https://api.github.com/repos/bartekl1/windows-ui-assets/git/blobs/a8ae3a1b59c51742fe69d44b77555b86153eeb3c",
+      "transformation": "Native 32x32 1-bpp CUR XOR pixels decoded with AND transparency mask, no scaling",
+      "width": 32,
+      "height": 32
+    },
+    {
+      "file": "cursors/xp-white-arrow.png",
+      "bytes": 403,
+      "sha256": "07d79b2964c4b4f747bf9241a9eeee650a67fd14422d649ec2c24c39bf3eaa9a",
+      "source_repository": "original local asset",
+      "source_revision": "hand-authored",
+      "transformation": "Hand-rasterized white-fill, black-outline classic arrow; 32x32 PNG, no third-party source",
+      "width": 32,
+      "height": 32,
+      "hotspot": [
+        0,
+        0
+      ]
+    },
+    {
+      "file": "cursors/crosshair.cur",
+      "bytes": 326,
+      "sha256": "87b945c13149a8dbd7183c7d151a9bf989e5c72ec455f8a7fe4bf41b8eb1f004",
+      "source_repository": "bartekl1/windows-ui-assets",
+      "source_revision": "21970f48b8f66b4d44742cb30388c1454512d681",
+      "source_url": "https://raw.githubusercontent.com/bartekl1/windows-ui-assets/21970f48b8f66b4d44742cb30388c1454512d681/Cursors/Windows%20XP/cross_r.cur",
+      "retrieval_url": "https://api.github.com/repos/bartekl1/windows-ui-assets/git/blobs/1b6db0c761ba2d34300f2ca863aaab6b9100ab37",
+      "transformation": "Unchanged CUR including original hotspot and mask",
+      "width": 32,
+      "height": 32,
+      "hotspot": [
+        15,
+        16
+      ]
+    },
+    {
+      "file": "cursors/help.cur",
+      "bytes": 326,
+      "sha256": "7e3a0566bcf7932327bd3df4ff73567b1a22a0b5fbf266fc1178546cb4666c2c",
+      "source_repository": "bartekl1/windows-ui-assets",
+      "source_revision": "21970f48b8f66b4d44742cb30388c1454512d681",
+      "source_url": "https://raw.githubusercontent.com/bartekl1/windows-ui-assets/21970f48b8f66b4d44742cb30388c1454512d681/Cursors/Windows%20XP/help_r.cur",
+      "retrieval_url": "https://api.github.com/repos/bartekl1/windows-ui-assets/git/blobs/3cca98fb6266c6a09103956b8259d97a044a47fe",
+      "transformation": "Unchanged CUR including original hotspot and mask",
+      "width": 32,
+      "height": 32,
+      "hotspot": [
+        5,
+        7
+      ]
+    },
+    {
+      "file": "cursors/link.cur",
+      "bytes": 766,
+      "sha256": "eb89bd12541442e35dce59d51dafcc48587f5e36204e789f9efa1df98e201314",
+      "source_repository": "bartekl1/windows-ui-assets",
+      "source_revision": "21970f48b8f66b4d44742cb30388c1454512d681",
+      "source_url": "https://raw.githubusercontent.com/bartekl1/windows-ui-assets/21970f48b8f66b4d44742cb30388c1454512d681/Cursors/Windows%20XP/harrow.cur",
+      "retrieval_url": "https://api.github.com/repos/bartekl1/windows-ui-assets/git/blobs/e4feb3e422fcb55f658d90e8edef34f1bf3c41aa",
+      "transformation": "Unchanged CUR including original hotspot and mask",
+      "width": 32,
+      "height": 32,
+      "hotspot": [
+        12,
+        1
+      ]
+    },
+    {
+      "file": "cursors/move.cur",
+      "bytes": 326,
+      "sha256": "46e15ff0a970e76f9ecb4990b1997da79a69a40d6e64f5c5b52c2ab0259e624e",
+      "source_repository": "bartekl1/windows-ui-assets",
+      "source_revision": "21970f48b8f66b4d44742cb30388c1454512d681",
+      "source_url": "https://raw.githubusercontent.com/bartekl1/windows-ui-assets/21970f48b8f66b4d44742cb30388c1454512d681/Cursors/Windows%20XP/move_r.cur",
+      "retrieval_url": "https://api.github.com/repos/bartekl1/windows-ui-assets/git/blobs/8d5ff0abd38a1f9d6a73c51e94fae9dac86d4dba",
+      "transformation": "Unchanged CUR including original hotspot and mask",
+      "width": 32,
+      "height": 32,
+      "hotspot": [
+        15,
+        16
+      ]
+    },
+    {
+      "file": "cursors/normal.cur",
+      "bytes": 326,
+      "sha256": "78662de2c7f376b04bb8c6d54561a5e9e09747f0fc014049404d5bb13e69ee31",
+      "source_repository": "bartekl1/windows-ui-assets",
+      "source_revision": "21970f48b8f66b4d44742cb30388c1454512d681",
+      "source_url": "https://raw.githubusercontent.com/bartekl1/windows-ui-assets/21970f48b8f66b4d44742cb30388c1454512d681/Cursors/Windows%20XP/arrow_r.cur",
+      "retrieval_url": "https://api.github.com/repos/bartekl1/windows-ui-assets/git/blobs/a8ae3a1b59c51742fe69d44b77555b86153eeb3c",
+      "transformation": "Unchanged CUR including original hotspot and mask",
+      "width": 32,
+      "height": 32,
+      "hotspot": [
+        0,
+        0
+      ]
+    },
+    {
+      "file": "cursors/resize-ew.cur",
+      "bytes": 326,
+      "sha256": "26e3b4db5aed6b90429291af883a6f90b7957a3b29701d336039758306679b1f",
+      "source_repository": "bartekl1/windows-ui-assets",
+      "source_revision": "21970f48b8f66b4d44742cb30388c1454512d681",
+      "source_url": "https://raw.githubusercontent.com/bartekl1/windows-ui-assets/21970f48b8f66b4d44742cb30388c1454512d681/Cursors/Windows%20XP/size4_r.cur",
+      "retrieval_url": "https://api.github.com/repos/bartekl1/windows-ui-assets/git/blobs/4f33478c62b71b5b7207178800f7c23e6c8ec652",
+      "transformation": "Unchanged CUR including original hotspot and mask",
+      "width": 32,
+      "height": 32,
+      "hotspot": [
+        15,
+        16
+      ]
+    },
+    {
+      "file": "cursors/resize-nesw.cur",
+      "bytes": 326,
+      "sha256": "11038dfee8152e12ecc40abb85582647401da975a78031c060d50c72a0d634bf",
+      "source_repository": "bartekl1/windows-ui-assets",
+      "source_revision": "21970f48b8f66b4d44742cb30388c1454512d681",
+      "source_url": "https://raw.githubusercontent.com/bartekl1/windows-ui-assets/21970f48b8f66b4d44742cb30388c1454512d681/Cursors/Windows%20XP/size1_r.cur",
+      "retrieval_url": "https://raw.githubusercontent.com/bartekl1/windows-ui-assets/21970f48b8f66b4d44742cb30388c1454512d681/Cursors/Windows%20XP/size1_r.cur",
+      "transformation": "Unchanged CUR including original hotspot and mask",
+      "width": 32,
+      "height": 32,
+      "hotspot": [
+        16,
+        16
+      ]
+    },
+    {
+      "file": "cursors/resize-ns.cur",
+      "bytes": 326,
+      "sha256": "b70ff2b94bb5301fe6a86ff487dd2a51da3b2e259949162cbee875915994d3ab",
+      "source_repository": "bartekl1/windows-ui-assets",
+      "source_revision": "21970f48b8f66b4d44742cb30388c1454512d681",
+      "source_url": "https://raw.githubusercontent.com/bartekl1/windows-ui-assets/21970f48b8f66b4d44742cb30388c1454512d681/Cursors/Windows%20XP/size3_r.cur",
+      "retrieval_url": "https://api.github.com/repos/bartekl1/windows-ui-assets/git/blobs/95df853376fbaa0b7b151ac3c7b6bf3457210ad5",
+      "transformation": "Unchanged CUR including original hotspot and mask",
+      "width": 32,
+      "height": 32,
+      "hotspot": [
+        16,
+        16
+      ]
+    },
+    {
+      "file": "cursors/resize-nwse.cur",
+      "bytes": 326,
+      "sha256": "b520a84f8ec9ee50975766fc8f9ae7ab28acf586c865925872b28815f0361ae0",
+      "source_repository": "bartekl1/windows-ui-assets",
+      "source_revision": "21970f48b8f66b4d44742cb30388c1454512d681",
+      "source_url": "https://raw.githubusercontent.com/bartekl1/windows-ui-assets/21970f48b8f66b4d44742cb30388c1454512d681/Cursors/Windows%20XP/size2_r.cur",
+      "retrieval_url": "https://api.github.com/repos/bartekl1/windows-ui-assets/git/blobs/25a51d741430a22d556f4555dbd96df207c8cf5d",
+      "transformation": "Unchanged CUR including original hotspot and mask",
+      "width": 32,
+      "height": 32,
+      "hotspot": [
+        16,
+        16
+      ]
+    },
+    {
+      "file": "cursors/text.cur",
+      "bytes": 326,
+      "sha256": "ed3f346a39cc0b0a5ede7fab7ba494b279b4c80b4058dea2afb403d426e58e20",
+      "source_repository": "bartekl1/windows-ui-assets",
+      "source_revision": "21970f48b8f66b4d44742cb30388c1454512d681",
+      "source_url": "https://raw.githubusercontent.com/bartekl1/windows-ui-assets/21970f48b8f66b4d44742cb30388c1454512d681/Cursors/Windows%20XP/beam_r.cur",
+      "retrieval_url": "https://raw.githubusercontent.com/bartekl1/windows-ui-assets/21970f48b8f66b4d44742cb30388c1454512d681/Cursors/Windows%20XP/beam_r.cur",
+      "transformation": "Unchanged CUR including original hotspot and mask",
+      "width": 32,
+      "height": 32,
+      "hotspot": [
+        15,
+        16
+      ]
+    },
+    {
+      "file": "cursors/unavailable.cur",
+      "bytes": 326,
+      "sha256": "a76117f2913d50425ccc3fb5aaee2948a480a3ad0f31fc81750c9921eeea505c",
+      "source_repository": "bartekl1/windows-ui-assets",
+      "source_revision": "21970f48b8f66b4d44742cb30388c1454512d681",
+      "source_url": "https://raw.githubusercontent.com/bartekl1/windows-ui-assets/21970f48b8f66b4d44742cb30388c1454512d681/Cursors/Windows%20XP/no_r.cur",
+      "retrieval_url": "https://api.github.com/repos/bartekl1/windows-ui-assets/git/blobs/467e70f71ae4ad149201fd48f389b47031281d7c",
+      "transformation": "Unchanged CUR including original hotspot and mask",
+      "width": 32,
+      "height": 32,
+      "hotspot": [
+        15,
+        15
+      ]
+    },
+    {
+      "file": "icons/all-programs.png",
+      "bytes": 404,
+      "sha256": "19abe69afd8a4842e9b90a96cc2c7b35f125a06151cd2574bd2d63b3b5b10505",
+      "source_repository": "ShizukuIchi/winXP",
+      "source_revision": "856bb554b3667f62078010b4cee10cc2645761e1",
+      "source_url": "https://raw.githubusercontent.com/ShizukuIchi/winXP/856bb554b3667f62078010b4cee10cc2645761e1/src/assets/windowsIcons/all-programs.ico",
+      "retrieval_url": "https://cdn.jsdelivr.net/gh/ShizukuIchi/winXP@856bb554b3667f62078010b4cee10cc2645761e1/src/assets/windowsIcons/all-programs.ico",
+      "transformation": "Native 16x16 ICO frame centered on transparent 32x32 canvas; no resampling",
+      "width": 32,
+      "height": 32
+    },
+    {
+      "file": "icons/calculator.png",
+      "bytes": 2217,
+      "sha256": "dbf3289520d52fdf77866ce549b1c3b57834a62072de134e91ded065f08b51d3",
+      "source_repository": "ShizukuIchi/winXP",
+      "source_revision": "856bb554b3667f62078010b4cee10cc2645761e1",
+      "source_url": "https://raw.githubusercontent.com/ShizukuIchi/winXP/856bb554b3667f62078010b4cee10cc2645761e1/src/assets/windowsIcons/74%2832x32%29.png",
+      "retrieval_url": "https://raw.githubusercontent.com/ShizukuIchi/winXP/856bb554b3667f62078010b4cee10cc2645761e1/src/assets/windowsIcons/74%2832x32%29.png",
+      "transformation": "Unchanged source bytes",
+      "width": 32,
+      "height": 32
+    },
+    {
+      "file": "icons/cmd.png",
+      "bytes": 510,
+      "sha256": "138474577d3ab3e7a263a9a38030181cc9153cb1108252655b46cb5e37af6f06",
+      "source_repository": "ShizukuIchi/winXP",
+      "source_revision": "856bb554b3667f62078010b4cee10cc2645761e1",
+      "source_url": "https://raw.githubusercontent.com/ShizukuIchi/winXP/856bb554b3667f62078010b4cee10cc2645761e1/src/assets/windowsIcons/56%2816x16%29.png",
+      "retrieval_url": "https://cdn.jsdelivr.net/gh/ShizukuIchi/winXP@856bb554b3667f62078010b4cee10cc2645761e1/src/assets/windowsIcons/56%2816x16%29.png",
+      "transformation": "Original 16x16 pixels centered on a transparent 32x32 canvas; no scaling or interpolation",
+      "width": 32,
+      "height": 32
+    },
+    {
+      "file": "icons/computer.png",
+      "bytes": 4414,
+      "sha256": "321dfc69954ffeb1b14252cd8d07fd445de8b3a2cdabdec9103d0038b77bfda7",
+      "source_repository": "bartekl1/windows-ui-assets",
+      "source_revision": "21970f48b8f66b4d44742cb30388c1454512d681",
+      "source_url": "https://raw.githubusercontent.com/bartekl1/windows-ui-assets/21970f48b8f66b4d44742cb30388c1454512d681/Icons/Windows%20XP/ico/shell32.dll/ICON16_1.ico",
+      "retrieval_url": "https://api.github.com/repos/bartekl1/windows-ui-assets/contents/Icons/Windows%20XP/ico/shell32.dll/ICON16_1.ico?ref=21970f48b8f66b4d44742cb30388c1454512d681",
+      "transformation": "Native 48x48 32-bpp ICO frame decoded to RGBA PNG with original AND/alpha mask; no resampling",
+      "width": 48,
+      "height": 48
+    },
+    {
+      "file": "icons/control.png",
+      "bytes": 2360,
+      "sha256": "b3e4a9af7eb86095791da456ccccd7fc7b5b6d5255e7219a6f9cadbaa35ce622",
+      "source_repository": "ShizukuIchi/winXP",
+      "source_revision": "856bb554b3667f62078010b4cee10cc2645761e1",
+      "source_url": "https://raw.githubusercontent.com/ShizukuIchi/winXP/856bb554b3667f62078010b4cee10cc2645761e1/src/assets/windowsIcons/300%2832x32%29.png",
+      "retrieval_url": "https://raw.githubusercontent.com/ShizukuIchi/winXP/856bb554b3667f62078010b4cee10cc2645761e1/src/assets/windowsIcons/300%2832x32%29.png",
+      "transformation": "Unchanged source bytes",
+      "width": 32,
+      "height": 32
+    },
+    {
+      "file": "icons/display.png",
+      "bytes": 4414,
+      "sha256": "321dfc69954ffeb1b14252cd8d07fd445de8b3a2cdabdec9103d0038b77bfda7",
+      "source_repository": "bartekl1/windows-ui-assets",
+      "source_revision": "21970f48b8f66b4d44742cb30388c1454512d681",
+      "source_url": "https://raw.githubusercontent.com/bartekl1/windows-ui-assets/21970f48b8f66b4d44742cb30388c1454512d681/Icons/Windows%20XP/ico/shell32.dll/ICON16_1.ico",
+      "retrieval_url": "local alias; upstream source URL recorded separately",
+      "transformation": "Exact byte-copy alias of computer.png",
+      "width": 48,
+      "height": 48,
+      "alias_of": "icons/computer.png"
+    },
+    {
+      "file": "icons/documents.png",
+      "bytes": 3021,
+      "sha256": "89fba678c835ca64e49d63c09cda4589e90f753b46446b0bb9bf05d25184f282",
+      "source_repository": "bartekl1/windows-ui-assets",
+      "source_revision": "21970f48b8f66b4d44742cb30388c1454512d681",
+      "source_url": "https://raw.githubusercontent.com/bartekl1/windows-ui-assets/21970f48b8f66b4d44742cb30388c1454512d681/Icons/Windows%20XP/ico/shell32.dll/ICON235_1.ico",
+      "retrieval_url": "https://api.github.com/repos/bartekl1/windows-ui-assets/contents/Icons/Windows%20XP/ico/shell32.dll/ICON235_1.ico?ref=21970f48b8f66b4d44742cb30388c1454512d681",
+      "transformation": "Native 48x48 32-bpp ICO frame decoded to RGBA PNG with original AND/alpha mask; no resampling",
+      "width": 48,
+      "height": 48
+    },
+    {
+      "file": "icons/error.png",
+      "bytes": 3888,
+      "sha256": "7a8b577686416452da68a1608852b8e506ac9977069ad3d681dfd16c5be74c5d",
+      "source_repository": "B00merang-Artwork/Windows-XP",
+      "source_revision": "24e95ad2b12c55dd11883ee7066525527d944039",
+      "source_url": "https://raw.githubusercontent.com/B00merang-Artwork/Windows-XP/24e95ad2b12c55dd11883ee7066525527d944039/48x48/status/dialog-error.png",
+      "retrieval_url": "https://api.github.com/repos/B00merang-Artwork/Windows-XP/contents/48x48/status/dialog-error.png?ref=24e95ad2b12c55dd11883ee7066525527d944039",
+      "transformation": "Unchanged source bytes",
+      "width": 48,
+      "height": 48
+    },
+    {
+      "file": "icons/file.png",
+      "bytes": 431,
+      "sha256": "7cc6ce56e5b8c704952dafec17aa46c193e25739b7d2d2cd6a45541f49de0240",
+      "source_repository": "bartekl1/windows-ui-assets",
+      "source_revision": "21970f48b8f66b4d44742cb30388c1454512d681",
+      "source_url": "https://raw.githubusercontent.com/bartekl1/windows-ui-assets/21970f48b8f66b4d44742cb30388c1454512d681/Icons/Windows%20XP/ico/shell32.dll/ICON1_1.ico",
+      "retrieval_url": "https://api.github.com/repos/bartekl1/windows-ui-assets/contents/Icons/Windows%20XP/ico/shell32.dll/ICON1_1.ico?ref=21970f48b8f66b4d44742cb30388c1454512d681",
+      "transformation": "Native 48x48 8-bpp ICO frame decoded to RGBA PNG with original AND/alpha mask; no resampling",
+      "width": 48,
+      "height": 48
+    },
+    {
+      "file": "icons/folder.png",
+      "bytes": 2034,
+      "sha256": "a8a637fa6d0c2a040199f5b4598bd9862384aa9f8f3d5667d72ebc68d8f6905b",
+      "source_repository": "ShizukuIchi/winXP",
+      "source_revision": "856bb554b3667f62078010b4cee10cc2645761e1",
+      "source_url": "https://raw.githubusercontent.com/ShizukuIchi/winXP/856bb554b3667f62078010b4cee10cc2645761e1/src/assets/windowsIcons/318%2848x48%29.png",
+      "retrieval_url": "https://raw.githubusercontent.com/ShizukuIchi/winXP/856bb554b3667f62078010b4cee10cc2645761e1/src/assets/windowsIcons/318%2848x48%29.png",
+      "transformation": "Unchanged source bytes",
+      "width": 48,
+      "height": 48
+    },
+    {
+      "file": "icons/help.png",
+      "bytes": 2596,
+      "sha256": "9de9027d81dd35a9b149bc796b6c94ef77cc6298d22c75a1559ee2f19a6c424e",
+      "source_repository": "ShizukuIchi/winXP",
+      "source_revision": "856bb554b3667f62078010b4cee10cc2645761e1",
+      "source_url": "https://raw.githubusercontent.com/ShizukuIchi/winXP/856bb554b3667f62078010b4cee10cc2645761e1/src/assets/windowsIcons/747%2832x32%29.png",
+      "retrieval_url": "https://raw.githubusercontent.com/ShizukuIchi/winXP/856bb554b3667f62078010b4cee10cc2645761e1/src/assets/windowsIcons/747%2832x32%29.png",
+      "transformation": "Unchanged source bytes",
+      "width": 32,
+      "height": 32
+    },
+    {
+      "file": "icons/ie.png",
+      "bytes": 3063,
+      "sha256": "5f02b0236a17532884cba97a5af39c927a3cdfd5052365ca7a028a51714d9460",
+      "source_repository": "ShizukuIchi/winXP",
+      "source_revision": "856bb554b3667f62078010b4cee10cc2645761e1",
+      "source_url": "https://raw.githubusercontent.com/ShizukuIchi/winXP/856bb554b3667f62078010b4cee10cc2645761e1/src/assets/windowsIcons/ie.png",
+      "retrieval_url": "https://raw.githubusercontent.com/ShizukuIchi/winXP/856bb554b3667f62078010b4cee10cc2645761e1/src/assets/windowsIcons/ie.png",
+      "transformation": "Unchanged source bytes",
+      "width": 32,
+      "height": 32
+    },
+    {
+      "file": "icons/info.png",
+      "bytes": 3784,
+      "sha256": "bdcebf07857da12242c70867ca053e84159586e9ea587d4a8bfb55ea945a1130",
+      "source_repository": "B00merang-Artwork/Windows-XP",
+      "source_revision": "24e95ad2b12c55dd11883ee7066525527d944039",
+      "source_url": "https://raw.githubusercontent.com/B00merang-Artwork/Windows-XP/24e95ad2b12c55dd11883ee7066525527d944039/48x48/status/dialog-information.png",
+      "retrieval_url": "https://cdn.jsdelivr.net/gh/B00merang-Artwork/Windows-XP@24e95ad2b12c55dd11883ee7066525527d944039/48x48/status/dialog-information.png",
+      "transformation": "Unchanged source bytes",
+      "width": 48,
+      "height": 48
+    },
+    {
+      "file": "icons/keyboard.png",
+      "bytes": 537,
+      "sha256": "8af298eb331dbb51cc4d5ef866d4eedb14a2b27e27e149322443ef4dfea21c48",
+      "source_repository": "ShizukuIchi/winXP",
+      "source_revision": "856bb554b3667f62078010b4cee10cc2645761e1",
+      "source_url": "https://raw.githubusercontent.com/ShizukuIchi/winXP/856bb554b3667f62078010b4cee10cc2645761e1/src/assets/windowsIcons/58%2816x16%29.png",
+      "retrieval_url": "https://cdn.jsdelivr.net/gh/ShizukuIchi/winXP@856bb554b3667f62078010b4cee10cc2645761e1/src/assets/windowsIcons/58%2816x16%29.png",
+      "transformation": "Original 16x16 pixels centered on a transparent 32x32 canvas; no scaling or interpolation",
+      "width": 32,
+      "height": 32
+    },
+    {
+      "file": "icons/logoff.png",
+      "bytes": 2153,
+      "sha256": "81b6df6ac70ca2a9822e4c07af07dc842b4596da2f28803dd912566a0ec07c90",
+      "source_repository": "ShizukuIchi/winXP",
+      "source_revision": "856bb554b3667f62078010b4cee10cc2645761e1",
+      "source_url": "https://raw.githubusercontent.com/ShizukuIchi/winXP/856bb554b3667f62078010b4cee10cc2645761e1/src/assets/windowsIcons/546%2832x32%29.png",
+      "retrieval_url": "https://raw.githubusercontent.com/ShizukuIchi/winXP/856bb554b3667f62078010b4cee10cc2645761e1/src/assets/windowsIcons/546%2832x32%29.png",
+      "transformation": "Unchanged source bytes",
+      "width": 32,
+      "height": 32
+    },
+    {
+      "file": "icons/favorites.png",
+      "bytes": 2355,
+      "sha256": "fca4f82102240390152b08eec5f1a5d7a7fc5dc814c78632bc0c351f3cd676ef",
+      "source_repository": "ShizukuIchi/winXP",
+      "source_revision": "856bb554b3667f62078010b4cee10cc2645761e1",
+      "source_url": "https://raw.githubusercontent.com/ShizukuIchi/winXP/856bb554b3667f62078010b4cee10cc2645761e1/src/assets/windowsIcons/744%2832x32%29.png",
+      "retrieval_url": "https://api.github.com/repos/ShizukuIchi/winXP/git/blobs/0b55e77b5c54e9a85d501d3be66cc8c38c01c203",
+      "transformation": "Unchanged source bytes; native 32x32 favorites star",
+      "width": 32,
+      "height": 32
+    },
+    {
+      "file": "icons/media.png",
+      "bytes": 2813,
+      "sha256": "f63f618e12c84344b151b920ab9904eaef5c1e7c1ce19279cd1e1daf5629f5b3",
+      "source_repository": "ShizukuIchi/winXP",
+      "source_revision": "856bb554b3667f62078010b4cee10cc2645761e1",
+      "source_url": "https://raw.githubusercontent.com/ShizukuIchi/winXP/856bb554b3667f62078010b4cee10cc2645761e1/src/assets/windowsIcons/846%2832x32%29.png",
+      "retrieval_url": "https://raw.githubusercontent.com/ShizukuIchi/winXP/856bb554b3667f62078010b4cee10cc2645761e1/src/assets/windowsIcons/846%2832x32%29.png",
+      "transformation": "Unchanged source bytes",
+      "width": 32,
+      "height": 32
+    },
+    {
+      "file": "icons/minesweeper.png",
+      "bytes": 2751,
+      "sha256": "d929dbc4d5481aa1c8791bfdf2422f0aeea6d027c6496ece1923289d6ce0b3fa",
+      "source_repository": "ShizukuIchi/winXP",
+      "source_revision": "856bb554b3667f62078010b4cee10cc2645761e1",
+      "source_url": "https://raw.githubusercontent.com/ShizukuIchi/winXP/856bb554b3667f62078010b4cee10cc2645761e1/src/assets/minesweeper/mine-icon.png",
+      "retrieval_url": "https://raw.githubusercontent.com/ShizukuIchi/winXP/856bb554b3667f62078010b4cee10cc2645761e1/src/assets/minesweeper/mine-icon.png",
+      "transformation": "Original 30x30 pixels padded by 1 transparent pixel to a 32x32 canvas; no scaling",
+      "width": 32,
+      "height": 32
+    },
+    {
+      "file": "icons/mouse.png",
+      "bytes": 951,
+      "sha256": "ece8c064a675454957d43e9e6d26e1c41dca7c6659892a449600834f806fc748",
+      "source_repository": "B00merang-Artwork/Windows-XP",
+      "source_revision": "24e95ad2b12c55dd11883ee7066525527d944039",
+      "source_url": "https://raw.githubusercontent.com/B00merang-Artwork/Windows-XP/24e95ad2b12c55dd11883ee7066525527d944039/22x22/devices/gnome-mouse.png",
+      "retrieval_url": "https://cdn.jsdelivr.net/gh/B00merang-Artwork/Windows-XP@24e95ad2b12c55dd11883ee7066525527d944039/22x22/devices/gnome-mouse.png",
+      "transformation": "Source PNG is actually 19x22; original pixels centered on transparent 32x32 canvas; no scaling",
+      "width": 32,
+      "height": 32
+    },
+    {
+      "file": "icons/music.png",
+      "bytes": 2017,
+      "sha256": "93cf5067b975087f7f0826ac6d4eba3d0f98493789fce04656d692eec08d507a",
+      "source_repository": "ShizukuIchi/winXP",
+      "source_revision": "856bb554b3667f62078010b4cee10cc2645761e1",
+      "source_url": "https://raw.githubusercontent.com/ShizukuIchi/winXP/856bb554b3667f62078010b4cee10cc2645761e1/src/assets/windowsIcons/550%2832x32%29.png",
+      "retrieval_url": "https://raw.githubusercontent.com/ShizukuIchi/winXP/856bb554b3667f62078010b4cee10cc2645761e1/src/assets/windowsIcons/550%2832x32%29.png",
+      "transformation": "Unchanged source bytes",
+      "width": 32,
+      "height": 32
+    },
+    {
+      "file": "icons/network.png",
+      "bytes": 2533,
+      "sha256": "c61463e3a3a5416212bb1eab699c0f56d06771c44e3a9d5ad09da2dcec2aa9f5",
+      "source_repository": "ShizukuIchi/winXP",
+      "source_revision": "856bb554b3667f62078010b4cee10cc2645761e1",
+      "source_url": "https://raw.githubusercontent.com/ShizukuIchi/winXP/856bb554b3667f62078010b4cee10cc2645761e1/src/assets/windowsIcons/309%2832x32%29.png",
+      "retrieval_url": "https://raw.githubusercontent.com/ShizukuIchi/winXP/856bb554b3667f62078010b4cee10cc2645761e1/src/assets/windowsIcons/309%2832x32%29.png",
+      "transformation": "Unchanged source bytes",
+      "width": 32,
+      "height": 32
+    },
+    {
+      "file": "icons/notepad.png",
+      "bytes": 2584,
+      "sha256": "233239127b80c43e92ab6aee6b1c8199c8051e6567a3798f129aa23be44b17ad",
+      "source_repository": "ShizukuIchi/winXP",
+      "source_revision": "856bb554b3667f62078010b4cee10cc2645761e1",
+      "source_url": "https://raw.githubusercontent.com/ShizukuIchi/winXP/856bb554b3667f62078010b4cee10cc2645761e1/src/assets/windowsIcons/327%2832x32%29.png",
+      "retrieval_url": "https://raw.githubusercontent.com/ShizukuIchi/winXP/856bb554b3667f62078010b4cee10cc2645761e1/src/assets/windowsIcons/327%2832x32%29.png",
+      "transformation": "Unchanged source bytes",
+      "width": 32,
+      "height": 32
+    },
+    {
+      "file": "icons/paint.png",
+      "bytes": 2650,
+      "sha256": "084d0fd0e422e5d4933c0548dee313283d7731738ab307398ca1bed5162c5907",
+      "source_repository": "ShizukuIchi/winXP",
+      "source_revision": "856bb554b3667f62078010b4cee10cc2645761e1",
+      "source_url": "https://raw.githubusercontent.com/ShizukuIchi/winXP/856bb554b3667f62078010b4cee10cc2645761e1/src/assets/windowsIcons/680%2832x32%29.png",
+      "retrieval_url": "https://raw.githubusercontent.com/ShizukuIchi/winXP/856bb554b3667f62078010b4cee10cc2645761e1/src/assets/windowsIcons/680%2832x32%29.png",
+      "transformation": "Unchanged source bytes",
+      "width": 32,
+      "height": 32
+    },
+    {
+      "file": "icons/pictures.png",
+      "bytes": 2020,
+      "sha256": "f9ae1f444a8d7528b3399d8de9361c7f7ed950073c71f67fa9637cb5aefd2e32",
+      "source_repository": "ShizukuIchi/winXP",
+      "source_revision": "856bb554b3667f62078010b4cee10cc2645761e1",
+      "source_url": "https://raw.githubusercontent.com/ShizukuIchi/winXP/856bb554b3667f62078010b4cee10cc2645761e1/src/assets/windowsIcons/307%2832x32%29.png",
+      "retrieval_url": "https://raw.githubusercontent.com/ShizukuIchi/winXP/856bb554b3667f62078010b4cee10cc2645761e1/src/assets/windowsIcons/307%2832x32%29.png",
+      "transformation": "Unchanged source bytes",
+      "width": 32,
+      "height": 32
+    },
+    {
+      "file": "icons/recycle.png",
+      "bytes": 2803,
+      "sha256": "e655f72ef5ca4272fe3930c1727eaef78b3c2f440ddb263e45ad78bfd894f243",
+      "source_repository": "bartekl1/windows-ui-assets",
+      "source_revision": "21970f48b8f66b4d44742cb30388c1454512d681",
+      "source_url": "https://raw.githubusercontent.com/bartekl1/windows-ui-assets/21970f48b8f66b4d44742cb30388c1454512d681/Icons/Windows%20XP/ico/shell32.dll/ICON32_1.ico",
+      "retrieval_url": "https://api.github.com/repos/bartekl1/windows-ui-assets/contents/Icons/Windows%20XP/ico/shell32.dll/ICON32_1.ico?ref=21970f48b8f66b4d44742cb30388c1454512d681",
+      "transformation": "Native 48x48 32-bpp ICO frame decoded to RGBA PNG with original AND/alpha mask; no resampling",
+      "width": 48,
+      "height": 48
+    },
+    {
+      "file": "icons/restart.png",
+      "bytes": 1764,
+      "sha256": "8502e4e5f7c1dd7eed91b217cfc9a5a974176a6960ce952393f017616fbe21fb",
+      "source_repository": "ShizukuIchi/winXP",
+      "source_revision": "856bb554b3667f62078010b4cee10cc2645761e1",
+      "source_url": "https://raw.githubusercontent.com/ShizukuIchi/winXP/856bb554b3667f62078010b4cee10cc2645761e1/src/assets/windowsIcons/restart.ico",
+      "retrieval_url": "https://cdn.jsdelivr.net/gh/ShizukuIchi/winXP@856bb554b3667f62078010b4cee10cc2645761e1/src/assets/windowsIcons/restart.ico",
+      "transformation": "Native 48x48 8-bpp ICO frame decoded with original AND transparency mask; no resampling",
+      "width": 48,
+      "height": 48
+    },
+    {
+      "file": "icons/run.png",
+      "bytes": 979,
+      "sha256": "b3e840f17063d73c71ffc1b2d23dcb1dc5062ea02b7eabfc425cc08f0b56fd64",
+      "source_repository": "ShizukuIchi/winXP",
+      "source_revision": "856bb554b3667f62078010b4cee10cc2645761e1",
+      "source_url": "https://raw.githubusercontent.com/ShizukuIchi/winXP/856bb554b3667f62078010b4cee10cc2645761e1/src/assets/windowsIcons/743%2832x32%29.png",
+      "retrieval_url": "https://raw.githubusercontent.com/ShizukuIchi/winXP/856bb554b3667f62078010b4cee10cc2645761e1/src/assets/windowsIcons/743%2832x32%29.png",
+      "transformation": "Unchanged source bytes",
+      "width": 32,
+      "height": 32
+    },
+    {
+      "file": "icons/search.png",
+      "bytes": 1589,
+      "sha256": "26af3f47ae86756a21999bfbaf15f8f5f0f9da67af2bc50cf27c3b72f04915f1",
+      "source_repository": "ShizukuIchi/winXP",
+      "source_revision": "856bb554b3667f62078010b4cee10cc2645761e1",
+      "source_url": "https://raw.githubusercontent.com/ShizukuIchi/winXP/856bb554b3667f62078010b4cee10cc2645761e1/src/assets/windowsIcons/299%2832x32%29.png",
+      "retrieval_url": "https://raw.githubusercontent.com/ShizukuIchi/winXP/856bb554b3667f62078010b4cee10cc2645761e1/src/assets/windowsIcons/299%2832x32%29.png",
+      "transformation": "Unchanged source bytes",
+      "width": 32,
+      "height": 32
+    },
+    {
+      "file": "icons/settings.png",
+      "bytes": 2360,
+      "sha256": "b3e4a9af7eb86095791da456ccccd7fc7b5b6d5255e7219a6f9cadbaa35ce622",
+      "source_repository": "ShizukuIchi/winXP",
+      "source_revision": "856bb554b3667f62078010b4cee10cc2645761e1",
+      "source_url": "https://raw.githubusercontent.com/ShizukuIchi/winXP/856bb554b3667f62078010b4cee10cc2645761e1/src/assets/windowsIcons/300%2832x32%29.png",
+      "retrieval_url": "local alias; upstream source URL recorded separately",
+      "transformation": "Exact byte-copy alias of control.png",
+      "width": 32,
+      "height": 32,
+      "alias_of": "icons/control.png"
+    },
+    {
+      "file": "icons/shutdown.png",
+      "bytes": 2130,
+      "sha256": "db5dd6b856fe08cdf720aa1777285c3244a03619185b36c16a367de40957dd36",
+      "source_repository": "ShizukuIchi/winXP",
+      "source_revision": "856bb554b3667f62078010b4cee10cc2645761e1",
+      "source_url": "https://raw.githubusercontent.com/ShizukuIchi/winXP/856bb554b3667f62078010b4cee10cc2645761e1/src/assets/windowsIcons/310%2832x32%29.png",
+      "retrieval_url": "https://raw.githubusercontent.com/ShizukuIchi/winXP/856bb554b3667f62078010b4cee10cc2645761e1/src/assets/windowsIcons/310%2832x32%29.png",
+      "transformation": "Unchanged source bytes",
+      "width": 32,
+      "height": 32
+    },
+    {
+      "file": "icons/txt.png",
+      "bytes": 431,
+      "sha256": "7cc6ce56e5b8c704952dafec17aa46c193e25739b7d2d2cd6a45541f49de0240",
+      "source_repository": "bartekl1/windows-ui-assets",
+      "source_revision": "21970f48b8f66b4d44742cb30388c1454512d681",
+      "source_url": "https://raw.githubusercontent.com/bartekl1/windows-ui-assets/21970f48b8f66b4d44742cb30388c1454512d681/Icons/Windows%20XP/ico/shell32.dll/ICON1_1.ico",
+      "retrieval_url": "local alias; upstream source URL recorded separately",
+      "transformation": "Exact byte-copy alias of file.png",
+      "width": 48,
+      "height": 48,
+      "alias_of": "icons/file.png"
+    },
+    {
+      "file": "icons/user.png",
+      "bytes": 7154,
+      "sha256": "31ca3e532c240d58669923d56a6900f00c8420ad95107fecdc88ebaf2a7d8b9d",
+      "source_repository": "ShizukuIchi/winXP",
+      "source_revision": "856bb554b3667f62078010b4cee10cc2645761e1",
+      "source_url": "https://raw.githubusercontent.com/ShizukuIchi/winXP/856bb554b3667f62078010b4cee10cc2645761e1/src/assets/windowsIcons/user.png",
+      "retrieval_url": "https://raw.githubusercontent.com/ShizukuIchi/winXP/856bb554b3667f62078010b4cee10cc2645761e1/src/assets/windowsIcons/user.png",
+      "transformation": "Original 53x53 chess avatar cropped at (2,2) to 48x48; no scaling. Not the rubber duck avatar.",
+      "width": 48,
+      "height": 48
+    },
+    {
+      "file": "icons/volume.png",
+      "bytes": 672,
+      "sha256": "46e860624a6864d923420a216bb4f567b1cb063b2928a53c6eed1f9059cf2ea1",
+      "source_repository": "ShizukuIchi/winXP",
+      "source_revision": "856bb554b3667f62078010b4cee10cc2645761e1",
+      "source_url": "https://raw.githubusercontent.com/ShizukuIchi/winXP/856bb554b3667f62078010b4cee10cc2645761e1/src/assets/windowsIcons/120%2816x16%29.png",
+      "retrieval_url": "https://cdn.jsdelivr.net/gh/ShizukuIchi/winXP@856bb554b3667f62078010b4cee10cc2645761e1/src/assets/windowsIcons/120%2816x16%29.png",
+      "transformation": "Original 16x16 pixels centered on a transparent 32x32 canvas; no scaling or interpolation",
+      "width": 32,
+      "height": 32
+    },
+    {
+      "file": "icons/warning.png",
+      "bytes": 2895,
+      "sha256": "31cba8438dc56a6cf707be146431e41fbb00692b94eb7a0c94d4522f32df475f",
+      "source_repository": "B00merang-Artwork/Windows-XP",
+      "source_revision": "24e95ad2b12c55dd11883ee7066525527d944039",
+      "source_url": "https://raw.githubusercontent.com/B00merang-Artwork/Windows-XP/24e95ad2b12c55dd11883ee7066525527d944039/48x48/status/important.png",
+      "retrieval_url": "https://cdn.jsdelivr.net/gh/B00merang-Artwork/Windows-XP@24e95ad2b12c55dd11883ee7066525527d944039/48x48/status/important.png",
+      "transformation": "Unchanged source bytes",
+      "width": 48,
+      "height": 48
+    },
+    {
+      "file": "icons/windows-flag.png",
+      "bytes": 1363,
+      "sha256": "3686c7c544e2ce7c35b5a38730a6ce3076e67f8d314c8093168bb4cef1ce2224",
+      "source_repository": "dremin/RetroBar",
+      "source_revision": "master",
+      "source_url": "https://raw.githubusercontent.com/dremin/RetroBar/master/RetroBar/Resources/startxpblue.png",
+      "retrieval_url": "https://cdn.jsdelivr.net/gh/dremin/RetroBar@master/RetroBar/Resources/startxpblue.png",
+      "transformation": "Original 25x20 RGBA flag cropped to alpha bounds (0,1,20,19) and centered on transparent 24x24; original pixels unchanged",
+      "width": 24,
+      "height": 24
+    },
+    {
+      "file": "icons/windows.png",
+      "bytes": 1052,
+      "sha256": "71c8b4114797cf5c42d0f6e5ab7d3ec81bc73e7c10dd68911fc26796af2e7a9c",
+      "source_repository": "ShizukuIchi/winXP",
+      "source_revision": "856bb554b3667f62078010b4cee10cc2645761e1",
+      "source_url": "https://raw.githubusercontent.com/ShizukuIchi/winXP/856bb554b3667f62078010b4cee10cc2645761e1/src/assets/windowsIcons/windows.png",
+      "retrieval_url": "https://raw.githubusercontent.com/ShizukuIchi/winXP/856bb554b3667f62078010b4cee10cc2645761e1/src/assets/windowsIcons/windows.png",
+      "transformation": "Unchanged source bytes",
+      "width": 39,
+      "height": 22
+    },
+    {
+      "file": "logo/start-button-sprite.png",
+      "bytes": 10633,
+      "sha256": "91f62425dd043ca89d77f2de249630b4d19307890e26a9e272801b83a8dbdbec",
+      "source_repository": "dremin/RetroBar",
+      "source_revision": "master",
+      "source_url": "https://raw.githubusercontent.com/dremin/RetroBar/master/RetroBar/Resources/startxpbluebutton.png",
+      "retrieval_url": "https://cdn.jsdelivr.net/gh/dremin/RetroBar@master/RetroBar/Resources/startxpbluebutton.png",
+      "transformation": "Unchanged 99x99 source image; three vertically stacked 99x33 button states, without text/flag",
+      "width": 99,
+      "height": 99
+    },
+    {
+      "file": "logo/start-button.png",
+      "bytes": 6605,
+      "sha256": "43b9dadd77bffce7621091865a2c9d5546d190237b95ac24de5c84f4a639afc2",
+      "source_repository": "ShizukuIchi/winXP",
+      "source_revision": "856bb554b3667f62078010b4cee10cc2645761e1",
+      "source_url": "https://raw.githubusercontent.com/ShizukuIchi/winXP/856bb554b3667f62078010b4cee10cc2645761e1/src/assets/windowsIcons/start.png",
+      "retrieval_url": "https://raw.githubusercontent.com/ShizukuIchi/winXP/856bb554b3667f62078010b4cee10cc2645761e1/src/assets/windowsIcons/start.png",
+      "transformation": "Unchanged source bytes",
+      "width": 106,
+      "height": 34
+    },
+    {
+      "file": "logo/windows-logo.png",
+      "bytes": 1052,
+      "sha256": "71c8b4114797cf5c42d0f6e5ab7d3ec81bc73e7c10dd68911fc26796af2e7a9c",
+      "source_repository": "ShizukuIchi/winXP",
+      "source_revision": "856bb554b3667f62078010b4cee10cc2645761e1",
+      "source_url": "https://raw.githubusercontent.com/ShizukuIchi/winXP/856bb554b3667f62078010b4cee10cc2645761e1/src/assets/windowsIcons/windows.png",
+      "retrieval_url": "local alias; upstream source URL recorded separately",
+      "transformation": "Exact byte-copy alias of icons/windows.png",
+      "width": 39,
+      "height": 22,
+      "alias_of": "icons/windows.png"
+    },
+    {
+      "file": "sounds/startup.wav",
+      "bytes": 424644,
+      "sha256": "8f859ebb90247036ced11db854848abe1434dc3ffdfa5795f7c5f06db9a423d5",
+      "source_repository": "bartekl1/windows-ui-assets",
+      "source_revision": "21970f48b8f66b4d44742cb30388c1454512d681",
+      "source_url": "https://raw.githubusercontent.com/bartekl1/windows-ui-assets/21970f48b8f66b4d44742cb30388c1454512d681/Sounds/Windows%20XP/Windows%20XP%20Startup.wav",
+      "retrieval_url": "https://raw.githubusercontent.com/bartekl1/windows-ui-assets/21970f48b8f66b4d44742cb30388c1454512d681/Sounds/Windows%20XP/Windows%20XP%20Startup.wav",
+      "transformation": "Unchanged source bytes",
+      "channels": 2,
+      "sample_rate": 22050,
+      "sample_width_bytes": 2,
+      "duration_seconds": 4.8141
+    },
+    {
+      "file": "vendor/PerfectDOSVGA437Win.woff",
+      "bytes": 23624,
+      "sha256": "16b1c3a49a574adf7276127201911b5c862c5e7f1e87c2f619241d93b1a7d0ec",
+      "source_repository": "botoxparty/XP.css",
+      "source_version": "0.2.6",
+      "source_url": "https://registry.npmjs.org/xp.css/-/xp.css-0.2.6.tgz",
+      "retrieval_url": "https://registry.npmjs.org/xp.css/-/xp.css-0.2.6.tgz",
+      "transformation": "Unchanged package file"
+    },
+    {
+      "file": "vendor/PerfectDOSVGA437Win.woff2",
+      "bytes": 17348,
+      "sha256": "1499ed0e99813c4df5081f65ed9036b7890f42f8784ce42c87a57e06f0292a84",
+      "source_repository": "botoxparty/XP.css",
+      "source_version": "0.2.6",
+      "source_url": "https://registry.npmjs.org/xp.css/-/xp.css-0.2.6.tgz",
+      "retrieval_url": "https://registry.npmjs.org/xp.css/-/xp.css-0.2.6.tgz",
+      "transformation": "Unchanged package file"
+    },
+    {
+      "file": "vendor/XP.css-package.json",
+      "bytes": 1227,
+      "sha256": "b92b5eca8a241c95be37aeebbdd0334b543930d5009dc3032696cd625fda7264",
+      "source_repository": "botoxparty/XP.css",
+      "source_version": "0.2.6",
+      "source_url": "https://registry.npmjs.org/xp.css/-/xp.css-0.2.6.tgz",
+      "retrieval_url": "https://api.github.com/repos/botoxparty/XP.css/git/blobs/984d34710b9a5e22b36dfa94291940d502569b6b",
+      "transformation": "Upstream repository package metadata"
+    },
+    {
+      "file": "vendor/ms_sans_serif.woff",
+      "bytes": 8540,
+      "sha256": "11318ea166b8c0112088af3fa038da18071a3fe93d0a39c894998a940e804ba0",
+      "source_repository": "botoxparty/XP.css",
+      "source_version": "0.2.6",
+      "source_url": "https://registry.npmjs.org/xp.css/-/xp.css-0.2.6.tgz",
+      "retrieval_url": "https://registry.npmjs.org/xp.css/-/xp.css-0.2.6.tgz",
+      "transformation": "Unchanged package file"
+    },
+    {
+      "file": "vendor/ms_sans_serif.woff2",
+      "bytes": 6508,
+      "sha256": "11b5a68acb6b967d1faa5a3f58432028e9c9cada37c8778d9dcc7415dca73a32",
+      "source_repository": "botoxparty/XP.css",
+      "source_version": "0.2.6",
+      "source_url": "https://registry.npmjs.org/xp.css/-/xp.css-0.2.6.tgz",
+      "retrieval_url": "https://registry.npmjs.org/xp.css/-/xp.css-0.2.6.tgz",
+      "transformation": "Unchanged package file"
+    },
+    {
+      "file": "vendor/ms_sans_serif_bold.woff",
+      "bytes": 8304,
+      "sha256": "e7b28b601df431c5f7b62c466380ac9869395eacf4c9fafec5f4d7a67040e963",
+      "source_repository": "botoxparty/XP.css",
+      "source_version": "0.2.6",
+      "source_url": "https://registry.npmjs.org/xp.css/-/xp.css-0.2.6.tgz",
+      "retrieval_url": "https://registry.npmjs.org/xp.css/-/xp.css-0.2.6.tgz",
+      "transformation": "Unchanged package file"
+    },
+    {
+      "file": "vendor/ms_sans_serif_bold.woff2",
+      "bytes": 6264,
+      "sha256": "5f3fbc5790b315fc158b749078e7fd1d74e1f9b463f6b7266c1908cb82a450ae",
+      "source_repository": "botoxparty/XP.css",
+      "source_version": "0.2.6",
+      "source_url": "https://registry.npmjs.org/xp.css/-/xp.css-0.2.6.tgz",
+      "retrieval_url": "https://registry.npmjs.org/xp.css/-/xp.css-0.2.6.tgz",
+      "transformation": "Unchanged package file"
+    },
+    {
+      "file": "vendor/xp-controls.css",
+      "bytes": 167811,
+      "sha256": "0a865b210cc0449b9c9079ffeb9019c4c31a5e8295a379cba646ec8bc257feb2",
+      "source_repository": "botoxparty/XP.css",
+      "source_version": "0.2.6",
+      "source_url": "https://registry.npmjs.org/xp.css/-/xp.css-0.2.6.tgz",
+      "retrieval_url": "https://registry.npmjs.org/xp.css/-/xp.css-0.2.6.tgz",
+      "transformation": "Scoped selector adaptation; only .xp-button, named title buttons background images, and original WebKit scrollbars; no global body/button rules; 25 SVG data URLs validated"
+    },
+    {
+      "file": "vendor/xp.css",
+      "bytes": 256202,
+      "sha256": "b2a9ff8c8c1a608d7d0aecc707874f2a60af73d891c4a011a29b04a1e1b5c173",
+      "source_repository": "botoxparty/XP.css",
+      "source_version": "0.2.6",
+      "source_url": "https://registry.npmjs.org/xp.css/-/xp.css-0.2.6.tgz",
+      "retrieval_url": "https://registry.npmjs.org/xp.css/-/xp.css-0.2.6.tgz",
+      "transformation": "Unchanged package file"
+    },
+    {
+      "file": "wallpapers/bliss-original.bmp",
+      "bytes": 1440054,
+      "sha256": "a7fe06971e9b8755ba46074d6a6a67087f264ba0386e24515f79f59388d930bb",
+      "source_repository": "bartekl1/windows-ui-assets",
+      "source_revision": "21970f48b8f66b4d44742cb30388c1454512d681",
+      "source_url": "https://raw.githubusercontent.com/bartekl1/windows-ui-assets/21970f48b8f66b4d44742cb30388c1454512d681/Wallpapers/Windows%20XP/Desktop/Bliss.bmp",
+      "retrieval_url": "https://cdn.jsdelivr.net/gh/bartekl1/windows-ui-assets@21970f48b8f66b4d44742cb30388c1454512d681/Wallpapers/Windows%20XP/Desktop/Bliss.bmp",
+      "transformation": "Unchanged native XP 800x600 BMP; included as exact system-crop reference",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "wallpapers/bliss.jpg",
+      "bytes": 2458180,
+      "sha256": "b8bff05fa22f5d975761aa328567b7cd412f94e6dda9b6f9948584ad01023222",
+      "source_repository": "wieslawsoltes/WinXp",
+      "source_revision": "f4e58850b8e147433b7a0052dc178892778cd1c4",
+      "source_url": "https://raw.githubusercontent.com/wieslawsoltes/WinXp/f4e58850b8e147433b7a0052dc178892778cd1c4/dist/assets/bliss.jpg",
+      "retrieval_url": "https://api.github.com/repos/wieslawsoltes/WinXp/git/blobs/1b39a571d707190eefeee15a168d8262576df11a",
+      "transformation": "Unchanged JPEG bytes downloaded through GitHub blob API. High-resolution mirror associated with a third-party scan; original scan provenance not independently verified.",
+      "width": 4510,
+      "height": 3627
+    },
+    {
+      "file": "cursors/xp-size-ns.png",
+      "bytes": 142,
+      "sha256": "20e67517e15695306fa9a393ed43eeca8ca448d88a71fb6621e8f2148c32e656",
+      "source_repository": "bartekl1/windows-ui-assets",
+      "source_revision": "21970f48b8f66b4d44742cb30388c1454512d681",
+      "source_url": "https://raw.githubusercontent.com/bartekl1/windows-ui-assets/21970f48b8f66b4d44742cb30388c1454512d681/Cursors/Windows%20XP/size4_r.cur",
+      "retrieval_url": "https://api.github.com/repos/bartekl1/windows-ui-assets/git/blobs/4f33478c62b71b5b7207178800f7c23e6c8ec652",
+      "transformation": "Decoded original 1-bit CUR XOR/AND bitmap to lossless RGBA PNG; logical orientation verified from actual pixels. Original CUR retained.",
+      "width": 32,
+      "height": 32,
+      "hotspot": [
+        15,
+        16
+      ]
+    },
+    {
+      "file": "cursors/xp-size-ew.png",
+      "bytes": 143,
+      "sha256": "f04fb73f46b5fa3d9e50361ce54237ea573fc243e8628cf5cd8242300ffc596b",
+      "source_repository": "bartekl1/windows-ui-assets",
+      "source_revision": "21970f48b8f66b4d44742cb30388c1454512d681",
+      "source_url": "https://raw.githubusercontent.com/bartekl1/windows-ui-assets/21970f48b8f66b4d44742cb30388c1454512d681/Cursors/Windows%20XP/size3_r.cur",
+      "retrieval_url": "https://api.github.com/repos/bartekl1/windows-ui-assets/git/blobs/95df853376fbaa0b7b151ac3c7b6bf3457210ad5",
+      "transformation": "Decoded original 1-bit CUR XOR/AND bitmap to lossless RGBA PNG; logical orientation verified from actual pixels. Original CUR retained.",
+      "width": 32,
+      "height": 32,
+      "hotspot": [
+        16,
+        16
+      ]
+    },
+    {
+      "file": "cursors/xp-size-nwse.png",
+      "bytes": 144,
+      "sha256": "2cb917702c7ed29ea9801e40358cf862d03c1b8af4f51161f4677c80ab38e4d3",
+      "source_repository": "bartekl1/windows-ui-assets",
+      "source_revision": "21970f48b8f66b4d44742cb30388c1454512d681",
+      "source_url": "https://raw.githubusercontent.com/bartekl1/windows-ui-assets/21970f48b8f66b4d44742cb30388c1454512d681/Cursors/Windows%20XP/size2_r.cur",
+      "retrieval_url": "https://api.github.com/repos/bartekl1/windows-ui-assets/git/blobs/25a51d741430a22d556f4555dbd96df207c8cf5d",
+      "transformation": "Decoded original 1-bit CUR XOR/AND bitmap to lossless RGBA PNG; logical orientation verified from actual pixels. Original CUR retained.",
+      "width": 32,
+      "height": 32,
+      "hotspot": [
+        16,
+        16
+      ]
+    },
+    {
+      "file": "cursors/xp-size-nesw.png",
+      "bytes": 149,
+      "sha256": "b84b71c71c4ba0120b753546dabbbed2e528c46f950bd4f7075af24aeb3770e1",
+      "source_repository": "bartekl1/windows-ui-assets",
+      "source_revision": "21970f48b8f66b4d44742cb30388c1454512d681",
+      "source_url": "https://raw.githubusercontent.com/bartekl1/windows-ui-assets/21970f48b8f66b4d44742cb30388c1454512d681/Cursors/Windows%20XP/size1_r.cur",
+      "retrieval_url": "https://raw.githubusercontent.com/bartekl1/windows-ui-assets/21970f48b8f66b4d44742cb30388c1454512d681/Cursors/Windows%20XP/size1_r.cur",
+      "transformation": "Decoded original 1-bit CUR XOR/AND bitmap to lossless RGBA PNG; logical orientation verified from actual pixels. Original CUR retained.",
+      "width": 32,
+      "height": 32,
+      "hotspot": [
+        16,
+        16
+      ]
+    },
+    {
+      "file": "cursors/xp-move.png",
+      "bytes": 188,
+      "sha256": "e7595e4dee6e1d783b4fdff296f63e3d5a208780a7dfa8aaf92cd47624cad66e",
+      "source_repository": "bartekl1/windows-ui-assets",
+      "source_revision": "21970f48b8f66b4d44742cb30388c1454512d681",
+      "source_url": "https://raw.githubusercontent.com/bartekl1/windows-ui-assets/21970f48b8f66b4d44742cb30388c1454512d681/Cursors/Windows%20XP/move_r.cur",
+      "retrieval_url": "https://api.github.com/repos/bartekl1/windows-ui-assets/git/blobs/8d5ff0abd38a1f9d6a73c51e94fae9dac86d4dba",
+      "transformation": "Decoded original 1-bit CUR XOR/AND bitmap to lossless RGBA PNG; logical orientation verified from actual pixels. Original CUR retained.",
+      "width": 32,
+      "height": 32,
+      "hotspot": [
+        15,
+        16
+      ]
+    }
+  ]
+}

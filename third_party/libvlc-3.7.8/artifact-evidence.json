@@ -1,0 +1,517 @@
+{
+  "reviewDate": "2026-12-07",
+  "aar": {
+    "path": "app/vendor/libvlc-all-3.7.8.aar",
+    "bytes": 92582960,
+    "sha256": "ee3392ee90b8dc36bee683191aed1c77a250e8329b8688630d05f8f9486ed726",
+    "entries": [
+      {
+        "path": "R.txt",
+        "bytes": 509,
+        "sha256": "73ddd5a414469d2a6d2a178c70dd8c256c49a3a564c9494285530ee41eefd9aa"
+      },
+      {
+        "path": "AndroidManifest.xml",
+        "bytes": 254,
+        "sha256": "bbdbc455da523c72d514828a5dd1774992686faf8dc4e511c2a228d43108164f"
+      },
+      {
+        "path": "classes.jar",
+        "bytes": 154763,
+        "sha256": "ab03f5fec8bdc1ead9abd3656b8d9746ed2a4ddf676e6e4ffe15591c11d27b08"
+      },
+      {
+        "path": "res/layout/player_remote.xml",
+        "bytes": 1306,
+        "sha256": "6fe2b1fcf60bc4fa428daabe24f6543acee6025bcb40df0bbd13d1203a0c25b9"
+      },
+      {
+        "path": "res/layout/surface_view.xml",
+        "bytes": 208,
+        "sha256": "4acc1cc9a322747625f64f5b467152fe6769e9d253f4a5c35467a4ba524052dd"
+      },
+      {
+        "path": "res/layout/texture_view.xml",
+        "bytes": 208,
+        "sha256": "898e14f67ff69fe40fd8c9c76ca642f34c474932a71193db4d06fcccc0fbc412"
+      },
+      {
+        "path": "res/layout/vlc_video_layout.xml",
+        "bytes": 1219,
+        "sha256": "bf3ca81c2772b0d52546a40e89066a449051db7367d28b92433a3f2a631a944c"
+      },
+      {
+        "path": "res/values/values.xml",
+        "bytes": 261,
+        "sha256": "c71128ecd4a0f2aff86c11f174e4e0430a0860a65d2605301b9a52e863f55f12"
+      },
+      {
+        "path": "assets/hrtfs/dodeca_and_7channel_3DSL_HRTF.sofa",
+        "bytes": 92388,
+        "sha256": "05ca927052cf83663b29546b06998b03ea7fbcd288f7c99e7af8b215ac77ec4e"
+      },
+      {
+        "path": "assets/lua/meta/art/00_musicbrainz.lua",
+        "bytes": 3186,
+        "sha256": "9a215c78cb9610ad7303e81e24a0dca06a7fd8fe8d3471bbc8fd362aeb5f376d"
+      },
+      {
+        "path": "assets/lua/meta/art/01_googleimage.lua",
+        "bytes": 1758,
+        "sha256": "eec96b23dc5d06398416267120faf373ee24399092cc45976b03f83026e92f56"
+      },
+      {
+        "path": "assets/lua/meta/art/02_frenchtv.lua",
+        "bytes": 4918,
+        "sha256": "1908d9c3f3d1d98ac4e92bae261842f75cc9989ec0542d74853535f45111f2f9"
+      },
+      {
+        "path": "assets/lua/meta/art/03_lastfm.lua",
+        "bytes": 1974,
+        "sha256": "d6480b6eb49ad44b1a918a30d99148f2bc2c06462aa849c3adbbe4e6e66c0cfe"
+      },
+      {
+        "path": "assets/lua/meta/reader/filename.lua",
+        "bytes": 1676,
+        "sha256": "9f6994f0d70fe6c2669cd1a0eebcb1462bb5aa242d20f964dcf9c343e93c2c3f"
+      },
+      {
+        "path": "assets/lua/modules/common.lua",
+        "bytes": 5917,
+        "sha256": "d7d75e53436388421503edfb3f69db421ab963be7ddff216855c24eed54112bc"
+      },
+      {
+        "path": "assets/lua/modules/dkjson.lua",
+        "bytes": 25741,
+        "sha256": "c4f856860f3bcbbb249aa839c1412a26f6a2dd881f623404ad09296122622b5a"
+      },
+      {
+        "path": "assets/lua/modules/sandbox.lua",
+        "bytes": 4500,
+        "sha256": "ee5624ed0678fdb557d19606183b6761b08b83b5f34036572169aa2720e72315"
+      },
+      {
+        "path": "assets/lua/modules/simplexml.lua",
+        "bytes": 3867,
+        "sha256": "4fe5fd276c53f560b84e72e25a6c74287692fd05dedf0ead1022f674b1dfd9fb"
+      },
+      {
+        "path": "assets/lua/playlist/anevia_streams.lua",
+        "bytes": 3660,
+        "sha256": "b1666080cd2be5d94128b851ba462871e82ae30a5a76dcb56e8f7810cb1ed660"
+      },
+      {
+        "path": "assets/lua/playlist/anevia_xml.lua",
+        "bytes": 3618,
+        "sha256": "a3472f6990437879ea83bc5e3aa644fe5a37d59658a69305163adeb373b2d670"
+      },
+      {
+        "path": "assets/lua/playlist/appletrailers.lua",
+        "bytes": 4229,
+        "sha256": "ceafcc751d0d4970650a35f7ec95db18aa41fe8d78580f5434b02ffddc860cb9"
+      },
+      {
+        "path": "assets/lua/playlist/bbc_co_uk.lua",
+        "bytes": 1508,
+        "sha256": "2e2ed6ca2bc9315c8f2ea4851ed0376c8657291e820717dcfce5f3ebc6a0be45"
+      },
+      {
+        "path": "assets/lua/playlist/break.lua",
+        "bytes": 1982,
+        "sha256": "3638c12d0b27a71c1e9a66955c8293597e44369735571c22b2847eff78205c44"
+      },
+      {
+        "path": "assets/lua/playlist/cue.lua",
+        "bytes": 4381,
+        "sha256": "a37d69bb2a39afd60c2398df5415aa517fbec9bedbdf7ba3b1f0ded0d95a35bc"
+      },
+      {
+        "path": "assets/lua/playlist/dailymotion.lua",
+        "bytes": 4285,
+        "sha256": "4734bad74164110eaff14b984eef493912480fd25b8cbecb3749681698959efa"
+      },
+      {
+        "path": "assets/lua/playlist/extreme.lua",
+        "bytes": 3714,
+        "sha256": "32412bd8da2c0579901f997250567fcb514e83d2efe880199465732f7470300b"
+      },
+      {
+        "path": "assets/lua/playlist/france2.lua",
+        "bytes": 2124,
+        "sha256": "dd8f32ac41e6d48f17d9059ac328c19e379150a7224e82149430cff45621722d"
+      },
+      {
+        "path": "assets/lua/playlist/jamendo.lua",
+        "bytes": 3127,
+        "sha256": "5a20a540bd3f43235e090d6b8a09b838bf11eb3bb26dc4060f8c3e657388d3b0"
+      },
+      {
+        "path": "assets/lua/playlist/katsomo.lua",
+        "bytes": 2872,
+        "sha256": "e53242553f6db21f7ec568b980449f36c4a1369075c29d1f383fe219e50df469"
+      },
+      {
+        "path": "assets/lua/playlist/koreus.lua",
+        "bytes": 3910,
+        "sha256": "3e8014e1d1cade8b18d0aa90b1e7305708bee39f35b1bbe1e3758f74dd7047d4"
+      },
+      {
+        "path": "assets/lua/playlist/lelombrik.lua",
+        "bytes": 2021,
+        "sha256": "0cac4d157eae559720cf8dc401a7b27b62f7fa029be44abf9ca5618219c55b79"
+      },
+      {
+        "path": "assets/lua/playlist/liveleak.lua",
+        "bytes": 3003,
+        "sha256": "53eb0d987a6742403e941ea28b24e3206a7c23945a5a4a3a326249d569160369"
+      },
+      {
+        "path": "assets/lua/playlist/metacafe.lua",
+        "bytes": 2191,
+        "sha256": "9cfe36933763bb7c633c7c96fa71b65cdafe98c48790b3091d6c01598d47127d"
+      },
+      {
+        "path": "assets/lua/playlist/mpora.lua",
+        "bytes": 2583,
+        "sha256": "52b43d9cec1810cf0e6afeeeabae8d9b909830440afd79e8bcf50851ffa4b04f"
+      },
+      {
+        "path": "assets/lua/playlist/newgrounds.lua",
+        "bytes": 2562,
+        "sha256": "ea15ebf4e368ff0c816d55c5d7143380cb838a94937c503a95ffde3e6e463907"
+      },
+      {
+        "path": "assets/lua/playlist/pinkbike.lua",
+        "bytes": 2117,
+        "sha256": "95677512bfb98962fccb9bce8854fa07bc6076b958f0766c031d9f913013ad74"
+      },
+      {
+        "path": "assets/lua/playlist/rockbox_fm_presets.lua",
+        "bytes": 1445,
+        "sha256": "b92b9cbf68456a3792bfdb4fa75efae5b59be60efa2547985915c1042ca56d93"
+      },
+      {
+        "path": "assets/lua/playlist/soundcloud.lua",
+        "bytes": 4465,
+        "sha256": "ba38d814dc6d75a0fa80f555fce132b86d8bb01fa3dced6f232e49f185931a3d"
+      },
+      {
+        "path": "assets/lua/playlist/twitch.lua",
+        "bytes": 6079,
+        "sha256": "51a1a1ad502cf313d1befce19040fff36889038b81a1d1fbb815e808cfdd34a2"
+      },
+      {
+        "path": "assets/lua/playlist/vimeo.lua",
+        "bytes": 4144,
+        "sha256": "91d6a9bf01380ede2c29a0c1af3fae769bace9263284fbdc4e1e15830cf45a00"
+      },
+      {
+        "path": "assets/lua/playlist/vocaroo.lua",
+        "bytes": 1762,
+        "sha256": "56a9dd230cffb2660c3661279c59ad962e89d3b42b47a83ba5ba632480f2806d"
+      },
+      {
+        "path": "assets/lua/playlist/zapiks.lua",
+        "bytes": 3016,
+        "sha256": "63c3a07413a2de46aecf9741c23feb965a40b22ee1f317fbf8887d8599e80057"
+      },
+      {
+        "path": "META-INF/com/android/build/gradle/aar-metadata.properties",
+        "bytes": 157,
+        "sha256": "08ee81351e24d5fb98490f59522c587e5fbaf50b7794a721d6fb021a08368cc6"
+      },
+      {
+        "path": "jni/arm64-v8a/libc++_shared.so",
+        "bytes": 9290184,
+        "sha256": "0c52cfab2df0d957d8b346a2bdc5ae8d71feca2591924d77e1cd724d5bf74352"
+      },
+      {
+        "path": "jni/arm64-v8a/libvlc.so",
+        "bytes": 45875392,
+        "sha256": "ff467e3014a794bd97e59bf0088180588014b76bad8e40cc08aa32df22fe9d45"
+      },
+      {
+        "path": "jni/arm64-v8a/libvlcjni.so",
+        "bytes": 101104,
+        "sha256": "956cc34ec81f798accb84fce707267d0247821a29af64ab20e129ff320f90c4c"
+      },
+      {
+        "path": "jni/armeabi-v7a/libc++_shared.so",
+        "bytes": 554808,
+        "sha256": "092a44574c247982e265743acb1227e11a2f079a765814fef1b627dbfb2b79d5"
+      },
+      {
+        "path": "jni/armeabi-v7a/libvlc.so",
+        "bytes": 39822028,
+        "sha256": "297cc63d89d42767608d9f917af3cc62dbb68dc131b902409b181a10d61e2905"
+      },
+      {
+        "path": "jni/armeabi-v7a/libvlcjni.so",
+        "bytes": 83496,
+        "sha256": "55122290e190d8b3dd5578fc50cd5583a38e16313c44715a82618a3224610ef1"
+      },
+      {
+        "path": "jni/x86/libc++_shared.so",
+        "bytes": 931652,
+        "sha256": "3051dd001301b81024779099e11f657f10e983d02aa1b16f18e711ec33685314"
+      },
+      {
+        "path": "jni/x86/libvlc.so",
+        "bytes": 49799728,
+        "sha256": "39adcdb7702d14bcbc171438d256c65ea4e117b33284faef9b8ae03212e044a2"
+      },
+      {
+        "path": "jni/x86/libvlcjni.so",
+        "bytes": 116200,
+        "sha256": "85c141b4acd3670f92432e879b4dede5d9f02b848db9fe2d669262a87f3b35da"
+      },
+      {
+        "path": "jni/x86_64/libc++_shared.so",
+        "bytes": 9015544,
+        "sha256": "e28cb9e0f456caf8498d0e8562b3ac3f73bf78c07555a52b5602396f240abec3"
+      },
+      {
+        "path": "jni/x86_64/libvlc.so",
+        "bytes": 54389392,
+        "sha256": "0d09fc40ebef0a5b083f4f0d1924910dba29648e2747a9f24442aadbc9a44bf4"
+      },
+      {
+        "path": "jni/x86_64/libvlcjni.so",
+        "bytes": 97104,
+        "sha256": "d3b67d1baa91feacd0fc6cf8f6d054ecc3240693e5bb03c20ec46584a9542322"
+      }
+    ]
+  },
+  "mavenSources": {
+    "path": "third_party/libvlc-3.7.8/libvlc-all-3.7.8-sources.jar",
+    "sha256": "be3cc8d3f8f6db59d7ae050dd4fc818290ceee1416512253f1e5a0ac06071809",
+    "entries": [
+      {
+        "path": "META-INF/MANIFEST.MF",
+        "bytes": 25,
+        "sha256": "566ad1a80220026d05099562645ce968ff0e7c36cde22634332605bb34cc3eff"
+      },
+      {
+        "path": "org/videolan/libvlc/AWindow.java",
+        "bytes": 27120,
+        "sha256": "298eddf8f3cbf8a122a42bb2df684b08bb5553e0dd4b7e689b32778a969ba670"
+      },
+      {
+        "path": "org/videolan/libvlc/Dialog.java",
+        "bytes": 14869,
+        "sha256": "fd1d9dc403fdb04fb8012a8bfc099e7f6cdb34af636c8f46fa1be4034e041b39"
+      },
+      {
+        "path": "org/videolan/libvlc/FactoryManager.java",
+        "bytes": 1313,
+        "sha256": "b21aa5a1d37e7811c7a54d01c2c4cb43347eec27b7216b6c02039c6cf9b20a14"
+      },
+      {
+        "path": "org/videolan/libvlc/LibVLC.java",
+        "bytes": 6546,
+        "sha256": "afa8cc38abf6e70de376a15d875bb1640e6ab65c8d743f9a09595392eae6d59d"
+      },
+      {
+        "path": "org/videolan/libvlc/LibVLCFactory.java",
+        "bytes": 609,
+        "sha256": "bddaf25a83b90333b70f3d5e077b850dee2652cf4afcb83ae14410e756dcdcc4"
+      },
+      {
+        "path": "org/videolan/libvlc/Media.java",
+        "bytes": 21461,
+        "sha256": "9a3f1e25ca446c9b2991fd9b277c655d977212f3e3aba076200bb5656728b27f"
+      },
+      {
+        "path": "org/videolan/libvlc/MediaDiscoverer.java",
+        "bytes": 5509,
+        "sha256": "2313c8689637104945eab45441f8fb80476921c8b7490a7bf761eee67c4df884"
+      },
+      {
+        "path": "org/videolan/libvlc/MediaFactory.java",
+        "bytes": 904,
+        "sha256": "4793544a54007084aee4ef4a4793629b555563aab68a9252b0b1479026ff755f"
+      },
+      {
+        "path": "org/videolan/libvlc/MediaList.java",
+        "bytes": 5960,
+        "sha256": "e1f659fb2be7ba47a7b10d1bbb64af9ef383ad63673bd82e59c61728387cbf25"
+      },
+      {
+        "path": "org/videolan/libvlc/MediaPlayer.java",
+        "bytes": 49364,
+        "sha256": "c5103c5407fa81ad27c07b80b510fb211c13f07f828ec358201bd01229343a99"
+      },
+      {
+        "path": "org/videolan/libvlc/RendererDiscoverer.java",
+        "bytes": 5571,
+        "sha256": "69af7abbeb8a5b1e2c0db3ccbf82f79f1f1cb08b890b024205717acf8e53b20e"
+      },
+      {
+        "path": "org/videolan/libvlc/RendererItem.java",
+        "bytes": 1548,
+        "sha256": "6980dc65bf54650f5d96450d74ad7f466d075ed85ebaa28d742ac707e1d194ab"
+      },
+      {
+        "path": "org/videolan/libvlc/VLCObject.java",
+        "bytes": 6166,
+        "sha256": "ff21f5b021a1817aa6494e47d2926e8776fdefaab2b211bb36fbe30e0969612b"
+      },
+      {
+        "path": "org/videolan/libvlc/VideoHelper.java",
+        "bytes": 14330,
+        "sha256": "59494d87f96609c5d92d514860de1647024025f0090c977ba8d03026b9783785"
+      },
+      {
+        "path": "org/videolan/libvlc/interfaces/AbstractVLCEvent.java",
+        "bytes": 2509,
+        "sha256": "169a9c404b13e879e8fd4b0a3387b1dfd6a4de1377a7633e3196b0e485c02614"
+      },
+      {
+        "path": "org/videolan/libvlc/interfaces/IComponentFactory.java",
+        "bytes": 81,
+        "sha256": "b0c96b12f43d371e94628a9b69818b699ca69403140ec8b95b37348a56fecf65"
+      },
+      {
+        "path": "org/videolan/libvlc/interfaces/ILibVLC.java",
+        "bytes": 287,
+        "sha256": "3f4e6108b7fdea53869a5db6b90492dc80e45a9cb976ad88f7dd63485fcf062e"
+      },
+      {
+        "path": "org/videolan/libvlc/interfaces/ILibVLCFactory.java",
+        "bytes": 329,
+        "sha256": "19046ed23bff06ec3099024371871e8ad9007602d48f378985d4d7f2797b9be4"
+      },
+      {
+        "path": "org/videolan/libvlc/interfaces/IMedia.java",
+        "bytes": 12251,
+        "sha256": "5bff8fdad1e1e859ad73ce68ae9dbccbe95221dd3e39a8c9b80fe2b2a2511863"
+      },
+      {
+        "path": "org/videolan/libvlc/interfaces/IMediaFactory.java",
+        "bytes": 537,
+        "sha256": "cdfec0b905fa5e1ea827903c9adf217383efa10cc7fe12bb109fd8e4bcc92c02"
+      },
+      {
+        "path": "org/videolan/libvlc/interfaces/IMediaList.java",
+        "bytes": 1724,
+        "sha256": "9777ccaff5470655b7d60110f96cc430ed9520418999d607014cd5fefdc2920c"
+      },
+      {
+        "path": "org/videolan/libvlc/interfaces/IVLCObject.java",
+        "bytes": 197,
+        "sha256": "55c2ce066d5480f802f966815e68c665b7999f6b5678d34a7f16c8b3720c44ff"
+      },
+      {
+        "path": "org/videolan/libvlc/interfaces/IVLCVout.java",
+        "bytes": 7547,
+        "sha256": "0bd58f6ff94db3516afff5a239f3be62c184b07dcbe5c8b8c7b59fa40cc4cc22"
+      },
+      {
+        "path": "org/videolan/libvlc/media/MediaPlayer.java",
+        "bytes": 11551,
+        "sha256": "7899e8bde857c63ae2d6023c1d02005ab59a869dafef2541be53f2ce91b9f9bf"
+      },
+      {
+        "path": "org/videolan/libvlc/media/VideoView.java",
+        "bytes": 5827,
+        "sha256": "aaa259c7c0497db0d01907dc69b85fdb157ceee01caf5533978c667dae675572"
+      },
+      {
+        "path": "org/videolan/libvlc/stubs/StubLibVLC.java",
+        "bytes": 524,
+        "sha256": "6d3f67c99fd9114ee519d8b605d21d27428a0b38d9c6306e6992ebe4d590a73d"
+      },
+      {
+        "path": "org/videolan/libvlc/stubs/StubLibVLCFactory.java",
+        "bytes": 514,
+        "sha256": "c009a4277aa6486e25d3d61ef7e148b90ce397c0cbf3b8f6df2d867c1a9d799e"
+      },
+      {
+        "path": "org/videolan/libvlc/stubs/StubMedia.java",
+        "bytes": 3373,
+        "sha256": "ee9967eb756c42eae485c867f46d6efeeaa9f822cefb5405f73a8547f741fc16"
+      },
+      {
+        "path": "org/videolan/libvlc/stubs/StubMediaFactory.java",
+        "bytes": 929,
+        "sha256": "49a5af8225a0afcccaf0a1d6d09f4b9bc1d0e027c27c8bee17b9451fed134387"
+      },
+      {
+        "path": "org/videolan/libvlc/stubs/StubMediaList.java",
+        "bytes": 577,
+        "sha256": "83ebd3802708a31384bea316141cab799a3339db99e6777689a3697ef34b19ae"
+      },
+      {
+        "path": "org/videolan/libvlc/stubs/StubVLCObject.java",
+        "bytes": 548,
+        "sha256": "59699e9ffa0bfd95602228270552d4a7bf4219b1bf5a022b4f2ed8e392e87a83"
+      },
+      {
+        "path": "org/videolan/libvlc/util/AndroidUtil.java",
+        "bytes": 3430,
+        "sha256": "270dcaa6d754b39d98b6fbab4940af303e1ee085a6cf2098f0d0b2a7114ce07d"
+      },
+      {
+        "path": "org/videolan/libvlc/util/DisplayManager.java",
+        "bytes": 8158,
+        "sha256": "6d05d9444724a2842c7f851a521ea0352dc3e851c2505746624fbc615e862eb8"
+      },
+      {
+        "path": "org/videolan/libvlc/util/Dumper.java",
+        "bytes": 3752,
+        "sha256": "211bda58cb071330a9e6e61161c320879af76c4b2a44136da017193ce91063ba"
+      },
+      {
+        "path": "org/videolan/libvlc/util/Extensions.java",
+        "bytes": 3351,
+        "sha256": "9a65655b3255619fd4ae26f50600b796fa9a97ba2a4439fc8f5351fa957d6f3f"
+      },
+      {
+        "path": "org/videolan/libvlc/util/HWDecoderUtil.java",
+        "bytes": 7981,
+        "sha256": "5f769a883f97194994a7fbad730417ccd32a26401d73b07b0614ebd6716c8778"
+      },
+      {
+        "path": "org/videolan/libvlc/util/MediaBrowser.java",
+        "bytes": 11330,
+        "sha256": "7a6fbedbedc8ebdfe2eed95937077d44d2da37acf99447d9b9804ec0f5789a90"
+      },
+      {
+        "path": "org/videolan/libvlc/util/VLCUtil.java",
+        "bytes": 20683,
+        "sha256": "74642ae314f580539c61f40c1e9769f04a14f7a8115e7a4f2e841e091c187c2a"
+      },
+      {
+        "path": "org/videolan/libvlc/util/VLCVideoLayout.java",
+        "bytes": 1922,
+        "sha256": "7a2c7ea22703f191f9b28e6b874c4b2ca6d23781fca99f73c558dd8fc150e56d"
+      },
+      {
+        "path": "org/videolan/BuildConfig.java",
+        "bytes": 279,
+        "sha256": "906f04c6a2322db1e3693bc425694cd732c27916c3b4dc84ef28bff89e208ab8"
+      }
+    ]
+  },
+  "licenseTexts": [
+    {
+      "path": "app/src/main/assets/licenses/libvlc-LGPL-2.1.txt",
+      "copiedFrom": "/usr/share/common-licenses/LGPL-2.1",
+      "canonicalUrl": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1.txt",
+      "bytes": 26419,
+      "sha256": "20e50fe7aae3e56378ebf0417d9de904f55a0e61e4df315333e632a4d3555d95"
+    },
+    {
+      "path": "app/src/main/assets/licenses/libvlc-GPL-2.0.txt",
+      "copiedFrom": "/usr/share/common-licenses/GPL-2",
+      "canonicalUrl": "https://www.gnu.org/licenses/old-licenses/gpl-2.0.txt",
+      "bytes": 17984,
+      "sha256": "edaef632cbb643e4e7a221717a6c441a4c1a7c918e6e4d56debc3d8739b233f6"
+    }
+  ],
+  "limitations": [
+    "sources.jar contains Java bindings only; not complete corresponding source for native binaries",
+    "POM says LGPL-2.1; RendererDiscoverer.java source header says GPL-2.0-or-later; not resolved here",
+    "native component source revisions and full contrib license manifest not established"
+  ]
+}

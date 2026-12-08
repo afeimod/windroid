@@ -1,0 +1,8 @@
+.games-catalog{background:#fff;min-width:0;overflow:hidden}
+.games-heading{flex:none;padding:16px 20px;color:#16459a;background:linear-gradient(90deg,#c9d9f5,#fff);font-size:22px;font-weight:bold;border-bottom:1px solid #b3c8e6}
+.games-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(235px,1fr));gap:10px;padding:16px;overflow:auto;min-height:0;align-content:start}
+.games-entry{display:flex;align-items:center;gap:12px;min-height:90px;padding:12px;border:1px solid #d4dfef;background:#f9fbff;color:#15377c;text-align:left;border-radius:4px;cursor:pointer}
+.games-entry:hover,.games-entry:focus-visible{background:#edf4ff;border-color:#729fe0;outline:1px solid #729fe0}
+.games-entry img{width:40px;height:40px;object-fit:contain;image-rendering:pixelated;flex:none}
+.games-entry>span{display:flex;flex-direction:column;gap:6px}
+.games-entry strong{font-size:16px}.games-entry span span{font-size:12px;line-height:1.5;color:#44566f}

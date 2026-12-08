@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Keep the supplied flag within the adaptive launcher's safe visible area. -->
+<inset xmlns:android="http://schemas.android.com/apk/res/android" android:inset="10dp">
+    <bitmap android:src="@drawable/winoid_icon" android:gravity="fill" android:filter="true" />
+</inset>

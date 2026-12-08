@@ -1,0 +1,977 @@
+package com.anwindmusic.music
+
+import com.linbox.core.input.keyboardAware
+import androidx.compose.foundation.horizontalScroll
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.semantics.contentDescription
+
+import androidx.compose.foundation.background
+import androidx.compose.foundation.border
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ColumnScope
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Add
+import androidx.compose.material.icons.filled.Close
+import androidx.compose.material.icons.filled.Folder
+import androidx.compose.material.icons.filled.Image
+import androidx.compose.material.icons.filled.Videocam
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.Slider
+import androidx.compose.material3.SliderDefaults
+import androidx.compose.material3.Switch
+import androidx.compose.material3.SwitchDefaults
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextField
+import androidx.compose.material3.TextFieldDefaults
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.toArgb
+import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+
+/**
+ * v2.21 当前行高亮 / 桌面歌词字体颜色预设（白 + 网易云红 + 经典卡拉OK七色）
+ */
+val LyricAccentColors = listOf(
+    Color(0xFFFFFFFF),
+    Color(0xFFEC4141),
+    Color(0xFFFFC53D),
+    Color(0xFF4DD0E1),
+    Color(0xFF66BB6A),
+    Color(0xFFBA68C8),
+    Color(0xFFFF8A50),
+    Color(0xFFF06292)
+)
+
+/**
+ * v1.2 非高亮歌词颜色预设（首项为默认浅灰紫 #D5D5DE，附白/暗灰与常用彩色）
+ */
+val LyricSubColors = listOf(
+    Color(0xFFD5D5DE),
+    Color(0xFFFFFFFF),
+    Color(0xFF9E9EAE),
+    Color(0xFF6C6C7A),
+    Color(0xFFEC4141),
+    Color(0xFFFFC53D),
+    Color(0xFF4DD0E1),
+    Color(0xFF66BB6A),
+    Color(0xFFBA68C8)
+)
+
+/**
+ * 播放器设置中心（v2.18 新增，v2.21 扩充）：
+ * - 外观：主页背景（默认/纯色/渐变/自定义图片 + 压暗）—— 全局生效
+ *   （侧栏/底栏半透明融合），图片/文件夹选择优先拉系统选择器，
+ *   电视/无文件管理器设备自动切换应用内置选择器（v1.4）
+ * - 歌词秀：背景自定义、封面/光盘/背景三类图片均可自定义、封面模糊度与压暗可调、
+ *   3D 倾斜参数（大范围）、逐字左右字体差、当前行高亮颜色、KTV 渐进样式、字号、
+ *   行切换动画、高亮发光、翻译显示
+ * - 词源：智能回退 / 酷我 / 网易云 / QQ 音乐 / LRCLIB 优先级
+ * - 本地扫描：全库 / 仅指定目录（目录列表 + 文件夹选择 + 手动输入；
+ *   v1.4 起指定目录扫描走 MediaStore 路径过滤，无需「所有文件访问」）
+ * 所有修改即时持久化（onChange → saveMusicSettings），滑条拖动过程中实时生效。
+ * 桌面歌词仅显示在本应用桌面，不创建 Android 系统悬浮窗。
+ */
+@Composable
+fun SettingsPage(
+    settings: MusicSettings,
+    onChange: (MusicSettings) -> Unit,
+    onPickLyricImage: () -> Unit,
+    onPickHomeImage: () -> Unit,
+    /** v1.2 主页背景视频选择（系统文件选择器，video 类型） */
+    onPickHomeVideo: () -> Unit = {},
+    /** v1.2 歌词页背景视频选择 */
+    onPickLyricVideo: () -> Unit = {},
+    onPickCoverImage: () -> Unit,
+    onPickDiscImage: () -> Unit,
+    onPickFolder: () -> Unit,
+    onRescan: () -> Unit,
+    modifier: Modifier = Modifier
+) {
+    val scrollState = rememberScrollState()
+    val trackpad = LocalMusicTrackpad.current
+    Box(modifier.fillMaxSize()) {
+        Column(
+            modifier = Modifier.fillMaxSize()
+                .padding(end = if (trackpad) 14.dp else 0.dp)
+                .verticalScroll(scrollState)
+                .padding(horizontal = 16.dp, vertical = 12.dp)
+        ) {
+        SettingsSection("主页背景") {
+            ModeChipsRow(
+                options = listOf(
+                    MusicSettings.HOME_BG_DEFAULT to "默认",
+                    MusicSettings.BG_SOLID to "纯色",
+                    MusicSettings.BG_GRADIENT to "渐变",
+                    MusicSettings.BG_IMAGE to "图片",
+                    MusicSettings.BG_VIDEO to "视频"
+                ),
+                selected = settings.homeBgMode,
+                onSelect = { onChange(settings.copy(homeBgMode = it)) }
+            )
+            when (settings.homeBgMode) {
+                MusicSettings.BG_SOLID -> ColorSwatchRow(
+                    colors = HomeBgColors,
+                    selected = settings.homeBgColor,
+                    onSelect = { onChange(settings.copy(homeBgColor = it)) }
+                )
+                MusicSettings.BG_GRADIENT -> GradientSwatchRow(
+                    gradients = HomeBgGradients,
+                    selected = settings.homeBgGradient,
+                    onSelect = { onChange(settings.copy(homeBgGradient = it)) }
+                )
+                MusicSettings.BG_IMAGE -> {
+                    ImagePickRow(
+                        label = "主页背景图片",
+                        picked = settings.homeBgImage != null,
+                        onPick = onPickHomeImage,
+                        onClear = { onChange(settings.copy(homeBgImage = null)) }
+                    )
+                    SettingSlider(
+                        title = "图片压暗",
+                        display = "${(settings.homeImageDim * 100).toInt()}%",
+                        value = settings.homeImageDim,
+                        range = 0f..0.95f,
+                        steps = 18,
+                        onChange = { onChange(settings.copy(homeImageDim = it)) }
+                    )
+                }
+                MusicSettings.BG_VIDEO -> {
+                    // v1.2 主页背景视频：静音循环铺底，文字/控件按暗色方案自适应
+                    VideoPickRow(
+                        label = "主页背景视频",
+                        picked = settings.homeBgVideo != null,
+                        onPick = onPickHomeVideo,
+                        onClear = { onChange(settings.copy(homeBgVideo = null)) }
+                    )
+                    SettingSlider(
+                        title = "视频压暗",
+                        display = "${(settings.homeImageDim * 100).toInt()}%",
+                        value = settings.homeImageDim,
+                        range = 0f..0.95f,
+                        steps = 18,
+                        onChange = { onChange(settings.copy(homeImageDim = it)) }
+                    )
+                }
+            }
+            Caption("背景全局生效：顶栏/播放条/底栏与设置卡片/选项/搜索框自动半透明融入；并按背景明暗动态切换深浅文字与光晕，任意壁纸文字都清晰可读（图片过暗时可调「图片压暗」）；视频模式静音循环播放，退后台/被歌词页覆盖时自动暂停省电")
+        }
+
+        SettingsSection("歌词秀背景") {
+            ModeChipsRow(
+                options = listOf(
+                    MusicSettings.BG_COVER to "封面模糊",
+                    MusicSettings.BG_SOLID to "纯色",
+                    MusicSettings.BG_GRADIENT to "渐变",
+                    MusicSettings.BG_IMAGE to "图片",
+                    MusicSettings.BG_VIDEO to "视频"
+                ),
+                selected = settings.lyricBgMode,
+                onSelect = { onChange(settings.copy(lyricBgMode = it)) }
+            )
+            when (settings.lyricBgMode) {
+                MusicSettings.BG_COVER -> {
+                    // v2.20：封面模糊度与背景压暗强度均可调
+                    SettingSlider(
+                        title = "封面模糊度",
+                        display = "${settings.coverBlur.toInt()}dp",
+                        value = settings.coverBlur,
+                        range = 0f..60f,
+                        steps = 59,
+                        onChange = { onChange(settings.copy(coverBlur = it)) }
+                    )
+                    SettingSlider(
+                        title = "背景压暗",
+                        display = "${(settings.lyricBgDim * 100).toInt()}%",
+                        value = settings.lyricBgDim,
+                        range = 0f..0.95f,
+                        steps = 18,
+                        onChange = { onChange(settings.copy(lyricBgDim = it)) }
+                    )
+                }
+                MusicSettings.BG_SOLID -> ColorSwatchRow(
+                    colors = LyricBgColors,
+                    selected = settings.lyricBgColor,
+                    onSelect = { onChange(settings.copy(lyricBgColor = it)) }
+                )
+                MusicSettings.BG_GRADIENT -> GradientSwatchRow(
+                    gradients = LyricBgGradients,
+                    selected = settings.lyricBgGradient,
+                    onSelect = { onChange(settings.copy(lyricBgGradient = it)) }
+                )
+                MusicSettings.BG_IMAGE -> {
+                    ImagePickRow(
+                        label = "歌词秀背景图片",
+                        picked = settings.lyricBgImage != null,
+                        onPick = onPickLyricImage,
+                        onClear = { onChange(settings.copy(lyricBgImage = null)) }
+                    )
+                    ImagePickRow(
+                        label = "封面图片",
+                        picked = settings.coverImage != null,
+                        onPick = onPickCoverImage,
+                        onClear = { onChange(settings.copy(coverImage = null)) }
+                    )
+                    ImagePickRow(
+                        label = "光盘图片",
+                        picked = settings.discImage != null,
+                        onPick = onPickDiscImage,
+                        onClear = { onChange(settings.copy(discImage = null)) }
+                    )
+                    SettingSlider(
+                        title = "背景压暗",
+                        display = "${(settings.lyricBgDim * 100).toInt()}%",
+                        value = settings.lyricBgDim,
+                        range = 0f..0.95f,
+                        steps = 18,
+                        onChange = { onChange(settings.copy(lyricBgDim = it)) }
+                    )
+                }
+                MusicSettings.BG_VIDEO -> {
+                    // v1.2 歌词秀背景视频：静音循环铺底，压暗强度与图片模式共用 lyricBgDim
+                    VideoPickRow(
+                        label = "歌词秀背景视频",
+                        picked = settings.lyricBgVideo != null,
+                        onPick = onPickLyricVideo,
+                        onClear = { onChange(settings.copy(lyricBgVideo = null)) }
+                    )
+                    SettingSlider(
+                        title = "背景压暗",
+                        display = "${(settings.lyricBgDim * 100).toInt()}%",
+                        value = settings.lyricBgDim,
+                        range = 0f..0.95f,
+                        steps = 18,
+                        onChange = { onChange(settings.copy(lyricBgDim = it)) }
+                    )
+                }
+            }
+            Caption("背景/封面/光盘三类图片均可独立自定义；视频模式选本地视频静音循环铺底，配合「背景压暗」保证歌词可读；编码不支持时自动透明兜底，不影响歌词显示")
+        }
+
+        SettingsSection("3D 歌词") {
+            SettingSlider(
+                title = "墙面俯仰（绕 X 轴）",
+                display = "${settings.wallTiltX.toInt()}°",
+                value = settings.wallTiltX,
+                range = -45f..45f,
+                steps = 89,
+                onChange = { onChange(settings.copy(wallTiltX = it)) }
+            )
+            SettingSlider(
+                title = "歌词墙视角（绕 Y 轴）",
+                display = "${settings.wallRotateY.toInt()}°",
+                value = settings.wallRotateY,
+                range = -60f..60f,
+                steps = 119,
+                onChange = { onChange(settings.copy(wallRotateY = it)) }
+            )
+            SettingSlider(
+                title = "立体纵深强度",
+                display = "${settings.tilt3d.toInt()}",
+                value = settings.tilt3d,
+                range = 0f..45f,
+                steps = 44,
+                onChange = { onChange(settings.copy(tilt3d = it)) }
+            )
+            SettingSlider(
+                title = "左右字体差（左小右大）",
+                display = "${settings.lineYaw3d.toInt()}%",
+                value = settings.lineYaw3d,
+                range = 0f..45f,
+                steps = 44,
+                onChange = { onChange(settings.copy(lineYaw3d = it)) }
+            )
+            Text(
+                text = "当前行高亮颜色",
+                fontSize = 12.sp,
+                color = LocalAdaptiveScheme.current.textSecondary,
+                style = TextStyle(shadow = LocalAdaptiveScheme.current.shadow),
+                modifier = Modifier.horizontalScroll(rememberScrollState()).padding(top = 10.dp)
+            )
+            ColorSwatchRow(
+                colors = LyricAccentColors,
+                selected = settings.highlightColor,
+                onSelect = { onChange(settings.copy(highlightColor = it)) }
+            )
+            // v1.2：非高亮歌词颜色自定义（非当前行/翻译行/KTV 未唱部分）
+            Text(
+                text = "非高亮歌词颜色",
+                fontSize = 12.sp,
+                color = LocalAdaptiveScheme.current.textSecondary,
+                style = TextStyle(shadow = LocalAdaptiveScheme.current.shadow),
+                modifier = Modifier.horizontalScroll(rememberScrollState()).padding(top = 10.dp)
+            )
+            ColorSwatchRow(
+                colors = LyricSubColors,
+                selected = settings.lyricSubColor,
+                onSelect = { onChange(settings.copy(lyricSubColor = it)) }
+            )
+            SettingSwitch(
+                title = "KTV 渐进显示",
+                desc = "当前行按播放进度从左向右逐字填色（卡拉OK样式，未唱部分半透明灰）",
+                checked = settings.ktvMode,
+                onChange = { onChange(settings.copy(ktvMode = it)) }
+            )
+            SettingSlider(
+                title = "当前行字号",
+                display = "${settings.lyricFontSize}sp",
+                value = settings.lyricFontSize.toFloat(),
+                range = 12f..60f,
+                steps = 47,
+                onChange = { onChange(settings.copy(lyricFontSize = it.toInt())) }
+            )
+            SettingSwitch(
+                title = "行切换动画",
+                desc = "关闭后歌词行瞬时切换（低性能设备建议关闭）",
+                checked = settings.lyricDynamic,
+                onChange = { onChange(settings.copy(lyricDynamic = it)) }
+            )
+            SettingSwitch(
+                title = "当前行高亮发光",
+                desc = "当前歌词行白色辉光效果",
+                checked = settings.lyricGlow,
+                onChange = { onChange(settings.copy(lyricGlow = it)) }
+            )
+            SettingSwitch(
+                title = "显示翻译",
+                desc = "在歌词行下方显示翻译行（词源提供时）",
+                checked = settings.showTranslation,
+                onChange = { onChange(settings.copy(showTranslation = it)) }
+            )
+            Caption("真透视歌词墙：整面墙俯仰/偏航 + 纵深收敛 + 行内逐字左右字体差（行首小行尾大）；俯仰 0° + 视角 0° + 纵深 0 + 字体差 0 即为平面滚动歌词；非高亮颜色同步作用于非当前行、翻译行与 KTV 未唱部分；竖屏时整体靠右（同 1.1），短行贴右缘，长行单行从行首起显、唱到后随播放滚入右侧隐藏部分（不换行，v1.2.3）")
+        }
+
+        SettingsSection("歌词词源") {
+            for ((id, label) in MusicSettings.ENGINE_LABELS) {
+                EngineRadioRow(
+                    label = label,
+                    selected = settings.lyricEngine == id,
+                    onClick = { onChange(settings.copy(lyricEngine = id)) }
+                )
+            }
+            Caption(
+                "智能回退顺序：酷我 → 网易云 → QQ 音乐 → LRCLIB；" +
+                    "指定词源时该源优先尝试，其余自动兜底，大幅提高冷门歌/外文歌命中率"
+            )
+        }
+
+        SettingsSection("本地扫描") {
+            ModeChipsRow(
+                options = listOf(
+                    MusicSettings.SCAN_ALL to "扫描全库",
+                    MusicSettings.SCAN_DIRS to "仅指定目录"
+                ),
+                selected = settings.scanMode,
+                onSelect = { onChange(settings.copy(scanMode = it)) }
+            )
+            if (settings.scanMode == MusicSettings.SCAN_DIRS) {
+                Spacer(Modifier.height(8.dp))
+                if (settings.scanDirs.isEmpty()) {
+                    Caption("尚未添加目录：点击下方按钮选择，或直接输入路径（如 /storage/emulated/0/Music）")
+                }
+                for (dir in settings.scanDirs) {
+                    DirRow(dir) {
+                        onChange(settings.copy(scanDirs = settings.scanDirs - dir))
+                        onRescan()
+                    }
+                }
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Icon(
+                        Icons.Filled.Folder,
+                        contentDescription = null,
+                        tint = Mc.red,
+                        modifier = Modifier.size(16.dp)
+                    )
+                    Spacer(Modifier.width(6.dp))
+                    Text(
+                        text = "从系统文件选择器中选择文件夹（电视请用下方手动输入）",
+                        fontSize = 13.sp,
+                        color = Mc.red,
+                        fontWeight = FontWeight.Medium,
+                        style = TextStyle(shadow = LocalAdaptiveScheme.current.shadow),
+                        modifier = Modifier
+                            .clip(RoundedCornerShape(6.dp))
+                            .tvFocus(RoundedCornerShape(6.dp))
+                            .clickable(onClick = onPickFolder)
+                            .padding(horizontal = 6.dp, vertical = 6.dp)
+                    )
+                }
+                ManualDirInput(
+                    onAdd = { path ->
+                        val p = path.trim().trimEnd('/')
+                        if (p.isNotEmpty() && !settings.scanDirs.contains(p)) {
+                            onChange(settings.copy(scanDirs = settings.scanDirs + p))
+                            onRescan()
+                        }
+                    }
+                )
+            }
+            Spacer(Modifier.height(8.dp))
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Text(
+                    text = "重新扫描本地音乐",
+                    fontSize = 13.sp,
+                    color = Mc.red,
+                    fontWeight = FontWeight.Medium,
+                    style = TextStyle(shadow = LocalAdaptiveScheme.current.shadow),
+                    modifier = Modifier
+                        .clip(RoundedCornerShape(6.dp))
+                        .tvFocus(RoundedCornerShape(6.dp))
+                        .clickable(onClick = onRescan)
+                        .padding(horizontal = 6.dp, vertical = 6.dp)
+                )
+            }
+            Caption(
+                "指定目录模式只扫描你选择的文件夹，避免把铃声/语音等无关音频扫进曲库；" +
+                    "应用下载目录默认纳入且始终自动扫描，不会被目录过滤屏蔽；" +
+                    "v1.4：目录扫描走媒体库（MediaStore）路径过滤，只需音频读取权限，" +
+                    "无需「所有文件访问」，手机/电视均不再触发安全检测；" +
+                    "电视无系统文件夹选择器，直接在下方手动输入路径（如 /storage/emulated/0/Music）"
+            )
+        }
+
+        SettingsSection("桌面歌词") {
+            SettingSwitch("显示桌面歌词", "在本应用桌面显示无窗框歌词浮层，可拖动；最小化播放器后保留，关闭播放器时清理，不需要系统悬浮窗权限。", settings.desktopLyricsEnabled) {
+                onChange(settings.copy(desktopLyricsEnabled = it))
+            }
+            SettingSwitch("锁定桌面歌词（点击穿透）", "定位后锁定；歌词显示但不拦截点击，可直接操作下方窗口。再次关闭锁定即可拖动。", settings.desktopLyricsLocked) {
+                onChange(settings.copy(desktopLyricsLocked = it))
+            }
+            ModeChipsRow(
+                options = listOf(0 to "两行成对", 1 to "多行歌词"),
+                selected = if (settings.desktopLyricsFullscreen) 1 else 0,
+                onSelect = { onChange(settings.copy(desktopLyricsFullscreen = it == 1)) }
+            )
+            SettingSlider("桌面歌词字号", "${settings.desktopLyricsFontSize}sp", settings.desktopLyricsFontSize.toFloat(), 16f..64f, 47) {
+                onChange(settings.copy(desktopLyricsFontSize = it.toInt()))
+            }
+            SettingSlider("歌词背景不透明度", "${(settings.desktopLyricsOpacity * 100).toInt()}%", settings.desktopLyricsOpacity, 0f..1f, 19) {
+                onChange(settings.copy(desktopLyricsOpacity = it))
+            }
+            Caption("透明度只作用于每行文字背后的圆角底色；0% 为无底色，歌词文字仍保持清晰。")
+            if (settings.desktopLyricsFullscreen) {
+                SettingSlider("桌面歌词显示行数", "${settings.desktopLyricsLineCount} 行", settings.desktopLyricsLineCount.toFloat(), 1f..15f, 13) {
+                    onChange(settings.copy(desktopLyricsLineCount = it.toInt().coerceIn(1, 15)))
+                }
+            }
+            SettingSwitch("桌面歌词 KTV 渐进变色", "按播放进度填充当前行，未填充部分使用非高亮桌面歌词颜色。", settings.desktopLyricsKtv) {
+                onChange(settings.copy(desktopLyricsKtv = it))
+            }
+            Caption("两行模式先播放上行、再播放下行，两句播完再换下一组：上行靠左、下行靠右；可拖到屏幕底边覆盖桌面任务栏，定位后开启锁定即可点击穿透。多行模式以当前行为中心。非高亮桌面歌词默认白色，可在下方单独调整；不影响歌词秀里的非高亮颜色设置。")
+            Text("桌面歌词颜色", color = LocalAdaptiveScheme.current.textPrimary, fontSize = 13.sp)
+            ColorSwatchRow(LyricAccentColors, settings.desktopLyricsColor) {
+                onChange(settings.copy(desktopLyricsColor = it))
+            }
+            Text("非高亮桌面歌词颜色", color = LocalAdaptiveScheme.current.textPrimary, fontSize = 13.sp)
+            ColorSwatchRow(LyricSubColors, settings.desktopLyricsContextColor) {
+                onChange(settings.copy(desktopLyricsContextColor = it))
+            }
+        }
+
+        SettingsSection("窗口显示") {
+            Caption("播放器内容使用自己的背景与配色设置，不跟随 XP 桌面主题。窗口大小与全屏由桌面窗口控制，不修改手机方向或系统栏。")
+        }
+
+        SettingsSection("关于") {
+            Caption("音源：酷我 + 聚合（网易云/酷狗） · 词源：酷我 / 网易云 / QQ 音乐 / LRCLIB")
+            Caption("AnWind云音乐（独立版）v1.4.0 · 3D 歌词秀 · 视频背景 · TV 遥控适配 · 隐私权限最小化")
+        }
+        Spacer(Modifier.height(20.dp))
+        }
+        MusicScrollStateScrollbar(scrollState, Modifier.align(Alignment.CenterEnd).padding(vertical = 4.dp))
+    }
+}
+
+// ==================== 区块与通用控件 ====================
+
+/** 设置区块：标题 + 内容卡片（v1.2：标题与卡片随背景明暗自适应，标题叠加光晕） */
+@Composable
+private fun SettingsSection(title: String, content: @Composable ColumnScope.() -> Unit) {
+    val sch = LocalAdaptiveScheme.current
+    Spacer(Modifier.height(10.dp))
+    Text(
+        text = title,
+        fontSize = 13.sp,
+        fontWeight = FontWeight.Bold,
+        color = sch.textPrimary,
+        style = TextStyle(shadow = sch.shadow),
+        modifier = Modifier.padding(start = 4.dp, bottom = 4.dp)
+    )
+    // v1.2：自定义背景下区块卡片降透至 35%（白玻璃）/ 45%（黑玻璃），更轻薄通透
+    val cardBg = if (sch.isCustom) sch.glass else Color.White
+    Column(
+        modifier = Modifier
+            .fillMaxWidth()
+            .clip(RoundedCornerShape(10.dp))
+            .background(cardBg)
+            .padding(horizontal = 12.dp, vertical = 6.dp)
+    ) {
+        content()
+    }
+}
+
+/** 说明性小字（v1.2：自定义背景下颜色随明暗自适应 + 光晕） */
+@Composable
+private fun Caption(text: String) {
+    val sch = LocalAdaptiveScheme.current
+    Text(
+        text = text,
+        fontSize = 10.sp,
+        lineHeight = 15.sp,
+        color = if (sch.isCustom) sch.textSecondary else Mc.textTertiary,
+        style = TextStyle(shadow = sch.shadow),
+        modifier = Modifier.padding(top = 8.dp, start = 4.dp)
+    )
+}
+
+/** 模式选择 chips（横排，红底选中）；TV：聚焦描边（选中态白描边） */
+@Composable
+private fun ModeChipsRow(
+    options: List<Pair<Int, String>>,
+    selected: Int,
+    onSelect: (Int) -> Unit
+) {
+    Row(Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+        // v1.2：自定义背景下芯片用小表面玻璃（42%/52%）+ 实心自适应文字 + 光晕；选中态保持实心红
+        val sch = LocalAdaptiveScheme.current
+        val chipBg = if (sch.isCustom) sch.glassField else Mc.searchFieldBg
+        val chipText = if (sch.isCustom) sch.textPrimary else Mc.textSecondary
+        for ((value, label) in options) {
+            val isSel = value == selected
+            Text(
+                text = label,
+                fontSize = 12.sp,
+                color = if (isSel) Color.White else chipText,
+                fontWeight = if (isSel) FontWeight.Bold else FontWeight.Normal,
+                style = TextStyle(shadow = if (isSel) null else sch.shadow),
+                modifier = Modifier
+                    .clip(RoundedCornerShape(14.dp))
+                    .background(if (isSel) Mc.red else chipBg)
+                    .tvFocus(RoundedCornerShape(14.dp), accent = if (isSel) Color.White else Mc.red)
+                    .clickable { onSelect(value) }
+                    .padding(horizontal = 14.dp, vertical = 6.dp)
+            )
+        }
+    }
+}
+
+/** 纯色色板（圆形色块，选中描边）；TV：色块放大 + 聚焦红环 */
+@Composable
+private fun ColorSwatchRow(colors: List<Color>, selected: Int, onSelect: (Int) -> Unit) {
+    Row(
+        horizontalArrangement = Arrangement.spacedBy(10.dp),
+        modifier = Modifier.horizontalScroll(rememberScrollState()).padding(top = 10.dp)
+    ) {
+        val borderColor = LocalAdaptiveScheme.current.border
+        for (c in colors) {
+            val isSel = c.toArgb() == selected
+            Box(
+                Modifier
+                    .size(if (TvCompat.isTv) 30.dp else 26.dp)
+                    .clip(CircleShape)
+                    .background(c)
+                    .border(
+                        width = if (isSel) 2.dp else 1.dp,
+                        color = if (isSel) Mc.red else borderColor,
+                        shape = CircleShape
+                    )
+                    .tvFocus(CircleShape, scaleUp = true)
+                    .clickable { onSelect(c.toArgb()) }
+            )
+        }
+    }
+}
+
+/** 渐变预设色板（胶囊色块，选中描边）；TV：聚焦红环 */
+@Composable
+private fun GradientSwatchRow(
+    gradients: List<List<Color>>,
+    selected: Int,
+    onSelect: (Int) -> Unit
+) {
+    Row(
+        horizontalArrangement = Arrangement.spacedBy(10.dp),
+        modifier = Modifier.horizontalScroll(rememberScrollState()).padding(top = 10.dp)
+    ) {
+        val borderColor = LocalAdaptiveScheme.current.border
+        gradients.forEachIndexed { i, pair ->
+            val isSel = i == selected
+            Box(
+                Modifier
+                    .size(width = 38.dp, height = 26.dp)
+                    .clip(RoundedCornerShape(13.dp))
+                    .background(Brush.verticalGradient(pair))
+                    .border(
+                        width = if (isSel) 2.dp else 1.dp,
+                        color = if (isSel) Mc.red else borderColor,
+                        shape = RoundedCornerShape(13.dp)
+                    )
+                    .tvFocus(RoundedCornerShape(13.dp), scaleUp = true)
+                    .clickable { onSelect(i) }
+            )
+        }
+    }
+}
+
+/** 图片选择行（选择/清除 + 状态说明；v1.2 文字自适应+光晕） */
+@Composable
+private fun ImagePickRow(
+    label: String,
+    picked: Boolean,
+    onPick: () -> Unit,
+    onClear: () -> Unit
+) {
+    val sch = LocalAdaptiveScheme.current
+    Row(
+        verticalAlignment = Alignment.CenterVertically,
+        modifier = Modifier.horizontalScroll(rememberScrollState()).padding(top = 10.dp)
+    ) {
+        Icon(
+            Icons.Filled.Image,
+            contentDescription = null,
+            tint = Mc.red,
+            modifier = Modifier.size(18.dp)
+        )
+        Spacer(Modifier.width(8.dp))
+        Text(
+            text = if (picked) "已选择$label（点击可更换）" else "点击选择$label",
+            fontSize = 13.sp,
+            color = sch.textPrimary,
+            style = TextStyle(shadow = sch.shadow),
+            modifier = Modifier
+                .weight(1f)
+                .clip(RoundedCornerShape(6.dp))
+                .tvFocus(RoundedCornerShape(6.dp))
+                .clickable(onClick = onPick)
+                .padding(vertical = 6.dp),
+            maxLines = 1,
+            overflow = TextOverflow.Ellipsis
+        )
+        if (picked) {
+            IconButton(
+                onClick = onClear,
+                modifier = Modifier
+                    .size(24.dp)
+                    .tvFocus(CircleShape, scaleUp = true)
+            ) {
+                Icon(
+                    Icons.Filled.Close,
+                    contentDescription = "清除",
+                    tint = sch.textTertiary,
+                    modifier = Modifier.size(14.dp)
+                )
+            }
+        }
+    }
+}
+
+/** 视频选择行（v1.2 新增：主页/歌词秀背景视频，交互与图片选择行一致） */
+@Composable
+private fun VideoPickRow(
+    label: String,
+    picked: Boolean,
+    onPick: () -> Unit,
+    onClear: () -> Unit
+) {
+    val sch = LocalAdaptiveScheme.current
+    Row(
+        verticalAlignment = Alignment.CenterVertically,
+        modifier = Modifier.horizontalScroll(rememberScrollState()).padding(top = 10.dp)
+    ) {
+        Icon(
+            Icons.Filled.Videocam,
+            contentDescription = null,
+            tint = Mc.red,
+            modifier = Modifier.size(18.dp)
+        )
+        Spacer(Modifier.width(8.dp))
+        Text(
+            text = if (picked) "已选择$label（点击可更换）" else "点击选择$label",
+            fontSize = 13.sp,
+            color = sch.textPrimary,
+            style = TextStyle(shadow = sch.shadow),
+            modifier = Modifier
+                .weight(1f)
+                .clip(RoundedCornerShape(6.dp))
+                .tvFocus(RoundedCornerShape(6.dp))
+                .clickable(onClick = onPick)
+                .padding(vertical = 6.dp),
+            maxLines = 1,
+            overflow = TextOverflow.Ellipsis
+        )
+        if (picked) {
+            IconButton(
+                onClick = onClear,
+                modifier = Modifier
+                    .size(24.dp)
+                    .tvFocus(CircleShape, scaleUp = true)
+            ) {
+                Icon(
+                    Icons.Filled.Close,
+                    contentDescription = "清除",
+                    tint = sch.textTertiary,
+                    modifier = Modifier.size(14.dp)
+                )
+            }
+        }
+    }
+}
+
+/** 滑条设置行（v2.19：拖动过程中实时 onChange 立即生效并持久化，松手再补一次收尾提交） */
+@Composable
+private fun SettingSlider(
+    title: String,
+    display: String,
+    value: Float,
+    range: ClosedFloatingPointRange<Float>,
+    steps: Int,
+    onChange: (Float) -> Unit
+) {
+    var dragging by remember(title) { mutableStateOf(false) }
+    var dragValue by remember { mutableStateOf(value) }
+    val sch = LocalAdaptiveScheme.current
+    Row(
+        verticalAlignment = Alignment.CenterVertically,
+        modifier = Modifier.fillMaxWidth()
+    ) {
+        Text(
+            text = title,
+            fontSize = 13.sp,
+            color = sch.textPrimary,
+            style = TextStyle(shadow = sch.shadow),
+            modifier = Modifier.width(150.dp)
+        )
+        Slider(
+            value = if (dragging) dragValue else value.coerceIn(range.start, range.endInclusive),
+            valueRange = range,
+            steps = steps,
+            onValueChange = {
+                dragging = true
+                dragValue = it
+                // v2.19：拖动实时提交 —— 预览立即生效，且即使 onValueChangeFinished
+                // 在个别机型上不回调，最终值也已由最后一次 onValueChange 兼底
+                onChange(it)
+            },
+            onValueChangeFinished = {
+                dragging = false
+                onChange(dragValue)
+            },
+            colors = SliderDefaults.colors(
+                thumbColor = Mc.red,
+                activeTrackColor = Mc.red,
+                // v1.2：未激活轨道随明暗自适应（亮背景深色半透/暗背景白色半透）
+                inactiveTrackColor = if (sch.isCustom) sch.track else Color(0xFFE5E5E8)
+            ),
+            modifier = Modifier
+                .weight(1f)
+                .height(48.dp).semantics { contentDescription = title }
+                // TV：滑条聚焦时红色描边（聚焦后左右键按步进增减）
+                .tvFocus(RoundedCornerShape(13.dp))
+                // v1.4 TV：D-pad 左右键按刻度步进（修复电视上滑条无法调节）
+                .tvSliderSteps(
+                    value = if (dragging) dragValue
+                    else value.coerceIn(range.start, range.endInclusive),
+                    range = range,
+                    steps = steps,
+                    onValue = onChange
+                )
+        )
+        Text(
+            text = display,
+            fontSize = 11.sp,
+            color = sch.textSecondary,
+            style = TextStyle(shadow = sch.shadow),
+            modifier = Modifier.width(58.dp),
+            textAlign = androidx.compose.ui.text.style.TextAlign.Right
+        )
+    }
+}
+
+/** 开关设置行（v1.2 文字自适应+光晕） */
+@Composable
+private fun SettingSwitch(
+    title: String,
+    desc: String,
+    checked: Boolean,
+    onChange: (Boolean) -> Unit
+) {
+    val sch = LocalAdaptiveScheme.current
+    Column(Modifier.fillMaxWidth().padding(vertical = 4.dp)) {
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Text(
+                text = title,
+                fontSize = 13.sp,
+                color = sch.textPrimary,
+                style = TextStyle(shadow = sch.shadow),
+                modifier = Modifier.weight(1f)
+            )
+            Switch(
+                checked = checked,
+                onCheckedChange = onChange,
+                modifier = Modifier.tvFocus(RoundedCornerShape(16.dp)),
+                colors = SwitchDefaults.colors(
+                    checkedThumbColor = Color.White,
+                    checkedTrackColor = Mc.red,
+                    uncheckedThumbColor = Color.White,
+                    uncheckedTrackColor = Color(0xFFC9C9CF)
+                )
+                // v2.25 安卓样式同步：去掉 height(24.dp) 压缩 —— M3 标准开关为 52x32dp，
+                // 强压 24dp 会把轨道/滑块压扁，与系统设置里的开关观感不一致
+            )
+        }
+        Text(
+            text = desc,
+            fontSize = 10.sp,
+            color = if (sch.isCustom) sch.textTertiary else Mc.textTertiary,
+            style = TextStyle(shadow = sch.shadow)
+        )
+    }
+}
+
+/** 词源单选行（v1.2 文字与描边自适应）；TV：整行聚焦描边 */
+@Composable
+private fun EngineRadioRow(label: String, selected: Boolean, onClick: () -> Unit) {
+    val sch = LocalAdaptiveScheme.current
+    Row(
+        verticalAlignment = Alignment.CenterVertically,
+        modifier = Modifier
+            .fillMaxWidth()
+            .tvFocus(RoundedCornerShape(8.dp))
+            .clickable(onClick = onClick)
+            .padding(vertical = 7.dp)
+    ) {
+        Box(
+            Modifier
+                .size(16.dp)
+                .clip(CircleShape)
+                .border(2.dp, if (selected) Mc.red else sch.border, CircleShape),
+            contentAlignment = Alignment.Center
+        ) {
+            if (selected) {
+                Box(Modifier.size(8.dp).clip(CircleShape).background(Mc.red))
+            }
+        }
+        Spacer(Modifier.width(10.dp))
+        Text(
+            text = label,
+            fontSize = 13.sp,
+            color = if (selected) Mc.red else sch.textPrimary,
+            style = TextStyle(shadow = if (selected) null else sch.shadow)
+        )
+    }
+}
+
+/** 已添加目录行（v1.2 文字自适应） */
+@Composable
+private fun DirRow(path: String, onRemove: () -> Unit) {
+    val sch = LocalAdaptiveScheme.current
+    Row(
+        verticalAlignment = Alignment.CenterVertically,
+        modifier = Modifier
+            .fillMaxWidth()
+            .padding(vertical = 3.dp)
+    ) {
+        Icon(
+            Icons.Filled.Folder,
+            contentDescription = null,
+            tint = sch.textSecondary,
+            modifier = Modifier.size(14.dp)
+        )
+        Spacer(Modifier.width(8.dp))
+        Text(
+            text = path,
+            fontSize = 11.sp,
+            color = sch.textSecondary,
+            maxLines = 1,
+            overflow = TextOverflow.Ellipsis,
+            modifier = Modifier.weight(1f)
+        )
+        Icon(
+            Icons.Filled.Close,
+            contentDescription = "移除目录",
+            tint = sch.textTertiary,
+            modifier = Modifier
+                .size(if (TvCompat.isTv) 22.dp else 14.dp)
+                .tvFocus(CircleShape, scaleUp = true)
+                .clickable(onClick = onRemove)
+        )
+    }
+}
+
+/** 手动输入目录路径（v1.2 输入框与文字自适应+光晕） */
+@Composable
+private fun ManualDirInput(onAdd: (String) -> Unit) {
+    var text by remember { mutableStateOf("") }
+    val sch = LocalAdaptiveScheme.current
+    val fieldBg = if (sch.isCustom) sch.glassField else Mc.searchFieldBg
+    Row(verticalAlignment = Alignment.CenterVertically) {
+        TextField(
+            value = text,
+            onValueChange = { text = it },
+            placeholder = {
+                Text(
+                    "/storage/emulated/0/Music",
+                    fontSize = 11.sp,
+                    color = if (sch.isCustom) sch.textTertiary else Mc.textTertiary
+                )
+            },
+            singleLine = true,
+            textStyle = androidx.compose.ui.text.TextStyle(
+                fontSize = 12.sp,
+                color = sch.textPrimary,
+                shadow = sch.shadow
+            ),
+            colors = TextFieldDefaults.colors(
+                focusedContainerColor = fieldBg,
+                unfocusedContainerColor = fieldBg,
+                focusedIndicatorColor = Color.Transparent,
+                unfocusedIndicatorColor = Color.Transparent
+            ),
+            modifier = Modifier
+                .weight(1f)
+                .height(46.dp)
+                // TV：输入框聚焦时红色描边；上下键移出输入框（焦点逃逸）
+                .tvFocus(RoundedCornerShape(8.dp))
+                .tvTextFieldNav()
+                .keyboardAware(value = { text }, onValue = { text = it }, singleLine = true, onEnter = { if (text.isNotBlank()) { onAdd(text); text = "" } })
+        )
+        IconButton(
+            onClick = {
+                if (text.isNotBlank()) {
+                    onAdd(text)
+                    text = ""
+                }
+            },
+            modifier = Modifier.tvFocus(CircleShape, scaleUp = true)
+        ) {
+            Icon(Icons.Filled.Add, contentDescription = "添加目录", tint = Mc.red)
+        }
+    }
+}

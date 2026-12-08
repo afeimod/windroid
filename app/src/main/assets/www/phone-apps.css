@@ -1,0 +1,69 @@
+.ph-app{height:100%;min-height:0;display:flex;flex-direction:column;background:#ece9d8;color:#111;font:1rem Tahoma,'Noto Sans SC',sans-serif;overflow:hidden}
+.ph-toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:5px;padding:6px;border-bottom:1px solid #aca899;background:#f5f3e8;flex:none}
+.ph-toolbar .xp-button,.ph-access .xp-button{min-width:0;padding:3px 9px}
+.ph-search{flex:1;min-width:110px;max-width:280px}
+.ph-access{display:flex;align-items:center;flex-wrap:wrap;gap:5px;padding:5px 8px;border-bottom:1px solid #aca899;flex:none;background:#e1e9f7}
+.ph-access-state{width:100%;font-size:0.916667rem;color:#21385f}
+.ph-body{flex:1;min-height:0;overflow:hidden}
+.ph-status{flex:none;min-height:22px;padding:4px 8px;border-top:1px solid #aca899;white-space:pre-wrap;overflow-wrap:anywhere;background:#ece9d8}
+.ph-status.ph-error{background:#fff0ed;color:#9f170e;font-weight:bold}
+.ph-split{display:grid;grid-template-columns:minmax(170px,33%) minmax(0,1fr);height:100%;min-height:0}
+.ph-list{background:white;border:1px inset #b6b4aa;overflow:auto;min-height:0;min-width:0}
+.ph-row{display:flex;flex-direction:column;width:100%;padding:8px;text-align:left;border:0;border-bottom:1px solid #eee;background:white;color:#111;gap:4px;cursor:default;font:inherit;overflow-wrap:anywhere}
+.ph-row:hover{background:#eef4fd}
+.ph-row.selected{color:white;background:#316ac5}
+.ph-row span{font-size:0.916667rem;white-space:pre-wrap}
+.ph-detail{padding:12px;min-width:0;overflow:auto;min-height:0}
+.ph-detail h2,.ph-call-list h2{margin:0 0 12px;font-size:1.333333rem;color:#16499b}
+.ph-detail h3{font-size:1rem;margin:14px 0 4px}
+.ph-value{white-space:pre-wrap;overflow-wrap:anywhere;user-select:text}
+.ph-actions{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+.ph-field{display:flex;flex-direction:column;gap:4px;margin:0 0 10px}
+.ph-field>.xp-input{width:100%;min-width:0;box-sizing:border-box;min-height:24px}
+.ph-field>textarea{height:75px;resize:vertical;max-height:220px}
+.ph-field>input[type=checkbox]{width:16px;min-height:16px;align-self:flex-start}
+.ph-empty,.ph-note{color:#555;line-height:1.6;margin:10px}
+.ph-note{font-size:0.916667rem}
+.ph-month-label{min-width:115px;text-align:center}
+.ph-calendar-layout{display:grid;grid-template-columns:minmax(230px,48%) minmax(0,1fr);height:100%;min-height:0}
+.ph-month-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));grid-template-rows:25px repeat(6,minmax(37px,1fr));background:white;border:1px inset #b6b4aa;min-height:0;overflow:auto;align-content:start}
+.ph-weekday{background:#ece9d8;text-align:center;padding:6px 1px;border-bottom:1px solid #aaa;font-size:1rem}
+.ph-day{font:inherit;display:flex;flex-direction:column;gap:4px;align-items:flex-start;border:0;border-bottom:1px solid #ddd;border-right:1px solid #ddd;padding:5px 3px;background:#fff;color:#111;min-width:0}
+.ph-day small{font-size:0.833333rem;color:#316ac5}
+.ph-day.outside{color:#999;background:#f6f6f6}
+.ph-day.selected{outline:2px solid #316ac5;outline-offset:-2px;background:#e8f0ff}
+.ph-day.selected small{font-weight:bold}
+.ph-calendar-side{overflow:auto;min-height:0}
+.ph-day-events{padding:6px;border-bottom:1px solid #aaa;background:#fff;max-height:210px;overflow:auto}
+.ph-day-events h3{margin:4px;font-size:1rem}
+.ph-sms .ph-detail{display:flex;flex-direction:column;padding:0;overflow:auto}
+.ph-messages{padding:10px;min-height:100px;max-height:240px;overflow:auto;background:#fff}
+.ph-message{padding:7px 9px;background:#f1f1e8;border:1px solid #d1d0c4;margin-bottom:8px;max-width:95%}
+.ph-message.sent{margin-left:15px;background:#e6eefb;border-color:#bccbe6}
+.ph-message p{margin:5px 0}
+.ph-message small{font-size:0.833333rem;color:#555}
+.ph-composer{padding:10px;background:#ece9d8;border-top:1px solid #aaa}
+.ph-send-status{padding:0 10px 10px;overflow:auto;max-height:140px}
+.ph-send-status h3{font-size:1rem}
+.ph-send-entry{display:flex;flex-direction:column;border-top:1px solid #ccc;padding:6px 0;font-size:0.916667rem;gap:4px;overflow-wrap:anywhere}
+.ph-call-layout{display:grid;grid-template-columns:220px minmax(0,1fr);height:100%;min-height:0}
+.ph-dial-controls{min-width:0;padding:10px;border-right:1px solid #aaa;overflow:auto}
+.ph-keypad,.ph-dtmf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+.ph-keypad .xp-button{min-width:0;width:100%;padding:3px;font-size:1.583333rem;min-height:38px}
+.ph-call-list{padding:10px;overflow:auto;min-height:0}
+.ph-call-card{background:white;border:1px solid #a9bddb;padding:10px;margin-bottom:10px}
+.ph-call-card h3{margin:0;font-size:1.25rem}
+.ph-call-state{color:#16499b;font-weight:bold}
+.ph-dtmf{margin-top:10px}
+.ph-dtmf .xp-button{padding:2px;min-width:24px}
+.ph-recorder-time{font:bold 1.916667rem 'Courier New',monospace;background:#112819;color:#8aff9a;border:2px inset #aaa;padding:20px 10px;text-align:center}
+.ph-role-state{font-weight:bold;color:#16499b}
+.ph-app button:disabled{opacity:.6}
+.ph-app[aria-busy=true] .ph-status{cursor:progress}
+@media(max-width:650px){.ph-toolbar .xp-button{padding:3px 5px}
+.ph-calendar-layout{grid-template-columns:minmax(210px,48%) minmax(0,1fr)}
+.ph-call-layout{grid-template-columns:180px minmax(0,1fr)}
+.ph-keypad .xp-button{min-height:32px}
+.ph-detail{padding:8px}
+}
+

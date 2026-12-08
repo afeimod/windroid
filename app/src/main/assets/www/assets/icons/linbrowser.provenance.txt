@@ -1,0 +1,14 @@
+LinBrowser launcher icon provenance
+
+Source project: /root/AnwindWeb-main (user-supplied local snapshot).
+Upstream application name: LinBrowser, declared by app/src/main/res/values/strings.xml.
+Android launcher declaration: app/src/main/AndroidManifest.xml uses @mipmap/ic_launcher.
+Exported source file: app/src/main/res/mipmap-xxxhdpi/ic_launcher.png (the original project's already-composited launcher raster).
+Export method: copied the PNG bytes directly without resizing, re-encoding, cropping, or changing transparency. Android adaptive layers were not recomposed.
+Destination: /root/windroid/app/src/main/assets/www/assets/icons/linbrowser.png
+Dimensions/format: 192 x 192 pixels, PNG.
+Bytes: 54930
+Source SHA-256: ad66d0452a77150c0c66e65d3317c5ebf7a09432fc6f50ee95ff375ee790a076
+Destination SHA-256: ad66d0452a77150c0c66e65d3317c5ebf7a09432fc6f50ee95ff375ee790a076
+
+The LinBrowser name and artwork remain attributed to the supplied LinBrowser / AnwindWeb project and their original rights holders. No separate root LICENSE or COPYING file was found in this local snapshot; this record does not infer a new license for the icon.

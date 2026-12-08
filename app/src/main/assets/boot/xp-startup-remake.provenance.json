@@ -1,0 +1,45 @@
+{
+  "description": "XP startup remake using archived original XP SP2 boot artwork. Timing, progress blocks and audio composition are local; not an original Windows boot recording.",
+  "generator": "tools/generate-startup-video.py",
+  "video": {
+    "file": "boot/xp-startup-remake.mp4",
+    "bytes": 183784,
+    "sha256": "99896e047d42fd7614f195e7c21aa7bfa16319b56633547dc2e72b4548055c41",
+    "width": 1280,
+    "height": 960,
+    "frame_rate": 24,
+    "duration_seconds": 5.5,
+    "video_codec": "H.264 Constrained Baseline",
+    "pixel_format": "yuv420p",
+    "audio_codec": "AAC",
+    "audio_sample_rate": 44100
+  },
+  "poster": {
+    "file": "boot/xp-startup-remake-poster.png",
+    "bytes": 55831,
+    "sha256": "4835d80128f9dd2fad88f8fb815d76a6df7504fcc948877ce025e3883eb744b7",
+    "frame_time_seconds": 0.4
+  },
+  "inputs": [
+    {
+      "file": "boot/originals/windows-xp-sp2-boot.png",
+      "bytes": 4762,
+      "sha256": "e1cf6cf8cd13af593bd2e292bb40d1ca0a6656e8cbbaaf2699417e32bbe2af9c",
+      "source_url": "https://raw.githubusercontent.com/MarkusMaal/WindowsBootscreenSimulatorPlus/77000c977afd603356f85e13adde2c2bd326d6e9/Resources/Windows-XP-SP2-Boot.png",
+      "source_revision": "77000c977afd603356f85e13adde2c2bd326d6e9",
+      "source_git_blob_sha1": "fdd3ff2471f909e93f15a9b4524a9c23be0e4c03",
+      "download_mirror_url": "https://cdn.jsdelivr.net/gh/MarkusMaal/WindowsBootscreenSimulatorPlus@77000c977afd603356f85e13adde2c2bd326d6e9/Resources/Windows-XP-SP2-Boot.png",
+      "width": 640,
+      "height": 480,
+      "transformation": "Downloaded PNG bytes unchanged. Full image scaled 2x with nearest-neighbor pixel replication; animated blocks cover only the progress-bar interior; final video is H.264 yuv420p and fades out. No tracing, polygon redraw, vector replacement, or AI image generation.",
+      "verification_scope": "Exact bytes match the fixed public archive Git blob. Archive labels it XP SP2 boot artwork. This is not independent extraction from a Microsoft-signed XP kernel or proof of redistribution permission."
+    },
+    {
+      "file": "www/assets/sounds/startup.wav",
+      "sha256": "8f859ebb90247036ced11db854848abe1434dc3ffdfa5795f7c5f06db9a423d5",
+      "source_url": "https://raw.githubusercontent.com/bartekl1/windows-ui-assets/21970f48b8f66b4d44742cb30388c1454512d681/Sounds/Windows%20XP/Windows%20XP%20Startup.wav",
+      "transformation": "Delay 0.5 seconds, pad and fade the ending, encode to AAC."
+    }
+  ],
+  "rights": "Windows artwork and sound remain owned by Microsoft and their respective rights holders. The archive repository's MIT license does not establish Microsoft artwork redistribution rights. See docs/XP_BOOT_ASSETS.md and www/assets/licenses. No publication authorized by this change."
+}

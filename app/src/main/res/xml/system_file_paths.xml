@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Internal fallback is limited to the user-facing desktop files, never preferences/databases. -->
+    <files-path name="desktop" path="DesktopFiles/" />
+    <external-files-path name="application" path="." />
+    <!-- Required for exact-file ACTION_VIEW after an explicit all-files grant. Provider is not exported. -->
+    <external-path name="shared" path="." />
+</paths>

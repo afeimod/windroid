@@ -1,0 +1,70 @@
+/* Android services remain reachable from XP windows; only the trusted desktop can use this bridge. */
+(() => {
+  'use strict';
+  const XP=window.XP, t=XP.t, e=XP.element;
+  const call=(type,fields={})=>XP.browserRequest(type,fields);
+  const error=err=>XP.dialog({title:t('操作未完成','Action incomplete'),message:String(err.message||err),icon:'warning'});
+  const btn=(label,action)=>{const b=e('button','xp-button',label);b.type='button';b.onclick=()=>Promise.resolve().then(action).catch(error);return b;};
+  const field=(label,value='',multi=false)=>{const wrap=e('label','ds-field'),input=e(multi?'textarea':'input','xp-input');input.value=value;input.setAttribute('aria-label',label);wrap.append(e('span','',label),input);return {wrap,input};};
+  const baseLaunch=XP.launch;
+  XP.systemAction=action=>call('systemAction',{action}).catch(error);
+  function communication(kind){
+    const existing=XP.getWindow('system-'+kind);if(existing){existing.focus();return existing;}
+    const label={dialer:t('电话拨号程序','Phone Dialer'),sms:t('短信','Messages'),camera:t('扫描仪和照相机','Scanners and Cameras'),email:t('电子邮件','E-mail')}[kind];
+    const box=e('div','ds-app'),body=e('div','ds-body'),actions=e('div','ds-actions'),status=e('div','app-status','');box.append(body,actions,status);
+    const heading=e('div','ds-heading');heading.append(XP.image(kind==='camera'?'pictures':kind==='dialer'?'network':kind==='email'?'ie':'notepad'),e('strong','',label));body.append(heading);
+    if(kind==='dialer'||kind==='sms'){
+      const number=field(t('电话号码：','Phone number:'));number.input.type='tel';body.append(number.wrap);
+      let message;
+      if(kind==='sms'){message=field(t('短信内容：','Message:'),'',true);body.append(message.wrap);}
+      else{const pad=e('div','ds-dialpad');for(const key of ['1','2','3','4','5','6','7','8','9','*','0','#'])pad.append(btn(key,()=>{number.input.value+=key;}));body.append(pad);}
+      actions.append(btn(kind==='sms'?t('发送短信…','Send message…'):t('拨号…','Dial…'),async()=>{
+        if(!number.input.value.trim())throw new Error(t('请输入电话号码。','Enter a phone number.'));
+        const result=await call(kind==='sms'?'systemSms':'systemDial',{number:number.input.value.trim(),...(message?{body:message.input.value}:{})});
+        status.textContent=result.message||t('已交给手机系统，请在系统界面确认。','Handed to the phone system; confirm there.');
+      }));
+      body.append(e('p','ds-note',t('从这里输入号码和内容，再由手机系统完成通话或短信发送。','Enter the number and text here, then use the phone system to complete the call or send.')));
+    }else if(kind==='camera'){
+      const result=e('div','ds-camera-result',t('使用手机相机拍照，完成后返回桌面查看保存位置。','Take a photo with the phone camera, then return to see its location.'));body.append(result);
+      actions.append(btn(t('拍摄照片…','Take a picture…'),async()=>{status.textContent=t('等待相机…','Waiting for camera…');const photo=await call('systemCamera');result.replaceChildren(e('strong','',photo.name||t('照片已保存','Photo saved')),e('p','',photo.relativePath||photo.path||photo.uri||''));if(photo.preview?.encoding==='base64'&&photo.preview.mime==='image/jpeg'){const img=e('img','ds-photo-preview');img.src='data:image/jpeg;base64,'+photo.preview.base64;img.alt=photo.name||t('拍摄照片','Captured photo');result.append(img);}if(photo.photo?.id)result.append(btn(t('打开原始照片','Open full photo'),()=>call('systemPhotoOpen',{photoId:photo.photo.id})));status.textContent=t('照片已保存，可在手机存储中打开。','Photo saved. Open it in phone storage.');}),btn(t('打开照片文件夹','Open Pictures'),()=>phoneExplorer({scope:'app'})));
+    }else{
+      const address=field(t('收件人：','To:')),subject=field(t('主题：','Subject:')),message=field(t('正文：','Message:'),'',true);body.append(address.wrap,subject.wrap,message.wrap);
+      actions.append(btn(t('撰写电子邮件…','Compose e-mail…'),()=>call('systemEmail',{address:address.input.value,subject:subject.input.value,body:message.input.value})));
+    }
+    actions.append(btn(t('关闭','Close'),()=>win.close()));
+    const win=XP.openWindow({id:'system-'+kind,title:label,icon:kind==='camera'?'pictures':'network',width:450,height:kind==='dialer'?470:390,minWidth:300,minHeight:260,content:box});return win;
+  }
+  function promptName(title,value,onSubmit){XP.dialog({title,message:t('名称：','Name:'),input:value,buttons:[{label:t('确定','OK'),onClick:name=>Promise.resolve().then(()=>onSubmit(name)).catch(error)},{label:t('取消','Cancel')}]});}
+  let clipboard=null;
+  function phoneExplorer(options={}){
+    let win=XP.getWindow('phone-storage');if(win){win.focus();if(options.scope)win.phoneConnect?.(options.scope);return win;}
+    const box=e('div','ds-storage'),toolbar=e('div','ds-toolbar'),address=e('div','ds-address'),path=e('input','xp-input'),area=e('div','ds-file-area'),bar=e('div','app-status');path.readOnly=true;path.setAttribute('aria-label',t('地址','Address'));address.append(e('span','',t('地址(D)','Address')),path);box.append(toolbar,address,area,bar);
+    let session=null,root=null,current=null,parents=[],entries=[],selected=null,busy=0,mode='shared',writable=false;
+    const previews=XP.filePreviews?.createScope(area);
+    const request=(type,fields={})=>call(type,{session,...fields});
+    async function connect(scope){busy++;previews?.reset();mode=scope;bar.textContent=t('正在连接手机存储…','Connecting phone storage…');try{const state=await call('storageLocal',{scope});if(!state.session||!state.root)throw new Error(t('未能连接手机存储。','Could not connect to phone storage.'));session=state.session;root=state.root;current=root;parents=[];writable=state.readOnly===false;await refresh();}catch(err){permission(err);}}
+    function permission(err){busy++;previews?.reset();session=null;root=null;current=null;selected=null;entries=[];parents=[];writable=false;path.value='';area.replaceChildren();const panel=e('div','ds-permission');panel.append(XP.image('computer'),e('h3','',t('手机主存储 (D:)','Phone Storage (D:)')),e('p','',t('允许“所有文件访问”后，可直接浏览手机共享存储并管理文件。Android/data 等系统保护目录仍由 Android 限制。','Allow All files access to browse and manage shared phone storage. Android still protects restricted folders.')),e('p','ds-note',err?String(err.message||err):''),btn(t('允许所有文件访问…','Allow all files access…'),async()=>{const grant=await call('storageAllFiles');if(grant.granted===false){await connect('app');return;}await connect('shared');}),btn(t('使用应用文件夹','Use app folder'),()=>connect('app')),btn(t('选择手机目录…','Choose phone folder…'),async()=>{const state=await call('storageConnect');if(!state.session||!state.root)throw new Error(t('未能连接手机存储。','Could not connect to phone storage.'));session=state.session;root=state.root;current=root;parents=[];writable=state.readOnly===false;await refresh();}));area.append(panel);bar.textContent=t('请选择存储访问方式。','Choose a storage access method.');}
+    async function refresh(){if(!current)return;previews?.reset();selected=null;const generation=++busy;area.replaceChildren(e('p','ds-note',t('正在读取…','Reading…')));bar.textContent=t('正在读取…','Reading…');try{let offset=0,all=[];do{const response=await request('storageList',{id:current.id,offset,limit:200});if(generation!==busy||!win.el.isConnected)return;all.push(...response.entries);offset=response.nextOffset;if(all.length>=10000)break;}while(offset!==null&&offset!==undefined);entries=all;render();}catch(err){if(generation===busy){bar.textContent=String(err.message||err);error(err);}}}
+    async function activate(entry){if(entry.kind==='directory'){parents.push(current);current=entry;await refresh();}else if(XP.openPhoneStorageEntry)XP.openPhoneStorageEntry(session,entry);else error(new Error(t('桌面文件关联尚未就绪。','Desktop file associations are not ready.')));}
+    async function rename(){if(!selected||!writable)return;const item=selected;promptName(t('重命名','Rename'),item.name,async name=>{await request('storageRename',{id:item.id,name});selected=null;await refresh();});}
+    async function remove(){if(!selected||!writable)return;const item=selected;XP.dialog({title:t('确认删除','Confirm Delete'),message:t('永久删除手机中的“','Permanently delete “')+item.name+t('”？此操作不会放入虚拟回收站。','” from phone storage? It will not go to the virtual Recycle Bin.'),icon:'warning',buttons:[{label:t('删除','Delete'),onClick:()=>request('storageDelete',{id:item.id,confirm:true,recursive:true}).then(async result=>{selected=null;await refresh();if(result.deleted===false)throw new Error(result.partial?t('部分项目未能删除，请检查目录后重试。','Some entries could not be deleted. Check the directory before retrying.'):t('文件未能删除。','The file could not be deleted.'));}).catch(error)},{label:t('取消','Cancel')}]});}
+    async function paste(){if(!clipboard||!writable)return;if(clipboard.session!==session)throw new Error(t('请在同一存储会话内复制或移动。','Copy or move within the same storage session.'));await request(clipboard.cut?'storageMove':'storageCopy',{id:clipboard.id,destinationId:current.id});if(clipboard.cut)clipboard=null;await refresh();}
+    function context(event,item){if(item)selected=item;XP.showContextMenu(event.clientX,event.clientY,[...(item?[{label:t('打开','Open'),action:()=>activate(item).catch(error)},{separator:true},{label:t('剪切','Cut'),disabled:!writable,action:()=>{clipboard={session,id:item.id,cut:true};}},{label:t('复制','Copy'),disabled:!writable,action:()=>{clipboard={session,id:item.id,cut:false};}},{label:t('重命名','Rename'),disabled:!writable,action:rename},{label:t('删除','Delete'),disabled:!writable,action:remove}]:[{label:t('新建文件夹','New Folder'),disabled:!writable,action:mkdir},{label:t('粘贴','Paste'),disabled:!writable||!clipboard,action:()=>paste().catch(error)},{label:t('刷新','Refresh'),action:refresh}]),{separator:true},{label:t('属性','Properties'),action:()=>XP.dialog({title:t('属性','Properties'),message:(item?.name||current.name)+'\n'+(item?.mime||t('文件夹','Folder'))+'\n'+(item?.size??'')+'\n'+t('手机存储 · ','Phone storage · ')+(writable?t('可读写','Read and write'):t('只读','Read only'))})}]);}
+    function render(){previews?.reset();area.replaceChildren();path.value='D:\\'+parents.slice(1).map(p=>p.name).concat(current===root?[]:[current.name]).join('\\');for(const item of entries){const row=e('button','ds-file');row.dataset.phoneId=item.id;row.type='button';row.append(XP.image(XP.fileIcon(item)),e('span','',item.name),e('small','',item.kind==='directory'?t('文件夹','Folder'):(item.size??0)+' B'));previews?.attach(row.querySelector('img'),{...item,session,entryId:item.id});row.onclick=()=>{selected=item;area.querySelectorAll('.selected').forEach(n=>n.classList.remove('selected'));row.classList.add('selected');};row.ondblclick=()=>activate(item).catch(error);row.oncontextmenu=ev=>{ev.preventDefault();ev.stopPropagation();context(ev,item);};area.append(row);}if(!entries.length)area.append(e('p','ds-note',t('此文件夹为空。','This folder is empty.')));bar.textContent=entries.length+t(' 个对象 · ',' objects · ')+(writable?t('手机存储，可读写','Phone storage, read and write'):t('手机目录，只读','Phone folder, read only'));}
+    function mkdir(){promptName(t('新建文件夹','New Folder'),t('新建文件夹','New Folder'),async name=>{await request('storageCreate',{parentId:current.id,name,kind:'directory'});await refresh();});}
+    toolbar.append(btn(t('向上','Up'),async()=>{if(parents.length){current=parents.pop();await refresh();}}),btn(t('刷新','Refresh'),refresh),btn(t('新建文件夹','New Folder'),()=>{if(writable)mkdir();else permission();}),btn(t('粘贴','Paste'),paste),btn(t('存储权限…','Storage access…'),()=>permission()));
+    area.tabIndex=0;area.oncontextmenu=event=>{event.preventDefault();context(event);};area.onkeydown=event=>{if(event.key==='F5'){event.preventDefault();refresh();}if(event.key==='Delete')remove();if(event.key==='F2')rename();if(event.key==='Enter'&&selected)activate(selected).catch(error);if(event.ctrlKey&&selected&&['c','x'].includes(event.key.toLowerCase())){event.preventDefault();clipboard={session,id:selected.id,cut:event.key.toLowerCase()==='x'};}if(event.ctrlKey&&event.key.toLowerCase()==='v'){event.preventDefault();paste().catch(error);}};
+    win=XP.openWindow({id:'phone-storage',title:t('手机主存储 (D:)','Phone Storage (D:)'),icon:'computer',width:710,height:490,minWidth:400,minHeight:290,content:box,onClose:()=>{busy++;previews?.dispose();}});win.phoneConnect=connect;connect(options.scope==='app'?'app':'shared');return win;
+  }
+  function systemTool(id){
+    if(id==='gallery'&&XP.image?.browseStorage)return XP.image.browseStorage();
+    const tools={contacts:[t('地址簿','Address Book'),'user'],recorder:[t('录音机','Sound Recorder'),'volume'],calendar:[t('日历','Calendar'),'settings'],gallery:[t('图片','Pictures'),'pictures'],alarm:[t('闹钟','Alarms'),'settings'],maps:[t('地图','Maps'),'network']},[title,icon]=tools[id];
+    const existing=XP.getWindow('android-'+id);if(existing){existing.focus();return existing;}
+    const content=e('div','ds-body');content.append(XP.image(icon),e('h3','',title),e('p','ds-note',t('使用手机中已安装的对应系统应用。完成后可返回 XP 桌面。','Use the corresponding app installed on your phone, then return to the XP desktop.')),btn(t('打开','Open'),()=>call('systemAction',{action:id})));
+    return XP.openWindow({id:'android-'+id,title,icon,width:400,height:240,minWidth:280,minHeight:200,content});
+  }
+  XP.phoneExplorer=phoneExplorer;
+  XP.launch=function(name,args){const id=String(name||'').toLowerCase();if(['contacts','recorder','calendar','gallery','alarm','maps'].includes(id))return systemTool(id);if(['dialer','sms','camera','email'].includes(id))return communication(id);if(['phone','phone-storage'].includes(id)||id==='explorer'&&['phone','storage','__phone__'].includes(typeof args==='string'?args:args?.path))return phoneExplorer();return baseLaunch(name,args);};
+  XP.extraPrograms=XP.extraPrograms||[];
+  for(const [app,icon,zh,en]of [['dialer','network','电话拨号程序','Phone Dialer'],['sms','notepad','短信','Messages'],['camera','pictures','扫描仪和照相机','Scanners and Cameras'],['phone','computer','手机主存储 (D:)','Phone Storage (D:)'],['email','network','电子邮件','E-mail'],['contacts','user','地址簿','Address Book'],['recorder','volume','录音机','Sound Recorder'],['calendar','settings','日历','Calendar'],['gallery','pictures','图片','Pictures'],['alarm','settings','闹钟','Alarms'],['maps','network','地图','Maps']])XP.extraPrograms.push({app,icon,label:()=>t(zh,en),group:'Android'});
+})();

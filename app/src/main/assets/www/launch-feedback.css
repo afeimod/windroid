@@ -1,0 +1,39 @@
+/* A small XP blue busy ring beside the arrow, never a blocking launch screen. */
+#screen.xp-launch-busy:not(.trackpad),
+#screen.xp-launch-busy:not(.trackpad) * { cursor: progress !important; }
+.xp-launch-cursor {
+  position: absolute;
+  z-index: 31001;
+  width: 12px;
+  height: 12px;
+  box-sizing: border-box;
+  border: 2px solid #c4d8f4;
+  border-top-color: #1556ac;
+  border-right-color: #3c83db;
+  border-radius: 50%;
+  outline: 1px solid #ffffffc9;
+  pointer-events: none;
+  animation: xp-launch-spin .72s linear infinite;
+}
+.xp-launch-cursor[hidden] { display: none; }
+.xp-launch-flash {
+  position: fixed;
+  z-index: 32000;
+  pointer-events: none;
+  border-radius: 3px;
+  outline: 1px solid #a9d5ff;
+  box-shadow: 0 0 5px 2px #215dc077;
+  animation: xp-shortcut-launch .48s ease-out both;
+}
+.xp-launch-flash img { width: 100%; height: 100%; object-fit: contain; }
+@keyframes xp-launch-spin { to { transform: rotate(360deg); } }
+@keyframes xp-shortcut-launch {
+  0%, 12% { opacity: .95; transform: scale(1); }
+  55% { opacity: .8; }
+  100% { opacity: 0; transform: translateY(-8px) scale(1.16); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .xp-launch-flash { animation-name: xp-shortcut-fade; }
+  .xp-launch-cursor { animation-duration: 1.4s; }
+}
+@keyframes xp-shortcut-fade { from { opacity: .9; } to { opacity: 0; } }

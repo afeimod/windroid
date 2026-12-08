@@ -1,0 +1,39 @@
+/* XP.css embeds the classic Luna symbols in its window-control button backgrounds. */
+.window-controls button{font-size:0!important;}
+.window-controls button.win-close{font-size:14px!important;line-height:18px;}
+/* Use the original flag artwork without stretching it. */
+#start-button>img{width:25px;height:25px;object-fit:contain;}
+/* App toolbars and menu entries must retain their own compact desktop geometry. */
+.xp-button.app-menu-button,.xp-button.app-toolbar-button,.xp-button.app-task-link{min-width:0;}
+/* Keep the header, columns and footer in independent grid tracks. Flex children
+   must never push the logoff controls over the final program or Run entry. */
+#start-menu{display:grid;grid-template-rows:66px minmax(0,1fr)44px;height:540px;max-height:calc(100% - var(--taskbar-height) - 8px)}
+.start-header{height:auto;min-height:0}
+.start-columns{height:auto;min-height:0;overflow:hidden}
+.start-left,.start-right{min-height:0;overflow-y:auto;overscroll-behavior:contain}
+.start-item{flex-shrink:0}
+.start-spacer{min-height:0}
+.start-footer{position:relative!important;inset:auto!important;min-height:0;height:44px;display:flex;align-items:center;justify-content:flex-end;gap:12px;padding:4px 10px;background:linear-gradient(#3b89e8,#2470d4);z-index:1}
+.start-footer button{display:flex;align-items:center;gap:5px;white-space:nowrap;min-width:0;flex-shrink:0}
+.start-footer button img{width:26px;height:26px;flex-shrink:0}
+/* The hardware pointer and the synthetic trackpad pointer share XP symbols. */
+.xp-titlebar:active{cursor:url('assets/cursors/xp-move.png') 15 16,move}
+.resize-n,.resize-s{cursor:url('assets/cursors/xp-size-ns.png') 15 16,ns-resize}
+.resize-e,.resize-w{cursor:url('assets/cursors/xp-size-ew.png') 16 16,ew-resize}
+.resize-nw,.resize-se{cursor:url('assets/cursors/xp-size-nwse.png') 16 16,nwse-resize}
+.resize-ne,.resize-sw{cursor:url('assets/cursors/xp-size-nesw.png') 16 16,nesw-resize}
+#screen[data-cursor=move],#screen[data-cursor=move] *{cursor:url('assets/cursors/xp-move.png') 15 16,move!important}
+#screen[data-cursor=ns-resize],#screen[data-cursor=ns-resize] *{cursor:url('assets/cursors/xp-size-ns.png') 15 16,ns-resize!important}
+#screen[data-cursor=ew-resize],#screen[data-cursor=ew-resize] *{cursor:url('assets/cursors/xp-size-ew.png') 16 16,ew-resize!important}
+#screen[data-cursor=nwse-resize],#screen[data-cursor=nwse-resize] *{cursor:url('assets/cursors/xp-size-nwse.png') 16 16,nwse-resize!important}
+#screen[data-cursor=nesw-resize],#screen[data-cursor=nesw-resize] *{cursor:url('assets/cursors/xp-size-nesw.png') 16 16,nesw-resize!important}
+#virtual-cursor{width:32px;height:32px;object-fit:contain}
+#virtual-cursor[data-kind=default]{width:24px;height:24px}
+#screen.trackpad[data-cursor] *{cursor:none!important}
+
+
+#programs-menu{max-height:calc(100% - var(--taskbar-height) - 8px);overflow-y:auto;overscroll-behavior:contain}
+
+/* Restore inherited UI typography after vendor XP controls set an 11px font.
+   App-specific document, calculator and glyph rules retain their own sizes. */
+.xp-button{font-family:inherit;font-size:inherit}

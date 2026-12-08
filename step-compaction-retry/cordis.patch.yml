@@ -1,0 +1,7 @@
+- insert:
+    - id: compaction-step-retry
+      name: '@local/compaction-step-retry'
+      config:
+        stepInterval: 80
+        maxRetries: 2
+        retryDelayMs: 500
