@@ -1,0 +1,752 @@
+{
+  "source": "vxia_qq/Resource.1.41.1430/Xtml.rdb",
+  "sha256": "8241b9cbfcac595e37652e1b1e5eb38a5eee1401abd8d87c4e23318dce83edc8",
+  "count": 124,
+  "index_end": 9996,
+  "entries": [
+    {
+      "name": "About/About.xml.gmd",
+      "offset": 0,
+      "size": 5215,
+      "sha256": "f9b110ad8637cb33eb685697d2581f137c144e1bc03785d6740f08832067decc"
+    },
+    {
+      "name": "AppCtrl/InputMessageBox.xml.gmd",
+      "offset": 5215,
+      "size": 2198,
+      "sha256": "dbbb5f963011823ab25185fdb623461d0712fe174b20bc697db1de452bb5f2b4"
+    },
+    {
+      "name": "AppCtrl/MsgBoxEx.xml.gmd",
+      "offset": 7413,
+      "size": 5878,
+      "sha256": "8b27fc9425182247aaf551565557ac283a1b08008493cfa725839839d0a1c174"
+    },
+    {
+      "name": "AppCtrl/VipUnifiedMsgBox.xml.gmd",
+      "offset": 13291,
+      "size": 3286,
+      "sha256": "5140979cbb1670b4c14c99cc84d4115e5c173a60181717e8df789b40d3441159"
+    },
+    {
+      "name": "Camera/Camera.xml.gmd",
+      "offset": 16577,
+      "size": 49072,
+      "sha256": "63f2af9c377a4173254488333ecdd27570762545bb50168d5a1023cf46124621"
+    },
+    {
+      "name": "ChatFrame/ChatFrame.xml.gmd",
+      "offset": 65649,
+      "size": 74162,
+      "sha256": "a0ec4a9cc8a531b1bf09811335bc4f77a36053d570b2e1e09da7be2f07b42383"
+    },
+    {
+      "name": "ChatFrame/ChatFrameCloseTip.xml.gmd",
+      "offset": 139811,
+      "size": 2726,
+      "sha256": "6274e59407a242d407f8082a1a15747f0c8f7758c1c4f8342a99f0f8a3939cdf"
+    },
+    {
+      "name": "ChatFrame/NoteFrame.xml.gmd",
+      "offset": 142537,
+      "size": 7585,
+      "sha256": "a387aecdfeb5becc8c38b6ac63d19136f88da7843b06a3679acfd6ab7d9d28d0"
+    },
+    {
+      "name": "ChatFrame/SecurityTip.xml.gmd",
+      "offset": 150122,
+      "size": 44590,
+      "sha256": "9d681c24116590a746fac026427d65a30c980f2b0f546c194d6158e8e3bfbd42"
+    },
+    {
+      "name": "ChatFrame/ShakeWindowTips.xml.gmd",
+      "offset": 194712,
+      "size": 3158,
+      "sha256": "20a0cb9ee146607b3897e28ac5ac3da1266db854d77efd8c838e1c4a4e5ee663"
+    },
+    {
+      "name": "ConfigCenter/ConfigCenterFrame.xml.gmd",
+      "offset": 197870,
+      "size": 23221,
+      "sha256": "9cce222a089ebf5cb51a615c5f2a58f25408b6fba511dc0ab1e4be838db1a717"
+    },
+    {
+      "name": "ConfigCenter/PageAppearance.xml.gmd",
+      "offset": 221091,
+      "size": 7697,
+      "sha256": "3f5bc1406db04ab40e04c6a0a7d0587e138560236b478364cd322443d7389507"
+    },
+    {
+      "name": "ConfigCenter/PageAutoReplay.xml.gmd",
+      "offset": 228788,
+      "size": 12830,
+      "sha256": "1a35e9c06e6174a63aa91116d033584dbab39184069c9f14a532dc3f5f428e89"
+    },
+    {
+      "name": "ConfigCenter/PageBasicGeneral.xml.gmd",
+      "offset": 241618,
+      "size": 11182,
+      "sha256": "663451c82cfa70ca9b0ba8669628773d60ea0358877f2a4c2e3b6bb42974aeab"
+    },
+    {
+      "name": "ConfigCenter/PageBasicHotKey.xml.gmd",
+      "offset": 252800,
+      "size": 9690,
+      "sha256": "0718e22db427421b1e64b9e94977d06f04a88ffa30953c226e849688bec4c561"
+    },
+    {
+      "name": "ConfigCenter/PageBasicNetSetting.xml.gmd",
+      "offset": 262490,
+      "size": 20081,
+      "sha256": "f4d2a9680ffbb49626858f12786342031a1252e2ebdd5096e92d184a8ac685ef"
+    },
+    {
+      "name": "ConfigCenter/PageBasicPrompt.xml.gmd",
+      "offset": 282571,
+      "size": 15478,
+      "sha256": "114c7d1e01afb453157487318a564e6657c7a7134640bb896fa154574df27b19"
+    },
+    {
+      "name": "ConfigCenter/PageCommNetSetting.xml.gmd",
+      "offset": 298049,
+      "size": 2174,
+      "sha256": "d31f9952d008615c65057ae546c1ed1a38110d09a1dec49098f6062c4e8cc52e"
+    },
+    {
+      "name": "ConfigCenter/PageFavorDisplay.xml.gmd",
+      "offset": 300223,
+      "size": 15358,
+      "sha256": "0f941681c17d5de81588b8a93e00896227af6366695de3f0f04846fefa73e65d"
+    },
+    {
+      "name": "ConfigCenter/PageHomePage.xml.gmd",
+      "offset": 315581,
+      "size": 8101,
+      "sha256": "c6fc75e9926a5667d3d2020a5ce58cd1e9893b237a7c63421c556836c1d69fc8"
+    },
+    {
+      "name": "ConfigCenter/PageMsgRecord.xml.gmd",
+      "offset": 323682,
+      "size": 10225,
+      "sha256": "a69e291b147689b30e177ed7df7b9725676ab221ff3ecfe9e3b796ae937d425c"
+    },
+    {
+      "name": "ConfigCenter/PagePrivacyBlocklist.xml.gmd",
+      "offset": 333907,
+      "size": 3770,
+      "sha256": "24ed197032e616c769fe7e22114b3ce4973d2e753e4f24bfb448427d673fab6f"
+    },
+    {
+      "name": "ConfigCenter/PagePrivacyPreventAnnoy.xml.gmd",
+      "offset": 337677,
+      "size": 9161,
+      "sha256": "bb31c0a27cbe8d25b4952028b7028e1046a7c10b49bd4c22f651d8d2a65cf5a7"
+    },
+    {
+      "name": "ConfigCenter/PagePrivacyStatus.xml.gmd",
+      "offset": 346838,
+      "size": 12340,
+      "sha256": "d52bc4e0d25b8bd1af4dca52caf63fca9bf906dbb7608cbb157be820f18a7db0"
+    },
+    {
+      "name": "ConfigCenter/PagePromptNotify.xml.gmd",
+      "offset": 359178,
+      "size": 13446,
+      "sha256": "bfd0d1985185bc8310c4135265f6a4cbc3b1dadf59fd7dfe5a1c8ac224c0bbf5"
+    },
+    {
+      "name": "ConfigCenter/PageSafePwd.xml.gmd",
+      "offset": 372624,
+      "size": 7332,
+      "sha256": "cbb8ea58ae60b4e2904893e554dda2f2075aabba93da64802049933f39afc569"
+    },
+    {
+      "name": "ConfigCenter/PageSafeUpdate.xml.gmd",
+      "offset": 379956,
+      "size": 6052,
+      "sha256": "41d3352d990293f60044e7861114bce49faa684159f5297292ac184dcf11686b"
+    },
+    {
+      "name": "ConfigCenter/PageSceneMode.xml.gmd",
+      "offset": 386008,
+      "size": 10580,
+      "sha256": "dd2fde98a97506385f401730da79e2e7efdda2bd0441f5818715d26ba453dd10"
+    },
+    {
+      "name": "ConfigCenter/PageStatusInstant.xml.gmd",
+      "offset": 396588,
+      "size": 3676,
+      "sha256": "dff1486d90c72cd80400a1ba9fb5ec514144f54097860ce9b9c4775563187058"
+    },
+    {
+      "name": "ConfigCenter/PageUserData.xml.gmd",
+      "offset": 400264,
+      "size": 9295,
+      "sha256": "8ae10e67e99bd8724513132f112b08a861161f9983adf1e7c1b6c6f3c85ea35d"
+    },
+    {
+      "name": "ContactInfoFrame/ContactInfoFrame.xml.gmd",
+      "offset": 409559,
+      "size": 71083,
+      "sha256": "83cccb8a0f29639b66ef739b007bbfcbff9a4452a0ed2cd110ad3f8bed2d91b6"
+    },
+    {
+      "name": "ContactInfoFrame/ContactInfoFrame_Friend.xml.gmd",
+      "offset": 480642,
+      "size": 57241,
+      "sha256": "0c9fd67e59d82bcc049c549f6eec93a3dd9c616ad53cad402655785a2446a246"
+    },
+    {
+      "name": "ContactInfoFrame/SNSContactInfoFrame_Self.xml.gmd",
+      "offset": 537883,
+      "size": 37860,
+      "sha256": "86e22bb0b6dd561c8021eda3e9513cf9a67bd783d20f665dd4a301417ef2648b"
+    },
+    {
+      "name": "ContactInfoFrame/SNSContactInfoViewPage.xml.gmd",
+      "offset": 575743,
+      "size": 48142,
+      "sha256": "ba7d1f43b23d73a60c8e2a3c0a8a84c6404af30d086ab4e177f878db8c3a5246"
+    },
+    {
+      "name": "ContactInfoFrame/VASFlagMgr.xml.gmd",
+      "offset": 623885,
+      "size": 6587,
+      "sha256": "2dcc591f78f2e4d75b97ac9c2a93cc3b6378f95688cb068e7616e4c4d7ba487e"
+    },
+    {
+      "name": "ContactTips/CampusGroupUserContactTip.xml.gmd",
+      "offset": 630472,
+      "size": 16433,
+      "sha256": "40f20f6a47a6cb9bf789d6b9a97e21e8404c897e12747975a69c287e4957f695"
+    },
+    {
+      "name": "ContactTips/ContactTips.xml.gmd",
+      "offset": 646905,
+      "size": 15274,
+      "sha256": "e344437bd9a95265dc89965b3105c546d79bd3e2fef94659935a809da4e7d497"
+    },
+    {
+      "name": "ContactTips/ContactTips2.xml.gmd",
+      "offset": 662179,
+      "size": 11903,
+      "sha256": "ad79e6dcbab19d0f91c65aa5a8fa22db4e8f40a6f8454cca056e3f5a3841ee36"
+    },
+    {
+      "name": "ContactTips/TipRichInfo.xml.gmd",
+      "offset": 674082,
+      "size": 3159,
+      "sha256": "b125ce8499456a525178b5602258f7debdc6d15b7a3c9de731779a5b4516880b"
+    },
+    {
+      "name": "CustomFace/AddFace.xml.gmd",
+      "offset": 677241,
+      "size": 13230,
+      "sha256": "301c74feb743cb4bbffd1421e3c557e1f37eae0487fad6be391781b993e41036"
+    },
+    {
+      "name": "CustomFace/CustomFace.xml.gmd",
+      "offset": 690471,
+      "size": 21033,
+      "sha256": "01742879e27c94e93c2d5541bb97aeefe43284bfb7aa575c749fbe3662845dfd"
+    },
+    {
+      "name": "CustomFace/FaceEditor.xml.gmd",
+      "offset": 711504,
+      "size": 20831,
+      "sha256": "db5022b3e8ed9caecbee9476e741fcaeb2a663d390e8d4c7860fa7566d95a9b6"
+    },
+    {
+      "name": "CustomFace/FaceMgr.xml.gmd",
+      "offset": 732335,
+      "size": 20613,
+      "sha256": "603f0c3b6c3eb749aa359b271565e9104b272d998f1ffaead060c41adea103aa"
+    },
+    {
+      "name": "CustomFace/GraffitiEditor.xml.gmd",
+      "offset": 752948,
+      "size": 30974,
+      "sha256": "54f8edd79c2b27d9484d24dc9b235f214c8c114ed9e037d244a4a96cc1a2b4d2"
+    },
+    {
+      "name": "DelContactPromptDlg/DelContactPromptDlg.xml.gmd",
+      "offset": 783922,
+      "size": 7772,
+      "sha256": "275c6bf39b2b4a8180e0d738dc33a135702d3b840fbd15909fe52c551e59fbd1"
+    },
+    {
+      "name": "FingerFrame/FingerFrame.xml.gmd",
+      "offset": 791694,
+      "size": 47655,
+      "sha256": "098a0ca87d4af27cdc5fba7f11b9fb42088ab0222a7d301a3d5aa05b2afabb4f"
+    },
+    {
+      "name": "FingerFrame/RealFindResult.xml.gmd",
+      "offset": 839349,
+      "size": 13361,
+      "sha256": "e2c360e142a27a35f6e0eb9e3c5a0538fe2acee8a120bb7a4ff476eabd96b66c"
+    },
+    {
+      "name": "FingerFrame/RichFindResult.xml.gmd",
+      "offset": 852710,
+      "size": 7262,
+      "sha256": "6ab5fcf9709242049c3fa52be8b5970865163c101db4811a045740e50b1e22ab"
+    },
+    {
+      "name": "GroupAttendContent/GroupAttendContentFrame.xml.gmd",
+      "offset": 859972,
+      "size": 12156,
+      "sha256": "e2b64881fcb34ce263ec0f835acc3ac5fcb0167a575f5b8874e43cf2ec12c30d"
+    },
+    {
+      "name": "GroupConfig/GroupConfigFrame.xml.gmd",
+      "offset": 872128,
+      "size": 29369,
+      "sha256": "caa90f643309f5c1c7dc4426c6969d2bc077ebe98b28445f154fe979f43946ca"
+    },
+    {
+      "name": "GroupTips/GroupTips.xml.gmd",
+      "offset": 901497,
+      "size": 28054,
+      "sha256": "05b406d8e70a1f30ab27f04b0ef4c478b29fd7ed60354651ed4838d918917dce"
+    },
+    {
+      "name": "MainFrame/AdjustColor.xml.gmd",
+      "offset": 929551,
+      "size": 10696,
+      "sha256": "c2757bf4353a4430f5aaafabd2392b6b958ace75ea7f3a14b7dec6bd50f43285"
+    },
+    {
+      "name": "MainFrame/DeleteContact.xml.gmd",
+      "offset": 940247,
+      "size": 4476,
+      "sha256": "4ca1d69401172f480ecafab92d786be1acbf0e4cf0b567352465451d353e5b0e"
+    },
+    {
+      "name": "MainFrame/DeleteLoginAccountFrame.xml.gmd",
+      "offset": 944723,
+      "size": 3664,
+      "sha256": "22c0c6338981d4135d80932416b59dbd3adea1838832b0264d539370cac6824b"
+    },
+    {
+      "name": "MainFrame/FirstModehelp.xml.gmd",
+      "offset": 948387,
+      "size": 4555,
+      "sha256": "7d3e3d5e585690e30d228df63c6d94a1579064c4dbd1527c27f5fc20efeccb4a"
+    },
+    {
+      "name": "MainFrame/GroupDirect.xml.gmd",
+      "offset": 952942,
+      "size": 5663,
+      "sha256": "c56e9873458551447285c4d126a66ac97522b6a7f457ada9ef14519a96524db5"
+    },
+    {
+      "name": "MainFrame/LoginExceptionFrame.xml.gmd",
+      "offset": 958605,
+      "size": 16395,
+      "sha256": "0f71e9f168d91db0504ac5569aea104acdb4947e7903a7b5468bb53d8f7568d7"
+    },
+    {
+      "name": "MainFrame/LoginPanel.xml.gmd",
+      "offset": 975000,
+      "size": 46211,
+      "sha256": "823be432cfca70d29ae8a3c2501e85644ffc6d301c50f9d4dd6f36646c525f79"
+    },
+    {
+      "name": "MainFrame/LoginPromptFrame.xml.gmd",
+      "offset": 1021211,
+      "size": 3539,
+      "sha256": "c33ab611bfab223908fa43b7fd8dddfac4d5b9421ea917cb97e5bcbb82c6c5af"
+    },
+    {
+      "name": "MainFrame/LoginValidateCodeFrame.xml.gmd",
+      "offset": 1024750,
+      "size": 4738,
+      "sha256": "0bb9c1096aace256517d960f2ceb9b8b103519a8d22e25f33b2db1ba162b7cb5"
+    },
+    {
+      "name": "MainFrame/MainFrame.xml.gmd",
+      "offset": 1029488,
+      "size": 1190,
+      "sha256": "affadef9f54af196189fc9d1944b8448fa365db616395bcc27055879e168b0a8"
+    },
+    {
+      "name": "MainFrame/MainFrameCloseTip.xml.gmd",
+      "offset": 1030678,
+      "size": 4706,
+      "sha256": "88406c5a5c5853f34b56238b5863e4e94465cb6614d4f127d69f8321ad2251db"
+    },
+    {
+      "name": "MainFrame/MainPanel.xml.gmd",
+      "offset": 1035384,
+      "size": 43274,
+      "sha256": "dc22ea0242899cd5ea84f243ec8cd22eb43ba1728584a4c6d7b5b5ba6f92ba4b"
+    },
+    {
+      "name": "MainFrame/ModeSelecter.xml.gmd",
+      "offset": 1078658,
+      "size": 2211,
+      "sha256": "4d24ecccda57c757969c7b048bbef3d5788e57084afa3105fb6ecc713c0da370"
+    },
+    {
+      "name": "MainFrame/MuteTip.xml.gmd",
+      "offset": 1080869,
+      "size": 2748,
+      "sha256": "3696ba8afb040dcf06c7d7db5c63a639542751696489b6421c068bdc58a0bb67"
+    },
+    {
+      "name": "MainFrame/PanelCenterFrame.xml.gmd",
+      "offset": 1083617,
+      "size": 3971,
+      "sha256": "c752fe4675c915e587d87e6fb488787be6860950470148b1be46193d912ff865"
+    },
+    {
+      "name": "MainFrame/ScanVirusBox.xml.gmd",
+      "offset": 1087588,
+      "size": 27566,
+      "sha256": "a62a803a09910792aeec2e03b3827879f3d2d617d988da6a5173b5096ab4a7e1"
+    },
+    {
+      "name": "MainFrame/SceneMode.xml.gmd",
+      "offset": 1115154,
+      "size": 4411,
+      "sha256": "e0ad497674b28fdf1f76a7c892bc28ac6ff2681846c8ff4c20954c5d29d0a2fc"
+    },
+    {
+      "name": "MainFrame/TerrySafeSpecialArea.xml.gmd",
+      "offset": 1119565,
+      "size": 1616,
+      "sha256": "786e44c4b9aff46d8dfc7a90f067480296cbfe050a8677797ecb66c4d8eedb7d"
+    },
+    {
+      "name": "MainFrame/lockPanel.xml.gmd",
+      "offset": 1121181,
+      "size": 17346,
+      "sha256": "9bc3f90f6a59a2517adcfedcd33db9b0b7b57d73922e8056ae83c32231160516"
+    },
+    {
+      "name": "MainMenu/MainMenu.xml.gmd",
+      "offset": 1138527,
+      "size": 33391,
+      "sha256": "30fafc3590baf373c1259483041fdee82027453351ade57090d442a068dd6984"
+    },
+    {
+      "name": "Misc/AddBuddyFrame.xml.gmd",
+      "offset": 1171918,
+      "size": 2971,
+      "sha256": "0830606a1d0e3e3cfb2e5fe06c7d7f37eeb076ceb6c73f608f1bc92ababc1073"
+    },
+    {
+      "name": "Misc/AddBuddyPanel.xml.gmd",
+      "offset": 1174889,
+      "size": 9542,
+      "sha256": "d14f3bb9c48caca5a782d60b61165bf30b4166dbe310db1ad8b402284bc3f205"
+    },
+    {
+      "name": "Misc/AddBuddyPrompt.xml.gmd",
+      "offset": 1184431,
+      "size": 5157,
+      "sha256": "f3fcfb614e7dd8a998174668b28f112ea1b354b555a020a5d6fafc747a017234"
+    },
+    {
+      "name": "Misc/AddBuddyRepeatedFrame.xml.gmd",
+      "offset": 1189588,
+      "size": 5719,
+      "sha256": "f755d67455c16a1c5d95d83926d950633268f2d79e49efdf7085363aab8ca0cc"
+    },
+    {
+      "name": "Misc/AddBuddyRequest.xml.gmd",
+      "offset": 1195307,
+      "size": 10151,
+      "sha256": "9214f18adeb89abb3b4d961adb011c5e006bf1cdb1ce4172e4cef729bf078b4f"
+    },
+    {
+      "name": "Misc/AddBuddyResult.xml.gmd",
+      "offset": 1205458,
+      "size": 2676,
+      "sha256": "d90a70578879a97ead73191d5bb506a9dcc21902824e18df38505af1b3b4b8af"
+    },
+    {
+      "name": "Misc/AddGroupResultFrame.xml.gmd",
+      "offset": 1208134,
+      "size": 2768,
+      "sha256": "49134c30707a08a27c194e5a2c5de9570e17e7b043a72ae731cbddbbde150b79"
+    },
+    {
+      "name": "Misc/AddGroupValidateFrame.xml.gmd",
+      "offset": 1210902,
+      "size": 8308,
+      "sha256": "f5581b39b66932a3d7a6a5b8aa095c9cba66fe20b3cd39aca0fef73febeb5de2"
+    },
+    {
+      "name": "Misc/AppCenterFrame.xml.gmd",
+      "offset": 1219210,
+      "size": 14817,
+      "sha256": "ed97ebe6ef4959b1a7db1e9312c76d61a62716f34a391cf900d02f6ea316761e"
+    },
+    {
+      "name": "Misc/ClickAndInstall.xml.gmd",
+      "offset": 1234027,
+      "size": 11136,
+      "sha256": "ba893ea29d67bd7cea1de6103e11d308f03267b2d22f57b9a1aa544e352dca04"
+    },
+    {
+      "name": "Misc/CustomGroupHead.xml.gmd",
+      "offset": 1245163,
+      "size": 15650,
+      "sha256": "29302d355ba806e72fef5ef06786cd58f4ce4a832da236f43b7c66b09b120842"
+    },
+    {
+      "name": "Misc/CustomHead.xml.gmd",
+      "offset": 1260813,
+      "size": 42423,
+      "sha256": "76bb3df9744562a6c4e978447f16dbeba5339b2ee88bc95ee187d406dbda9cc9"
+    },
+    {
+      "name": "Misc/FileTransferFrame.xml.gmd",
+      "offset": 1303236,
+      "size": 5303,
+      "sha256": "2d2807ba7db96d628b6806d5be4d5750a9f5a22de627256e24c44d60b2f2051f"
+    },
+    {
+      "name": "Misc/InputBox.xml.gmd",
+      "offset": 1308539,
+      "size": 2450,
+      "sha256": "2b397ab9f89ea26ed3ddd115840dcf1844bc9c88f043b4fd03e435c02d881e93"
+    },
+    {
+      "name": "Misc/MainHelpFrame.xml.gmd",
+      "offset": 1310989,
+      "size": 2675,
+      "sha256": "a8b5cb148e19c562199d5498ec9a4f5e0706c171a8d14fad0700d0f18e16c76f"
+    },
+    {
+      "name": "Misc/MainMenuExt.xml.gmd",
+      "offset": 1313664,
+      "size": 475,
+      "sha256": "7a2e397ab631a7899afc3d7853f4d5251a1d6ff6987cff12d49f281bbb274111"
+    },
+    {
+      "name": "Misc/MiniService.xml.gmd",
+      "offset": 1314139,
+      "size": 1839,
+      "sha256": "b912129d637a7e972e88b148a2ef2b8c9fde71b567f65fe5f224d462f526e9ca"
+    },
+    {
+      "name": "Misc/MsgBox.xml.gmd",
+      "offset": 1315978,
+      "size": 35715,
+      "sha256": "21e440e59abac673045f8680a89d684ba070cf2ac8e7b775a2d6385470a80f25"
+    },
+    {
+      "name": "Misc/PluginTip.xml.gmd",
+      "offset": 1351693,
+      "size": 7475,
+      "sha256": "776517b8c2128f379eee54df9d83e18f7bd37a6712f2a8342f8ff96a7f54c26c"
+    },
+    {
+      "name": "Misc/PwdGuardFrame.xml.gmd",
+      "offset": 1359168,
+      "size": 27041,
+      "sha256": "38dbf10d377b022490c95d9623c3fba62b16b9bc0c8b5fbfc008d27d4b019bdf"
+    },
+    {
+      "name": "Misc/SecurityFrame.xml.gmd",
+      "offset": 1386209,
+      "size": 6461,
+      "sha256": "ba6dc239957c76c9d7a9640acbf60535a275bfb33caa626043a2f1e9fd9cc7ca"
+    },
+    {
+      "name": "Misc/StatusSetting.xml.gmd",
+      "offset": 1392670,
+      "size": 31383,
+      "sha256": "0b1e6ad89d0210508d9782d02e7347be6f3ee7a0924ec58303f28b6a83dd0132"
+    },
+    {
+      "name": "Misc/StatusSettingFrame.xml.gmd",
+      "offset": 1424053,
+      "size": 31206,
+      "sha256": "454e060db8b59b0a0889195de6ed603ac049bc23ba7fb5b58393a1c060356676"
+    },
+    {
+      "name": "Misc/ThemeBoxUnit.xml.gmd",
+      "offset": 1455259,
+      "size": 8240,
+      "sha256": "98ee5a058d70fb402666ef703ea83ed777519446f4bd7ce9e4d12de207da988b"
+    },
+    {
+      "name": "Misc/UserSoftReport.xml.gmd",
+      "offset": 1463499,
+      "size": 10550,
+      "sha256": "dd7cca5a4f481233d14528f3e88314176367dc36dec9bc8f750ed51c0b70ffec"
+    },
+    {
+      "name": "Misc/ValidCode.xml.gmd",
+      "offset": 1474049,
+      "size": 4618,
+      "sha256": "688bfcf8b0f26b1fb45208a1a876569a2c3a492a1c6c456ae5610f9d1af404e0"
+    },
+    {
+      "name": "Misc/cleanpage.xml.gmd",
+      "offset": 1478667,
+      "size": 8154,
+      "sha256": "cea7a268660a4e37206a693066422b974b7ad70120ffbbe3b2a8392fb13faac8"
+    },
+    {
+      "name": "Misc/officialtips.xml.gmd",
+      "offset": 1486821,
+      "size": 1222,
+      "sha256": "da144e01c825da6025687127af56670fe6f267aabb86c5f74c426a0c14592af3"
+    },
+    {
+      "name": "Misc/userguide.xml.gmd",
+      "offset": 1488043,
+      "size": 2850,
+      "sha256": "ad3ba543e266a75ed877ff5b95f99f49bfa8c652ec4183067a143b6526e00cef"
+    },
+    {
+      "name": "MsgMgr/MsgMgr.xml.gmd",
+      "offset": 1490893,
+      "size": 161071,
+      "sha256": "26b3e42d5b3ce140c1782b3d4cc80a5ee5bac98b87277afb087d373dbcb1c69d"
+    },
+    {
+      "name": "MsgMgr/Msg_Import_InputPassWord.xml.gmd",
+      "offset": 1651964,
+      "size": 20318,
+      "sha256": "dc42ba1976c14118fb2a81f9fe85bdc94d81bb709fc241c1a051e802740f08bd"
+    },
+    {
+      "name": "MsgMgr/Msg_Import_SelectCode.xml.gmd",
+      "offset": 1672282,
+      "size": 3533,
+      "sha256": "a43b14afb0277f72c87ceb69bfcf78f7da3b9ca20a2f588204785485cbc21e33"
+    },
+    {
+      "name": "MsgMgr/Msg_Import_Wizard.xml.gmd",
+      "offset": 1675815,
+      "size": 25384,
+      "sha256": "445dd3957d6f34656f831cfb319b1e8ed609c766bdc08542328b3769880ca01e"
+    },
+    {
+      "name": "MsgMgr/UploadMsg.xml.gmd",
+      "offset": 1701199,
+      "size": 10373,
+      "sha256": "0cff6fc9f1ad2bf08aa97b30f4a633b5da91a992b8ee1200f3a9712d1a4e711b"
+    },
+    {
+      "name": "Search/EasySearch.xml.gmd",
+      "offset": 1711572,
+      "size": 4399,
+      "sha256": "6d40f9dea74345e6f392664971897c18ea76e18ed4a626580107793e4a87320b"
+    },
+    {
+      "name": "SecurityImpeach/ImpeachUinFrame.xml.gmd",
+      "offset": 1715971,
+      "size": 16627,
+      "sha256": "c959444a6e38fabc3fd0cbeade9f365a33aaa5e1862ca7187727e06917fa1aa7"
+    },
+    {
+      "name": "SecurityImpeach/ImpeachUrlFrame.xml.gmd",
+      "offset": 1732598,
+      "size": 10245,
+      "sha256": "41fb254801a7c7f7a1db42883649bb807c7241912127ee5e6779e85824889115"
+    },
+    {
+      "name": "SelectContact/SelectContact.xml.gmd",
+      "offset": 1742843,
+      "size": 11290,
+      "sha256": "7167a4dbcbd7daeae41ad70eb3d981071d58c7ccf38d79d543dd3a64b02850bf"
+    },
+    {
+      "name": "SkinMgr/SkinMgr.xml.gmd",
+      "offset": 1754133,
+      "size": 18374,
+      "sha256": "fb1bb644967223d0649191530c7861aa4aafef404371bcbf8ca8f42983b527d9"
+    },
+    {
+      "name": "StorageTool/MovingFileFrame.xml.gmd",
+      "offset": 1772507,
+      "size": 8417,
+      "sha256": "a928c29369b90bc50bdc42c1f3c1c9da140d2ada971657a97ad6923a521d3139"
+    },
+    {
+      "name": "Survey/Survey.xml.gmd",
+      "offset": 1780924,
+      "size": 1891,
+      "sha256": "11ffae253d8162660e04bfc3d64e2cb56e877e5b37caf40b28cdb8a85ddea9b6"
+    },
+    {
+      "name": "SystemMsg/GroupSysMsg.xml.gmd",
+      "offset": 1782815,
+      "size": 6276,
+      "sha256": "217c9f646289646fb7964338bf6ecdbb5d2a271e405ec9f3d91d94eb0d0a1e01"
+    },
+    {
+      "name": "SystemMsg/HtmlView.xml.gmd",
+      "offset": 1789091,
+      "size": 812,
+      "sha256": "ffc244fb97ee07d7b9d29f7e010e54e35943a88fc40d025517913ab1a890c102"
+    },
+    {
+      "name": "SystemMsg/OldSysBroadcast.xml.gmd",
+      "offset": 1789903,
+      "size": 4740,
+      "sha256": "1b48e6a91cea80c11dfd44c095423e58de6a502c8e90c98c35ef298241b29463"
+    },
+    {
+      "name": "SystemMsg/OnlineTips.xml.gmd",
+      "offset": 1794643,
+      "size": 6222,
+      "sha256": "32035247e16871f84a1fe248694443e004f089e88a0830adef48b1ca2f496a16"
+    },
+    {
+      "name": "SystemMsg/PopupTip.xml.gmd",
+      "offset": 1800865,
+      "size": 30760,
+      "sha256": "46a03d1664f8032d3830b2afbd7a8a295d14926f43a8bfa417ab1db1a9ef4e96"
+    },
+    {
+      "name": "SystemMsg/SysMsg.xml.gmd",
+      "offset": 1831625,
+      "size": 3219,
+      "sha256": "794f804ab03947da5d76101815276418adef00476e0da99b0d48bd2c8ba5fb73"
+    },
+    {
+      "name": "TaskTray/MsgListWnd.xml.gmd",
+      "offset": 1834844,
+      "size": 2457,
+      "sha256": "dbaec1c2135142f5a9fae822e09b3a3a71a2fd5c0d698000ca5c621b933c1fe0"
+    },
+    {
+      "name": "TaskTray/ReconnectTip.xml.gmd",
+      "offset": 1837301,
+      "size": 4821,
+      "sha256": "7dde0647d604405d4e658971652313c283b07a6e5f0ba1359c236b195c1dfac0"
+    },
+    {
+      "name": "Timwp/Timwp.xml.gmd",
+      "offset": 1842122,
+      "size": 1618,
+      "sha256": "d14f863a3b0c856e85bbd245b2c9755685b42cc824c65b0999d10f591127b4fb"
+    },
+    {
+      "name": "UIMgr/AreaMgrBasePage.xml.gmd",
+      "offset": 1843740,
+      "size": 3806,
+      "sha256": "80d85cf0ce24c1962a14b9c4f8cac7a0ee9ffaa9f0184ea776161ef30f52ef9d"
+    },
+    {
+      "name": "UIMgr/AreaPresentMgrFrame.xml.gmd",
+      "offset": 1847546,
+      "size": 4891,
+      "sha256": "c8009861c366530120c990b6b06c6e829753b4b8341cfa07936870686b1e5eeb"
+    },
+    {
+      "name": "UseAgreement/UseAgreementFrame.xml.gmd",
+      "offset": 1852437,
+      "size": 1731,
+      "sha256": "ce3b6c8efbec7cd091b2a0ccf88746efe8cced21d0de895ddbeaa2cad7c7477e"
+    }
+  ]
+}

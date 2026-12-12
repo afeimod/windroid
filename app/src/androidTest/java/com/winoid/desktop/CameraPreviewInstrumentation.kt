@@ -3,13 +3,17 @@ package com.winoid.desktop
 import android.app.Activity
 import android.app.Instrumentation
 import android.os.Bundle
+import android.view.Gravity
+import android.view.InputDevice
+import android.view.MotionEvent
 import android.view.View
 import android.widget.FrameLayout
+import android.widget.TextView
 
 /**
  * Framework smoke check, without mock Android views or new test-library dependencies.
  * Run: adb shell am instrument -w com.winoid.test/com.winoid.desktop.CameraPreviewInstrumentation
- * This checks construction/layout only; it does not claim a working camera sensor or preview stream.
+ * Checks rendering, native touch routing and MotionEvent history on the real Android runtime.
  */
 class CameraPreviewInstrumentation : Instrumentation() {
     override fun onCreate(arguments: Bundle?) {
@@ -22,9 +26,10 @@ class CameraPreviewInstrumentation : Instrumentation() {
         try {
             runOnMainSync {
                 verifyBrowserOverlayRendering(targetContext)
+                verifyMotionEventHistoryAndCoordinates()
+                verifyNativeTouchBypass(targetContext)
                 repeat(2) {
                     // Execute the exact production factory on the real Android UI thread.
-                    // The former setBackgroundColor call throws here, before any camera permission.
                     val preview = createEmbeddedCameraPreview(targetContext)
                     check(preview.background == null) { "TextureView must not have a background drawable" }
                     val parent = FrameLayout(targetContext)
@@ -38,11 +43,56 @@ class CameraPreviewInstrumentation : Instrumentation() {
                     parent.removeView(preview)
                 }
             }
-            results.putString("stream", "Browser overlay paint/input separation and camera preview constructor/reopen: PASS\n")
+            results.putString("stream", "Browser overlay, MotionEvent history/scaling, startup touch routing and camera preview: PASS\n")
             finish(Activity.RESULT_OK, results)
         } catch (failure: Throwable) {
-            results.putString("stream", "Camera preview construction: FAIL\n${failure.stackTraceToString()}")
+            results.putString("stream", "Android input/preview instrumentation: FAIL\n${failure.stackTraceToString()}")
             finish(Activity.RESULT_CANCELED, results)
         }
+    }
+
+    private fun verifyMotionEventHistoryAndCoordinates() {
+        val props = MotionEvent.PointerProperties().apply { id = 0; toolType = MotionEvent.TOOL_TYPE_FINGER }
+        val coords = MotionEvent.PointerCoords().apply { x = -4f; y = 10f; pressure = 1f; size = 1f }
+        val event = MotionEvent.obtain(10L, 10L, MotionEvent.ACTION_MOVE, 1, arrayOf(props), arrayOf(coords),
+            0, 0, 1f, 1f, 7, 0, InputDevice.SOURCE_TOUCHSCREEN, 0)
+        try {
+            event.addBatch(20L, arrayOf(MotionEvent.PointerCoords().apply {
+                x = 12f; y = 15f; pressure = 1f; size = 1f
+            }), 0)
+            val mapped = AppWindowMotionEvents.map(event, scaleX = 2f, scaleY = 3f)
+            try {
+                check(mapped.historySize == 1) { "Motion history was dropped" }
+                check(mapped.getHistoricalX(0, 0) == -8f && mapped.getHistoricalY(0, 0) == 30f) {
+                    "Generic mapping clamped a negative root coordinate or lost scaling"
+                }
+                check(mapped.x == 24f && mapped.y == 45f) { "Latest MotionEvent point was not mapped" }
+                val display = AppWindowMotionEvents.map(event, scaleX = 2f, scaleY = 3f, maxX = 20f, maxY = 40f)
+                try { check(display.x == 20f && display.y == 40f) { "Display mapping failed to clamp coordinates" } }
+                finally { display.recycle() }
+            } finally { mapped.recycle() }
+        } finally { event.recycle() }
+    }
+
+    private fun verifyNativeTouchBypass(context: android.content.Context) {
+        val root = DesktopInputRootLayout(context).apply { routeNativeTouches = { true } }
+        var clicks = 0
+        val button = TextView(context).apply {
+            text = "skip"
+            isClickable = true
+            setOnClickListener { clicks++ }
+        }
+        root.addView(button, FrameLayout.LayoutParams(200, 100, Gravity.TOP or Gravity.LEFT))
+        root.measure(View.MeasureSpec.makeMeasureSpec(200, View.MeasureSpec.EXACTLY),
+            View.MeasureSpec.makeMeasureSpec(100, View.MeasureSpec.EXACTLY))
+        root.layout(0, 0, 200, 100)
+        fun send(action: Int, time: Long) {
+            val event = MotionEvent.obtain(100L, time, action, 20f, 20f, 0).apply { source = InputDevice.SOURCE_TOUCHSCREEN }
+            try { check(root.dispatchTouchEvent(event)) { "Startup native touch was not handled" } }
+            finally { event.recycle() }
+        }
+        send(MotionEvent.ACTION_DOWN, 100L)
+        send(MotionEvent.ACTION_UP, 140L)
+        check(clicks == 1) { "Trackpad route swallowed the startup skip click" }
     }
 }

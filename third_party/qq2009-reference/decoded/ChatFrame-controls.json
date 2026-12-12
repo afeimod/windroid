@@ -1,0 +1,1477 @@
+[
+  {
+    "path": "/MsgHistoryMenu"
+  },
+  {
+    "path": "/MsgHistoryMenu/children/101",
+    "text": "$platform:CF_MSGHISTORY_SHOW"
+  },
+  {
+    "path": "/MsgHistoryMenu/children/102",
+    "text": "$platform:CF_MSGHISTORY_SHOWRATIO"
+  },
+  {
+    "path": "/MsgHistoryMenu/children/102/properties/subMenu"
+  },
+  {
+    "path": "/MsgHistoryMenu/children/102/properties/subMenu/children/103",
+    "text": "$platform:CF_MSGHISTORY_SHOWRATIO_SUBBIG"
+  },
+  {
+    "path": "/MsgHistoryMenu/children/102/properties/subMenu/children/104",
+    "text": "$platform:CF_MSGHISTORY_SHOWRATIO_SUBSMALL"
+  },
+  {
+    "path": "/MsgHistoryMenu/children/102/properties/subMenu/children/3"
+  },
+  {
+    "path": "/MsgHistoryMenu/children/102/properties/subMenu/children/400",
+    "text": "400%"
+  },
+  {
+    "path": "/MsgHistoryMenu/children/102/properties/subMenu/children/200",
+    "text": "200%"
+  },
+  {
+    "path": "/MsgHistoryMenu/children/102/properties/subMenu/children/150",
+    "text": "150%"
+  },
+  {
+    "path": "/MsgHistoryMenu/children/102/properties/subMenu/children/125",
+    "text": "125%"
+  },
+  {
+    "path": "/MsgHistoryMenu/children/102/properties/subMenu/children/100",
+    "text": "100%"
+  },
+  {
+    "path": "/MsgHistoryMenu/children/102/properties/subMenu/children/75",
+    "text": "75%"
+  },
+  {
+    "path": "/MsgHistoryMenu/children/102/properties/subMenu/children/50",
+    "text": "50%"
+  },
+  {
+    "path": "/MsgHistoryMenu/children/3"
+  },
+  {
+    "path": "/MsgHistoryMenu/children/105",
+    "text": "$platform:CF_MSGHISTORY_CLEAR"
+  },
+  {
+    "path": "/MsgHistoryMenu/children/106",
+    "text": "$platform:CF_MSGHISTORY_MGR"
+  },
+  {
+    "path": "/FontSet",
+    "size": {
+      "hex": "f401000020000000",
+      "ints": [
+        500,
+        32
+      ]
+    },
+    "location": {
+      "hex": "00000000df000000",
+      "ints": [
+        0,
+        223
+      ]
+    }
+  },
+  {
+    "path": "/FontSet/properties/background"
+  },
+  {
+    "path": "/FontSet/properties/paddingDraw"
+  },
+  {
+    "path": "/FontSet/children/FontName",
+    "size": {
+      "hex": "6400000014000000",
+      "ints": [
+        100,
+        20
+      ]
+    },
+    "config": "combobox",
+    "location": {
+      "hex": "0600000006000000",
+      "ints": [
+        6,
+        6
+      ]
+    }
+  },
+  {
+    "path": "/FontSet/children/FontSize",
+    "size": {
+      "hex": "3200000016000000",
+      "ints": [
+        50,
+        22
+      ]
+    },
+    "config": "combobox",
+    "location": {
+      "hex": "7400000006000000",
+      "ints": [
+        116,
+        6
+      ]
+    }
+  },
+  {
+    "path": "/FontSet/children/Bold",
+    "size": {
+      "hex": "1400000014000000",
+      "ints": [
+        20,
+        20
+      ]
+    },
+    "config": "iconbutton",
+    "location": {
+      "hex": "b000000006000000",
+      "ints": [
+        176,
+        6
+      ]
+    }
+  },
+  {
+    "path": "/FontSet/children/Italic",
+    "size": {
+      "hex": "1400000014000000",
+      "ints": [
+        20,
+        20
+      ]
+    },
+    "config": "iconbutton",
+    "location": {
+      "hex": "ce00000006000000",
+      "ints": [
+        206,
+        6
+      ]
+    }
+  },
+  {
+    "path": "/FontSet/children/Underline",
+    "size": {
+      "hex": "1400000014000000",
+      "ints": [
+        20,
+        20
+      ]
+    },
+    "config": "iconbutton",
+    "location": {
+      "hex": "ec00000006000000",
+      "ints": [
+        236,
+        6
+      ]
+    }
+  },
+  {
+    "path": "/FontSet/children/Color",
+    "size": {
+      "hex": "1400000014000000",
+      "ints": [
+        20,
+        20
+      ]
+    },
+    "config": "iconbutton",
+    "location": {
+      "hex": "0a01000006000000",
+      "ints": [
+        266,
+        6
+      ]
+    }
+  },
+  {
+    "path": "/BuddyTopToolbarPanel"
+  },
+  {
+    "path": "/BuddyTopToolbarPanel/children/1",
+    "location": {
+      "hex": "5800000010000000",
+      "ints": [
+        88,
+        16
+      ]
+    },
+    "size": {
+      "hex": "5000000014000000",
+      "ints": [
+        80,
+        20
+      ]
+    }
+  },
+  {
+    "path": "/BuddyTopToolbarPanel/children/1/children/TopAdFlashFrame",
+    "size": {
+      "hex": "8c00000028000000",
+      "ints": [
+        140,
+        40
+      ]
+    }
+  },
+  {
+    "path": "/BuddyTopToolbarPanel/children/1/children/TopToolBar",
+    "location": {
+      "hex": "3000000015000000",
+      "ints": [
+        48,
+        21
+      ]
+    },
+    "size": {
+      "hex": "5000000028000000",
+      "ints": [
+        80,
+        40
+      ]
+    }
+  },
+  {
+    "path": "/BuddyTopToolbarPanel/children/1/children/TopToolBar/children/E6F61BCB-269D-44B5-925F-F7827B1E5B21",
+    "config": "ChatFrame_topbar_button",
+    "text": "$platform:BTN_BUDDYTOPTOOLBAR_INVITE"
+  },
+  {
+    "path": "/BuddyTopToolbarPanel/children/1/children/TopToolBar/children/cbtnImpeachUin",
+    "config": "ChatFrame_topbar_dropdownbutton",
+    "text": "$platform:Btn_ChatFrame_Impeach"
+  },
+  {
+    "path": "/BuddyTopToolbarPanel/children/1/children/TopToolBar/children/213DD6CE-F3EB-45FD-916C-8257B48D4EF6",
+    "config": "ChatFrame_topbar_dropdownbutton",
+    "text": "$platform:BTN_BUDDYTOPTOOLBAR_ENTERMENT"
+  },
+  {
+    "path": "/BuddyTopToolbarPanel/children/1/children/TopToolBar/children/73C3264D-2485-4B36-A7EB-43E8D06611AD",
+    "config": "ChatFrame_topbar_dropdownbutton",
+    "text": "$platform:Btn_BUDDYTOPTOOLBAR_APPLICATION"
+  },
+  {
+    "path": "/TempSessionTopToolbarPanel"
+  },
+  {
+    "path": "/TempSessionTopToolbarPanel/children/1",
+    "location": {
+      "hex": "5800000010000000",
+      "ints": [
+        88,
+        16
+      ]
+    },
+    "size": {
+      "hex": "5000000014000000",
+      "ints": [
+        80,
+        20
+      ]
+    }
+  },
+  {
+    "path": "/TempSessionTopToolbarPanel/children/1/children/TopAdFlashFrame",
+    "size": {
+      "hex": "5900000020000000",
+      "ints": [
+        89,
+        32
+      ]
+    },
+    "location": {
+      "hex": "9f01000004000000",
+      "ints": [
+        415,
+        4
+      ]
+    }
+  },
+  {
+    "path": "/TempSessionTopToolbarPanel/children/1/children/TopToolBar",
+    "location": {
+      "hex": "3000000015000000",
+      "ints": [
+        48,
+        21
+      ]
+    },
+    "size": {
+      "hex": "500000002d000000",
+      "ints": [
+        80,
+        45
+      ]
+    }
+  },
+  {
+    "path": "/TempSessionTopToolbarPanel/children/1/children/TopToolBar/children/501DD9C9-9CC0-4392-8164-5937E1D4097E",
+    "config": "ChatFrame_topbar_combobutton",
+    "text": "$platform:Btn_TempSession_Setting"
+  },
+  {
+    "path": "/TempSessionTopToolbarPanel/children/1/children/TopToolBar/children/D43F51E4-6ABF-418E-9C99-4615D38C0E0F",
+    "config": "ChatFrame_topbar_button",
+    "text": "$platform:BTN_GROUPMEMMENU_ADDFRIEND"
+  },
+  {
+    "path": "/TempSessionTopToolbarPanel/children/1/children/TopToolBar/children/cbtnImpeachUin",
+    "config": "ChatFrame_topbar_dropdownbutton",
+    "text": "$platform:Btn_ChatFrame_Impeach"
+  },
+  {
+    "path": "/GroupTopToolbarPanel"
+  },
+  {
+    "path": "/GroupTopToolbarPanel/children/GroupTopToolbarPanel",
+    "size": {
+      "hex": "580000002d000000",
+      "ints": [
+        88,
+        45
+      ]
+    }
+  },
+  {
+    "path": "/GroupTopToolbarPanel/children/GroupTopToolbarPanel/children/TopAdFlashFrame",
+    "size": {
+      "hex": "8c00000028000000",
+      "ints": [
+        140,
+        40
+      ]
+    }
+  },
+  {
+    "path": "/GroupTopToolbarPanel/children/GroupTopToolbarPanel/children/TopToolBar",
+    "location": {
+      "hex": "3000000015000000",
+      "ints": [
+        48,
+        21
+      ]
+    },
+    "size": {
+      "hex": "500000002d000000",
+      "ints": [
+        80,
+        45
+      ]
+    }
+  },
+  {
+    "path": "/GroupTopToolbarPanel/children/GroupTopToolbarPanel/children/TopToolBar/children/GroupSetting",
+    "config": "ChatFrame_topbar_combobutton"
+  },
+  {
+    "path": "/DiscussTopToolbarPanel"
+  },
+  {
+    "path": "/DiscussTopToolbarPanel/children/DiscussTopToolbarPanel",
+    "location": {
+      "hex": "5800000010000000",
+      "ints": [
+        88,
+        16
+      ]
+    }
+  },
+  {
+    "path": "/DiscussTopToolbarPanel/children/DiscussTopToolbarPanel/children/TopAdFlashFrame",
+    "size": {
+      "hex": "5900000020000000",
+      "ints": [
+        89,
+        32
+      ]
+    },
+    "location": {
+      "hex": "9f01000004000000",
+      "ints": [
+        415,
+        4
+      ]
+    }
+  },
+  {
+    "path": "/DiscussTopToolbarPanel/children/DiscussTopToolbarPanel/children/TopToolBar",
+    "location": {
+      "hex": "3000000015000000",
+      "ints": [
+        48,
+        21
+      ]
+    },
+    "size": {
+      "hex": "500000002d000000",
+      "ints": [
+        80,
+        45
+      ]
+    }
+  },
+  {
+    "path": "/DiscussTopToolbarPanel/children/DiscussTopToolbarPanel/children/TopToolBar/children/DiscussSetting",
+    "location": {
+      "hex": "530100001c000000",
+      "ints": [
+        339,
+        28
+      ]
+    },
+    "config": "ChatFrame_topbar_dropdownbutton"
+  },
+  {
+    "path": "/DiscussTopToolbarPanel/children/DiscussTopToolbarPanel/children/TopToolBar/children/DiscussAdd",
+    "config": "ChatFrame_topbar_button"
+  },
+  {
+    "path": "/DiscussTopToolbarPanel/children/DiscussTopToolbarPanel/children/TopToolBar/children/btnImpeachUin",
+    "config": "ChatFrame_topbar_button"
+  },
+  {
+    "path": "/DiscussTopToolbarPanel/children/DiscussTopToolbarPanel/children/TopToolBar/children/DiscussExit",
+    "config": "ChatFrame_topbar_button"
+  },
+  {
+    "path": "/QInterLiveTopToolbarPanel"
+  },
+  {
+    "path": "/QInterLiveTopToolbarPanel/children/1",
+    "location": {
+      "hex": "5800000010000000",
+      "ints": [
+        88,
+        16
+      ]
+    },
+    "size": {
+      "hex": "5000000014000000",
+      "ints": [
+        80,
+        20
+      ]
+    }
+  },
+  {
+    "path": "/QInterLiveTopToolbarPanel/children/1/children/TopToolBar",
+    "location": {
+      "hex": "3000000015000000",
+      "ints": [
+        48,
+        21
+      ]
+    },
+    "size": {
+      "hex": "500000002d000000",
+      "ints": [
+        80,
+        45
+      ]
+    }
+  },
+  {
+    "path": "/PluginPanel"
+  },
+  {
+    "path": "/PluginPanel/children/PluginDockPanel"
+  },
+  {
+    "path": "/PluginPanel/children/PluginDockPanel/children/PluginTabCtrl",
+    "config": "ChatFrame_tabctrl_round",
+    "location": {
+      "hex": "0000000000000000",
+      "ints": [
+        0,
+        0
+      ]
+    },
+    "size": {
+      "hex": "1800000018000000",
+      "ints": [
+        24,
+        24
+      ]
+    }
+  },
+  {
+    "path": "/PluginPanel/children/PluginDockPanel/children/PluginTabCtrl/children/ContactControl",
+    "text": "$platform:CF_CHATSCENE_QQSHOW",
+    "config": "tabbutton_round"
+  },
+  {
+    "path": "/PluginPanel/children/PluginDockPanel/children/PluginTabCtrl/children/GroupControl",
+    "text": "$platform:CF_GROUP_INFO",
+    "config": "tabbutton_round"
+  },
+  {
+    "path": "/PluginPanel/children/PluginDockPanel/children/PluginTabCtrl/children/DiscussControl",
+    "text": "$platform:CF_DISUCSS_INFO",
+    "config": "tabbutton_round"
+  },
+  {
+    "path": "/PluginPanel/children/PluginDockPanel/children/PluginContainer"
+  },
+  {
+    "path": "/ContactControl"
+  },
+  {
+    "path": "/ImagePanel"
+  },
+  {
+    "path": "/ImagePanel/properties/paddingDraw"
+  },
+  {
+    "path": "/ImagePanel/children/MainDock",
+    "location": {
+      "hex": "0000000000000000",
+      "ints": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "path": "/ImagePanel/children/MainDock/properties/paddingDraw"
+  },
+  {
+    "path": "/ImagePanel/children/MainDock/children/RemoteBorderFrame",
+    "size": {
+      "hex": "90000000ee000000",
+      "ints": [
+        144,
+        238
+      ]
+    },
+    "location": {
+      "hex": "0000000000000000",
+      "ints": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "path": "/ImagePanel/children/MainDock/children/RemoteBorderFrame/properties/paddingDraw"
+  },
+  {
+    "path": "/ImagePanel/children/MainDock/children/LocalBorderFrame",
+    "size": {
+      "hex": "90000000ee000000",
+      "ints": [
+        144,
+        238
+      ]
+    }
+  },
+  {
+    "path": "/ImagePanel/children/MainDock/children/LocalBorderFrame/properties/paddingDraw"
+  },
+  {
+    "path": "/ChatSeceneControl"
+  },
+  {
+    "path": "/ChatSeceneControl/children/ContextIE",
+    "config": "ie",
+    "location": {
+      "hex": "880000004a000000",
+      "ints": [
+        136,
+        74
+      ]
+    }
+  },
+  {
+    "path": "/GroupPluginPanel"
+  },
+  {
+    "path": "/GroupPluginPanel/children/GroupPluginStack",
+    "size": {
+      "hex": "c900000090010000",
+      "ints": [
+        201,
+        400
+      ]
+    }
+  },
+  {
+    "path": "/GroupPluginPanel/children/GroupPluginStack/children/GroupMemoDockPanel",
+    "size": {
+      "hex": "c8000000c8000000",
+      "ints": [
+        200,
+        200
+      ]
+    },
+    "config": "ChatFrame_GroupDockPanel"
+  },
+  {
+    "path": "/GroupPluginPanel/children/GroupPluginStack/children/GroupMemoDockPanel/children/groupMemoButton",
+    "config": "ChatFrame_GroupMemButton",
+    "text": "$platform:CF_GROUPPLUGIN_GROUPMEMO"
+  },
+  {
+    "path": "/GroupPluginPanel/children/GroupPluginStack/children/GroupMemoDockPanel/children/GroupMemoFrame"
+  },
+  {
+    "path": "/GroupPluginPanel/children/GroupPluginStack/children/GroupMemListPanel",
+    "size": {
+      "hex": "c8000000de000000",
+      "ints": [
+        200,
+        222
+      ]
+    },
+    "config": "ChatFrame_GroupDockPanel"
+  },
+  {
+    "path": "/GroupPluginPanel/children/GroupPluginStack/children/GroupMemListPanel/children/GroupMemOnlineCount",
+    "config": "ChatFrame_GroupMemButton",
+    "text": "$platform:CF_GROUPPLUGIN_GROUPMEMLIST"
+  },
+  {
+    "path": "/GroupPluginPanel/children/GroupPluginStack/children/GroupMemListPanel/children/GroupMemOnlineCount/children/searchButton",
+    "size": {
+      "hex": "1200000012000000",
+      "ints": [
+        18,
+        18
+      ]
+    },
+    "config": "iconbutton"
+  },
+  {
+    "path": "/GroupPluginPanel/children/GroupPluginStack/children/GroupMemListPanel/children/GroupSearch",
+    "size": {
+      "hex": "140000001c000000",
+      "ints": [
+        20,
+        28
+      ]
+    },
+    "config": "GroupSearch_Background"
+  },
+  {
+    "path": "/GroupPluginPanel/children/GroupPluginStack/children/GroupMemListPanel/children/GroupMemList",
+    "config": "ChatFrame_GroupMemList",
+    "size": {
+      "hex": "c800000016000000",
+      "ints": [
+        200,
+        22
+      ]
+    }
+  },
+  {
+    "path": "/DiscussPluginPanel"
+  },
+  {
+    "path": "/DiscussPluginPanel/children/DiscussPluginDock",
+    "config": "ChatFrame_GroupDownDockPanel"
+  },
+  {
+    "path": "/DiscussPluginPanel/children/DiscussPluginDock/children/DiscussMemOnlineCount",
+    "size": {
+      "hex": "1100000011000000",
+      "ints": [
+        17,
+        17
+      ]
+    },
+    "text": "$platform:CF_GROUPPLUGIN_GROUPMEMLIST",
+    "location": {
+      "hex": "0000000000000000",
+      "ints": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "path": "/DiscussPluginPanel/children/DiscussPluginDock/children/DiscussMemList",
+    "config": "ChatFrame_GroupMemList",
+    "size": {
+      "hex": "6400000016000000",
+      "ints": [
+        100,
+        22
+      ]
+    }
+  },
+  {
+    "path": "/ChatFrame",
+    "config": "ChatFrame_Window",
+    "location": {
+      "hex": "0000000000000000",
+      "ints": [
+        0,
+        0
+      ]
+    },
+    "size": {
+      "hex": "12020000fe010000",
+      "ints": [
+        530,
+        510
+      ]
+    }
+  },
+  {
+    "path": "/ChatFrame/children/TopBkg",
+    "size": {
+      "hex": "1602000050000000",
+      "ints": [
+        534,
+        80
+      ]
+    }
+  },
+  {
+    "path": "/ChatFrame/children/TopBkg/children/BkgImage"
+  },
+  {
+    "path": "/ChatFrame/children/ChatFrameDockPanel",
+    "location": {
+      "hex": "0000000000000000",
+      "ints": [
+        0,
+        0
+      ]
+    },
+    "size": {
+      "hex": "15020000cb010000",
+      "ints": [
+        533,
+        459
+      ]
+    }
+  },
+  {
+    "path": "/ChatFrame/children/ChatFrameDockPanel/children/ProfileFrame",
+    "size": {
+      "hex": "1502000022000000",
+      "ints": [
+        533,
+        34
+      ]
+    },
+    "location": {
+      "hex": "0000000000000000",
+      "ints": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "path": "/ChatFrame/children/ChatFrameDockPanel/children/ProfileFrame/children/ProfileHead",
+    "config": "ChatFrame_ProfileHead",
+    "location": {
+      "hex": "0300000004000000",
+      "ints": [
+        3,
+        4
+      ]
+    }
+  },
+  {
+    "path": "/ChatFrame/children/ChatFrameDockPanel/children/ProfileFrame/children/ProfileFirst",
+    "location": {
+      "hex": "2600000000000000",
+      "ints": [
+        38,
+        0
+      ]
+    },
+    "size": {
+      "hex": "2c0100000f000000",
+      "ints": [
+        300,
+        15
+      ]
+    }
+  },
+  {
+    "path": "/ChatFrame/children/ChatFrameDockPanel/children/ProfileFrame/children/ProfileFirst/children/imgGroupLevel"
+  },
+  {
+    "path": "/ChatFrame/children/ChatFrameDockPanel/children/ProfileFrame/children/ProfileFirst/children/VipFlag",
+    "size": {
+      "hex": "300000000e000000",
+      "ints": [
+        48,
+        14
+      ]
+    },
+    "location": {
+      "hex": "2200000000000000",
+      "ints": [
+        34,
+        0
+      ]
+    },
+    "config": "ConfigCenterFrame_VipFlag"
+  },
+  {
+    "path": "/ChatFrame/children/ChatFrameDockPanel/children/ProfileFrame/children/ProfileFirst/children/WirelessVip",
+    "size": {
+      "hex": "1400000014000000",
+      "ints": [
+        20,
+        20
+      ]
+    }
+  },
+  {
+    "path": "/ChatFrame/children/ChatFrameDockPanel/children/ProfileFrame/children/ProfileFirst/children/ProfileName",
+    "text": "ProfileName",
+    "config": "ProfileLinkStaticBold",
+    "location": {
+      "hex": "3c00000000000000",
+      "ints": [
+        60,
+        0
+      ]
+    },
+    "size": {
+      "hex": "2c0100000f000000",
+      "ints": [
+        300,
+        15
+      ]
+    }
+  },
+  {
+    "path": "/ChatFrame/children/ChatFrameDockPanel/children/ProfileFrame/children/ProfileFirst/children/UnusualPlaceLogin",
+    "config": "UnusualPlaceLoginStatic",
+    "location": {
+      "hex": "7200000000000000",
+      "ints": [
+        114,
+        0
+      ]
+    },
+    "size": {
+      "hex": "300000000e000000",
+      "ints": [
+        48,
+        14
+      ]
+    },
+    "text": "$platform:CF_UNUSUAL_PLACE_LOGIN"
+  },
+  {
+    "path": "/ChatFrame/children/ChatFrameDockPanel/children/ProfileFrame/children/ProfileFirst/children/InputStatus",
+    "config": "UIStatic",
+    "location": {
+      "hex": "7200000000000000",
+      "ints": [
+        114,
+        0
+      ]
+    },
+    "size": {
+      "hex": "300000000e000000",
+      "ints": [
+        48,
+        14
+      ]
+    },
+    "text": "$platform:CF_INPUT_STATE"
+  },
+  {
+    "path": "/ChatFrame/children/ChatFrameDockPanel/children/ProfileFrame/children/ProfileSecond",
+    "location": {
+      "hex": "2600000012000000",
+      "ints": [
+        38,
+        18
+      ]
+    },
+    "size": {
+      "hex": "3000000018000000",
+      "ints": [
+        48,
+        24
+      ]
+    }
+  },
+  {
+    "path": "/ChatFrame/children/ChatFrameDockPanel/children/ProfileFrame/children/ProfileSecond/children/ProfileVas",
+    "location": {
+      "hex": "2200000012000000",
+      "ints": [
+        34,
+        18
+      ]
+    }
+  },
+  {
+    "path": "/ChatFrame/children/ChatFrameDockPanel/children/ProfileFrame/children/ProfileSecond/children/ChatFrameFlagSplit"
+  },
+  {
+    "path": "/ChatFrame/children/ChatFrameDockPanel/children/ProfileFrame/children/ProfileSecond/children/ProfileOther",
+    "location": {
+      "hex": "2200000015000000",
+      "ints": [
+        34,
+        21
+      ]
+    },
+    "config": "UIStatic",
+    "size": {
+      "hex": "2c0100000e000000",
+      "ints": [
+        300,
+        14
+      ]
+    }
+  },
+  {
+    "path": "/ChatFrame/children/ChatFrameDockPanel/children/ProfileFrame/children/ProfileSecond/children/DiscussLongName",
+    "size": {
+      "hex": "3000000011000000",
+      "ints": [
+        48,
+        17
+      ]
+    },
+    "config": "DiscussChat_LongName"
+  },
+  {
+    "path": "/ChatFrame/children/ChatFrameDockPanel/children/TopToolbarFrame",
+    "size": {
+      "hex": "2a0000002a000000",
+      "ints": [
+        42,
+        42
+      ]
+    }
+  },
+  {
+    "path": "/ChatFrame/children/ChatFrameDockPanel/children/PluginFrame",
+    "size": {
+      "hex": "9000000090000000",
+      "ints": [
+        144,
+        144
+      ]
+    }
+  },
+  {
+    "path": "/ChatFrame/children/ChatFrameDockPanel/children/SpliteFrame",
+    "size": {
+      "hex": "0700000005000000",
+      "ints": [
+        7,
+        5
+      ]
+    }
+  },
+  {
+    "path": "/ChatFrame/children/ChatFrameDockPanel/children/SpliteFrame/children/SpliteButton",
+    "config": "ChatFrame_splitter_button",
+    "location": {
+      "hex": "0000000094000000",
+      "ints": [
+        0,
+        148
+      ]
+    },
+    "size": {
+      "hex": "0800000020000000",
+      "ints": [
+        8,
+        32
+      ]
+    }
+  },
+  {
+    "path": "/ChatFrame/children/ChatFrameDockPanel/children/FunButtonAndBottom",
+    "size": {
+      "hex": "2000000020000000",
+      "ints": [
+        32,
+        32
+      ]
+    }
+  },
+  {
+    "path": "/ChatFrame/children/ChatFrameDockPanel/children/FunButtonAndBottom/children/FuncButtonFrame",
+    "size": {
+      "hex": "9e0000009e000000",
+      "ints": [
+        158,
+        158
+      ]
+    }
+  },
+  {
+    "path": "/ChatFrame/children/ChatFrameDockPanel/children/FunButtonAndBottom/children/FuncButtonFrame/children/CloseButton",
+    "config": "button",
+    "text": "$platform:CF_CLOSE"
+  },
+  {
+    "path": "/ChatFrame/children/ChatFrameDockPanel/children/FunButtonAndBottom/children/FuncButtonFrame/children/SendMsgButton",
+    "config": "defaultbutton_CF_SendButton",
+    "text": "$platform:CF_SENDMSG"
+  },
+  {
+    "path": "/ChatFrame/children/ChatFrameDockPanel/children/FunButtonAndBottom/children/FuncButtonFrame/children/DropMenuButton",
+    "config": "ChatFrame_DropMenuButton_New"
+  },
+  {
+    "path": "/ChatFrame/children/ChatFrameDockPanel/children/FunButtonAndBottom/children/BottomAdFrame",
+    "size": {
+      "hex": "0d0000000d000000",
+      "ints": [
+        13,
+        13
+      ]
+    }
+  },
+  {
+    "path": "/ChatFrame/children/ChatFrameDockPanel/children/FunButtonAndBottom/children/BottomAdFrame/children/BottomStatic",
+    "location": {
+      "hex": "0000000006000000",
+      "ints": [
+        0,
+        6
+      ]
+    }
+  },
+  {
+    "path": "/ChatFrame/children/ChatFrameDockPanel/children/EditMsgEditFrame",
+    "config": "ChatFrame_EditMsgFrame",
+    "size": {
+      "hex": "5f0000005f000000",
+      "ints": [
+        95,
+        95
+      ]
+    }
+  },
+  {
+    "path": "/ChatFrame/children/ChatFrameDockPanel/children/EditMsgEditFrame/children/EditMsgRichEdit",
+    "location": {
+      "hex": "3000000036000000",
+      "ints": [
+        48,
+        54
+      ]
+    },
+    "size": {
+      "hex": "4b00000016000000",
+      "ints": [
+        75,
+        22
+      ]
+    }
+  },
+  {
+    "path": "/ChatFrame/children/ChatFrameDockPanel/children/QuickbarFrame",
+    "config": "ChatFrame_QuickbarFrame",
+    "size": {
+      "hex": "5000000018000000",
+      "ints": [
+        80,
+        24
+      ]
+    }
+  },
+  {
+    "path": "/ChatFrame/children/ChatFrameDockPanel/children/QuickbarFrame/children/Quickbar",
+    "config": "ChatFrame_quickbarH"
+  },
+  {
+    "path": "/ChatFrame/children/ChatFrameDockPanel/children/QuickbarFrame/children/Quickbar/children/378D5C57-01A3-4E0D-A577-14DDDB0DFEB3",
+    "config": "ChatFrame_quickbar_button"
+  },
+  {
+    "path": "/ChatFrame/children/ChatFrameDockPanel/children/QuickbarFrame/children/Quickbar/children/E97B2230-F38A-490C-9924-EE5C4DEB35E5",
+    "config": "ChatFrame_quickbar_button"
+  },
+  {
+    "path": "/ChatFrame/children/ChatFrameDockPanel/children/QuickbarFrame/children/Quickbar/children/9B9076AA-65B5-4254-A329-34A818C48904",
+    "config": "ChatFrame_quickbar_button"
+  },
+  {
+    "path": "/ChatFrame/children/ChatFrameDockPanel/children/QuickbarFrame/children/Quickbar/children/D86526C7-104E-4D43-8CA7-D8E0860B2698",
+    "config": "ChatFrame_quickbar_button"
+  },
+  {
+    "path": "/ChatFrame/children/ChatFrameDockPanel/children/QuickbarFrame/children/Quickbar/children/7651F741-1FEC-4638-B0E8-32ACE1EC0D91",
+    "config": "ChatFrame_VertLine",
+    "size": {
+      "hex": "0200000012000000",
+      "ints": [
+        2,
+        18
+      ]
+    }
+  },
+  {
+    "path": "/ChatFrame/children/ChatFrameDockPanel/children/QuickbarFrame/children/Quickbar/children/1523FE56-3B72-4AB0-AEE8-1DF66E9A66B3",
+    "config": "ChatFrame_quickbar_button"
+  },
+  {
+    "path": "/ChatFrame/children/ChatFrameDockPanel/children/QuickbarFrame/children/Quickbar/children/7DA510E3-525D-4E0E-A6EB-0702026EE1EF",
+    "config": "ChatFrame_quickbar_combobutton"
+  },
+  {
+    "path": "/ChatFrame/children/ChatFrameDockPanel/children/QuickbarFrame/children/Quickbar/children/2C8434BA-7F79-4104-9900-9FBA1A042434",
+    "config": "ChatFrame_VertLine",
+    "size": {
+      "hex": "0200000012000000",
+      "ints": [
+        2,
+        18
+      ]
+    }
+  },
+  {
+    "path": "/ChatFrame/children/ChatFrameDockPanel/children/QuickbarFrame/children/Quickbar/children/9AD21608-66C7-45AA-941A-FF3F153ED0D8",
+    "config": "ChatFrame_quickbar_button"
+  },
+  {
+    "path": "/ChatFrame/children/ChatFrameDockPanel/children/QuickbarFrame/children/Quickbar/children/0FFBF7E4-75E6-4266-B7AB-A250DED3AC63",
+    "config": "ChatFrame_quickbar_combobutton",
+    "text": "$platform:CF_MSGHISTORY"
+  },
+  {
+    "path": "/ChatFrame/children/ChatFrameDockPanel/children/ShowMsgEditFrame",
+    "config": "ChatFrame_ShowMsgFrame",
+    "size": {
+      "hex": "6400000064000000",
+      "ints": [
+        100,
+        100
+      ]
+    }
+  },
+  {
+    "path": "/ChatFrame/children/ChatFrameDockPanel/children/ShowMsgEditFrame/children/ShowMsgDock",
+    "location": {
+      "hex": "ec0000005c000000",
+      "ints": [
+        236,
+        92
+      ]
+    },
+    "size": {
+      "hex": "5000000064000000",
+      "ints": [
+        80,
+        100
+      ]
+    }
+  },
+  {
+    "path": "/ChatFrame/children/ChatFrameDockPanel/children/ShowMsgEditFrame/children/ShowMsgDock/children/SecurityFrame"
+  },
+  {
+    "path": "/ChatFrame/children/ChatFrameDockPanel/children/ShowMsgEditFrame/children/ShowMsgDock/children/BlueBarFrame"
+  },
+  {
+    "path": "/ChatFrame/children/ChatFrameDockPanel/children/ShowMsgEditFrame/children/ShowMsgDock/children/BlueBarFrame/children/1"
+  },
+  {
+    "path": "/ChatFrame/children/ChatFrameDockPanel/children/ShowMsgEditFrame/children/ShowMsgDock/children/BlueBarFrame/children/1/children/showAction"
+  },
+  {
+    "path": "/ChatFrame/children/ChatFrameDockPanel/children/ShowMsgEditFrame/children/ShowMsgDock/children/BlueBarFrame/children/1/children/showAction/children/1"
+  },
+  {
+    "path": "/ChatFrame/children/ChatFrameDockPanel/children/ShowMsgEditFrame/children/ShowMsgDock/children/BlueBarFrame/children/1/children/showAction/children/1/children/1"
+  },
+  {
+    "path": "/ChatFrame/children/ChatFrameDockPanel/children/ShowMsgEditFrame/children/ShowMsgDock/children/BlueBarFrame/children/1/children/showAction/children/1/children/2"
+  },
+  {
+    "path": "/ChatFrame/children/ChatFrameDockPanel/children/ShowMsgEditFrame/children/ShowMsgDock/children/BlueBarFrame/children/1/children/hideAction"
+  },
+  {
+    "path": "/ChatFrame/children/ChatFrameDockPanel/children/ShowMsgEditFrame/children/ShowMsgDock/children/BlueBarFrame/children/1/children/hideAction/children/1"
+  },
+  {
+    "path": "/ChatFrame/children/ChatFrameDockPanel/children/ShowMsgEditFrame/children/ShowMsgDock/children/BlueBarFrame/children/1/children/hideAction/children/1/children/1"
+  },
+  {
+    "path": "/ChatFrame/children/ChatFrameDockPanel/children/ShowMsgEditFrame/children/ShowMsgDock/children/BlueBarFrame/children/1/children/hideAction/children/1/children/2"
+  },
+  {
+    "path": "/ChatFrame/children/ChatFrameDockPanel/children/ShowMsgEditFrame/children/ShowMsgDock/children/FontSetFrame",
+    "size": {
+      "hex": "2000000020000000",
+      "ints": [
+        32,
+        32
+      ]
+    }
+  },
+  {
+    "path": "/ChatFrame/children/ChatFrameDockPanel/children/ShowMsgEditFrame/children/ShowMsgDock/children/ShowMsgRichEdit",
+    "location": {
+      "hex": "08000000fcffffff",
+      "ints": [
+        8,
+        -4
+      ]
+    },
+    "size": {
+      "hex": "6a010000fa000000",
+      "ints": [
+        362,
+        250
+      ]
+    }
+  },
+  {
+    "path": "/FaceListWnd",
+    "config": "window",
+    "location": {
+      "hex": "8e020000e8000000",
+      "ints": [
+        654,
+        232
+      ]
+    },
+    "size": {
+      "hex": "640000008c000000",
+      "ints": [
+        100,
+        140
+      ]
+    }
+  },
+  {
+    "path": "/FaceListWnd/children/FaceList",
+    "config": "ChatFrame_facelistctrl",
+    "size": {
+      "hex": "5a0000008c000000",
+      "ints": [
+        90,
+        140
+      ]
+    }
+  },
+  {
+    "path": "/FloatWnd",
+    "config": "floatwindow",
+    "location": {
+      "hex": "3200000032000000",
+      "ints": [
+        50,
+        50
+      ]
+    },
+    "size": {
+      "hex": "4a010000ae010000",
+      "ints": [
+        330,
+        430
+      ]
+    }
+  },
+  {
+    "path": "/ChatFrameTip",
+    "config": "window",
+    "location": {
+      "hex": "3b0000003a000000",
+      "ints": [
+        59,
+        58
+      ]
+    },
+    "size": {
+      "hex": "5401000096000000",
+      "ints": [
+        340,
+        150
+      ]
+    }
+  },
+  {
+    "path": "/ChatFrameTip/children/Prompt_Rs",
+    "location": {
+      "hex": "4c00000015000000",
+      "ints": [
+        76,
+        21
+      ]
+    },
+    "size": {
+      "hex": "f800000020000000",
+      "ints": [
+        248,
+        32
+      ]
+    },
+    "text": "$platform:StartPluginTipContent"
+  },
+  {
+    "path": "/ChatFrameTip/children/2",
+    "size": {
+      "hex": "2800000028000000",
+      "ints": [
+        40,
+        40
+      ]
+    },
+    "location": {
+      "hex": "160000000f000000",
+      "ints": [
+        22,
+        15
+      ]
+    }
+  },
+  {
+    "path": "/ChatFrameTip/children/LinkOp_Static",
+    "location": {
+      "hex": "080000007d000000",
+      "ints": [
+        8,
+        125
+      ]
+    },
+    "text": "$platform:PluginMgr",
+    "config": "LinkStaticAlwayUnderLine",
+    "size": {
+      "hex": "480000000e000000",
+      "ints": [
+        72,
+        14
+      ]
+    }
+  },
+  {
+    "path": "/ChatFrameTip/children/Ok_Btn",
+    "location": {
+      "hex": "ba0000007a000000",
+      "ints": [
+        186,
+        122
+      ]
+    },
+    "size": {
+      "hex": "4600000015000000",
+      "ints": [
+        70,
+        21
+      ]
+    },
+    "config": "defaultbutton",
+    "text": "$platform:SYS_MESSAGEBOX_YES"
+  },
+  {
+    "path": "/ChatFrameTip/children/Cancel_Btn",
+    "location": {
+      "hex": "060100007a000000",
+      "ints": [
+        262,
+        122
+      ]
+    },
+    "size": {
+      "hex": "4600000015000000",
+      "ints": [
+        70,
+        21
+      ]
+    },
+    "config": "button",
+    "text": "$platform:SYS_MESSAGEBOX_NO"
+  },
+  {
+    "path": "/RichFaceWnd",
+    "location": {
+      "hex": "0000000000000000",
+      "ints": [
+        0,
+        0
+      ]
+    },
+    "size": {
+      "hex": "9c01000059010000",
+      "ints": [
+        412,
+        345
+      ]
+    },
+    "config": "frameBorder"
+  },
+  {
+    "path": "/RichFaceWnd/properties/paddingDraw"
+  },
+  {
+    "path": "/RichFaceWnd/properties/background"
+  },
+  {
+    "path": "/RichFaceWnd/children/tabRichFace",
+    "config": "tabctrl_sharp",
+    "location": {
+      "hex": "0000000000000000",
+      "ints": [
+        0,
+        0
+      ]
+    },
+    "size": {
+      "hex": "8001000016000000",
+      "ints": [
+        384,
+        22
+      ]
+    }
+  },
+  {
+    "path": "/RichFaceWnd/children/content",
+    "location": {
+      "hex": "240000000d000000",
+      "ints": [
+        36,
+        13
+      ]
+    },
+    "size": {
+      "hex": "8d0100001f010000",
+      "ints": [
+        397,
+        287
+      ]
+    }
+  },
+  {
+    "path": "/AIOCampusDynInfo",
+    "location": {
+      "hex": "0000000000000000",
+      "ints": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "path": "/AIOCampusDynInfo/children/CampusDynInfoIE",
+    "location": {
+      "hex": "8b0000009d000000",
+      "ints": [
+        139,
+        157
+      ]
+    },
+    "config": "ie"
+  }
+]

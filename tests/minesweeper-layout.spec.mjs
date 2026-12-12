@@ -50,6 +50,10 @@ async function expectSquareAndControls(page) {
   expect(layout.cellWidth, 'square cell width').toBeGreaterThanOrEqual(16);
   expect(Math.abs(layout.cellWidth - layout.cellHeight), 'cells must stay square').toBeLessThanOrEqual(0.5);
   expect(layout.cellCount).toBe(layout.columns * layout.rows);
+  if (layout.grid.clientWidth >= 16 * layout.columns) {
+    expect(Math.abs(layout.cellWidth * layout.columns - layout.grid.clientWidth), 'columns fill available width without a right gap').toBeLessThanOrEqual(1);
+    expect(layout.grid.scrollWidth, 'fitted columns do not overflow horizontally').toBeLessThanOrEqual(layout.grid.clientWidth + 1);
+  }
   expect(layout.controlVisible, 'top menu, counters and minefield remain visible').toBe(true);
   for (let i = 1; i < layout.controls.length; i++) {
     expect(layout.controls[i].y, 'controls/board should not overlap vertically').toBeGreaterThanOrEqual(layout.controls[i - 1].bottom - 1);
@@ -101,7 +105,7 @@ test('棋盘填满放大后的可用区域，拖动缩放与最大化时正方�
   // Regression guard: the old fixed-24px grid fails this after the same window growth.
   expect(enlarged.cellWidth, 'the board must grow beyond the legacy fixed 24px cells').toBeGreaterThan(24);
   expect(enlarged.cellWidth * enlarged.columns).toBeLessThanOrEqual(enlarged.grid.clientWidth + 1);
-  expect(enlarged.cellHeight * enlarged.rows).toBeLessThanOrEqual(enlarged.grid.clientHeight + 1);
+  expect(Math.abs(enlarged.cellWidth * enlarged.columns - enlarged.grid.clientWidth)).toBeLessThanOrEqual(1);
 
   await resizeWindow(page, window, -70, -75);
   await expect.poll(async () => (await snapshotLayout(page)).cellWidth).toBeLessThan(enlarged.cellWidth);
@@ -113,7 +117,7 @@ test('棋盘填满放大后的可用区域，拖动缩放与最大化时正方�
   await expect.poll(async () => (await snapshotLayout(page)).cellWidth).toBeGreaterThan(shrunk.cellWidth + 2);
   const maximized = await expectSquareAndControls(page);
   expect(maximized.cellWidth * maximized.columns).toBeLessThanOrEqual(maximized.grid.clientWidth + 1);
-  expect(maximized.cellHeight * maximized.rows).toBeLessThanOrEqual(maximized.grid.clientHeight + 1);
+  expect(Math.abs(maximized.cellWidth * maximized.columns - maximized.grid.clientWidth)).toBeLessThanOrEqual(1);
   await saveScreenshot(page, testInfo, 'minesweeper-maximized.png');
 });
 
@@ -164,7 +168,7 @@ test('宽视口与显示缩放下最大化棋盘仍按可用宽高拟合', async
   const wide = await expectSquareAndControls(page);
   expect(wide.cellWidth).toBeGreaterThan(24);
   expect(wide.cellWidth * wide.columns).toBeLessThanOrEqual(wide.grid.clientWidth + 1);
-  expect(wide.cellHeight * wide.rows).toBeLessThanOrEqual(wide.grid.clientHeight + 1);
+  expect(Math.abs(wide.cellWidth * wide.columns - wide.grid.clientWidth)).toBeLessThanOrEqual(1);
   await saveScreenshot(page, testInfo, 'minesweeper-wide-maximized.png');
 
   for (const scale of [75, 150]) {
@@ -172,7 +176,7 @@ test('宽视口与显示缩放下最大化棋盘仍按可用宽高拟合', async
     await expect.poll(async () => (await snapshotLayout(page)).cellWidth).toBeGreaterThan(16);
     const scaled = await expectSquareAndControls(page);
     expect(scaled.cellWidth * scaled.columns).toBeLessThanOrEqual(scaled.grid.clientWidth + 1);
-    expect(scaled.cellHeight * scaled.rows).toBeLessThanOrEqual(scaled.grid.clientHeight + 1);
+    expect(Math.abs(scaled.cellWidth * scaled.columns - scaled.grid.clientWidth)).toBeLessThanOrEqual(1);
     await saveScreenshot(page, testInfo, `minesweeper-wide-scale-${scale}.png`);
   }
 });

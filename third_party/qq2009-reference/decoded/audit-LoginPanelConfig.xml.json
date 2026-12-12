@@ -1,0 +1,4035 @@
+[
+  {
+    "key": "MiniLoginPanel_window",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "MiniLoginPanel_window"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "MiniLoginPanel_window"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFStandardWin"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "fixSize",
+                "type": 1,
+                "value": {
+                  "hex": "01000000",
+                  "ints": [
+                    1
+                  ]
+                }
+              },
+              {
+                "key": "showMaxButton",
+                "type": 1,
+                "value": {
+                  "hex": "00000000",
+                  "ints": [
+                    0
+                  ]
+                }
+              },
+              {
+                "key": "showMinButton",
+                "type": 1,
+                "value": {
+                  "hex": "01000000",
+                  "ints": [
+                    1
+                  ]
+                }
+              },
+              {
+                "key": "bigIcon",
+                "type": 8,
+                "value": "platformres:Common\\\\All_logo32-#os.ico"
+              },
+              {
+                "key": "smallIcon",
+                "type": 8,
+                "value": "platformres:Common\\\\All_logo16-#os.ico"
+              },
+              {
+                "key": "border",
+                "type": 9,
+                "value": {
+                  "hex": "00000000000000000000000000000000",
+                  "ints": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              },
+              {
+                "key": "ncArea",
+                "type": 9,
+                "value": {
+                  "hex": "000000001a000000000000001d000000",
+                  "ints": [
+                    0,
+                    26,
+                    0,
+                    29
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "LoginPanel_window",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "LoginPanel_window"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "LoginPanel_window"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFStandardWin"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "windowBkg",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "40C0A0B4-33E3-4091-AE36-918F9C09E350"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "drawMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "02000000",
+                          "ints": [
+                            2
+                          ]
+                        }
+                      },
+                      {
+                        "key": "file",
+                        "type": 8,
+                        "value": "platformtheme:LoginPanel\\\\LoginPanel_window_windowBkg.bmp"
+                      },
+                      {
+                        "key": "trans",
+                        "type": 1,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "coordMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "00000000",
+                          "ints": [
+                            0
+                          ]
+                        }
+                      },
+                      {
+                        "key": "internalMargins",
+                        "type": 9,
+                        "value": {
+                          "hex": "000000000000364000000000008055400000000000804f400000000000c05540",
+                          "ints": [
+                            0,
+                            1077280768,
+                            0,
+                            1079345152,
+                            0,
+                            1078951936,
+                            0,
+                            1079361536
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "key": "backgroundColor",
+                "type": 6,
+                "value": {
+                  "hex": "f2d1a0ff",
+                  "ints": [
+                    -6237710
+                  ]
+                }
+              },
+              {
+                "key": "clientBkg",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "00000000-0000-0000-0000-000000000000"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": []
+                  }
+                ]
+              },
+              {
+                "key": "ncArea",
+                "type": 9,
+                "value": {
+                  "hex": "ffffffff14000000ffffffff02000000",
+                  "ints": [
+                    -1,
+                    20,
+                    -1,
+                    2
+                  ]
+                }
+              },
+              {
+                "key": "titleGap",
+                "type": 7,
+                "value": {
+                  "hex": "03000000",
+                  "ints": [
+                    3
+                  ]
+                }
+              },
+              {
+                "key": "sizeGripOffset",
+                "type": 9,
+                "value": {
+                  "hex": "fbfffffffbffffff",
+                  "ints": [
+                    -5,
+                    -5
+                  ]
+                }
+              },
+              {
+                "key": "sizeGripFile",
+                "type": 8,
+                "value": "platformtheme:Window\\\\All_window_sizeGripFile.bmp"
+              },
+              {
+                "key": "titleTextActivateColor",
+                "type": 6,
+                "value": {
+                  "hex": "ffffffff",
+                  "ints": [
+                    -1
+                  ]
+                }
+              },
+              {
+                "key": "titleTextInactivateColor",
+                "type": 6,
+                "value": {
+                  "hex": "f3e8d8ff",
+                  "ints": [
+                    -2561805
+                  ]
+                }
+              },
+              {
+                "key": "titleTextFont",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "208308FE-CD22-4420-BF71-80396E326181"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "height",
+                        "type": 15,
+                        "value": {
+                          "hex": "0000000000002440",
+                          "ints": [
+                            0,
+                            1076101120
+                          ]
+                        }
+                      },
+                      {
+                        "key": "weight",
+                        "type": 7,
+                        "value": {
+                          "hex": "58020000",
+                          "ints": [
+                            600
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "key": "ownerDrawTitle",
+                "type": 1,
+                "value": {
+                  "hex": "01000000",
+                  "ints": [
+                    1
+                  ]
+                }
+              },
+              {
+                "key": "bigIcon",
+                "type": 8,
+                "value": "platformres:Common\\\\All_logo32-#os.ico"
+              },
+              {
+                "key": "sysButtonConfig",
+                "type": 8,
+                "value": "sysbutton"
+              },
+              {
+                "key": "sysButtonOffset",
+                "type": 9,
+                "value": {
+                  "hex": "0000000000000000",
+                  "ints": [
+                    0,
+                    0
+                  ]
+                }
+              },
+              {
+                "key": "border",
+                "type": 9,
+                "value": {
+                  "hex": "02000000020000000200000002000000",
+                  "ints": [
+                    2,
+                    2,
+                    2,
+                    2
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "LoginPanel_LoginButton",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "LoginPanel_LoginButton"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "LoginPanel_LoginButton"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFButton"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "normalColor",
+                "type": 6,
+                "value": {
+                  "hex": "301c00ff",
+                  "ints": [
+                    -16770000
+                  ]
+                }
+              },
+              {
+                "key": "highlightColor",
+                "type": 6,
+                "value": {
+                  "hex": "301c00ff",
+                  "ints": [
+                    -16770000
+                  ]
+                }
+              },
+              {
+                "key": "pushedColor",
+                "type": 6,
+                "value": {
+                  "hex": "301c00ff",
+                  "ints": [
+                    -16770000
+                  ]
+                }
+              },
+              {
+                "key": "animate",
+                "type": 1,
+                "value": {
+                  "hex": "01000000",
+                  "ints": [
+                    1
+                  ]
+                }
+              },
+              {
+                "key": "normalBackground",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "40C0A0B4-33E3-4091-AE36-918F9C09E350"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "colorize",
+                        "type": 1,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "trans",
+                        "type": 1,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "file",
+                        "type": 8,
+                        "value": "platformres:LoginPanel\\LoginPanel_LoginButton_background_background.bmp"
+                      },
+                      {
+                        "key": "drawMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "00000000",
+                          "ints": [
+                            0
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "key": "highlightBackground",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "40C0A0B4-33E3-4091-AE36-918F9C09E350"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "colorize",
+                        "type": 1,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "trans",
+                        "type": 1,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "file",
+                        "type": 8,
+                        "value": "platformres:LoginPanel\\LoginPanel_LoginButton_background_foreground.bmp"
+                      },
+                      {
+                        "key": "drawMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "00000000",
+                          "ints": [
+                            0
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "key": "pushedBackground",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "40C0A0B4-33E3-4091-AE36-918F9C09E350"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "colorize",
+                        "type": 1,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "trans",
+                        "type": 1,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "file",
+                        "type": 8,
+                        "value": "platformres:LoginPanel\\LoginPanel_LoginButton_pushedAction_sb1_background_T0.bmp"
+                      },
+                      {
+                        "key": "drawMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "00000000",
+                          "ints": [
+                            0
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "key": "normalDefaultBackground",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "40C0A0B4-33E3-4091-AE36-918F9C09E350"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "colorize",
+                        "type": 1,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "trans",
+                        "type": 1,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "file",
+                        "type": 8,
+                        "value": "platformres:LoginPanel\\LoginPanel_LoginButton_Focus.bmp"
+                      },
+                      {
+                        "key": "drawMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "00000000",
+                          "ints": [
+                            0
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "LoginPanel_StatusBtn",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "LoginPanel_StatusBtn"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "LoginPanel_StatusBtn"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFButton"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "font",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "208308FE-CD22-4420-BF71-80396E326181"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "height",
+                        "type": 15,
+                        "value": {
+                          "hex": "0000000000002440",
+                          "ints": [
+                            0,
+                            1076101120
+                          ]
+                        }
+                      },
+                      {
+                        "key": "weight",
+                        "type": 7,
+                        "value": {
+                          "hex": "58020000",
+                          "ints": [
+                            600
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "key": "normalColor",
+                "type": 6,
+                "value": {
+                  "hex": "000000ff",
+                  "ints": [
+                    -16777216
+                  ]
+                }
+              },
+              {
+                "key": "highlightColor",
+                "type": 6,
+                "value": {
+                  "hex": "000000ff",
+                  "ints": [
+                    -16777216
+                  ]
+                }
+              },
+              {
+                "key": "pushedColor",
+                "type": 6,
+                "value": {
+                  "hex": "000000ff",
+                  "ints": [
+                    -16777216
+                  ]
+                }
+              },
+              {
+                "key": "textimagerelation",
+                "type": 7,
+                "value": {
+                  "hex": "04000000",
+                  "ints": [
+                    4
+                  ]
+                }
+              },
+              {
+                "key": "border",
+                "type": 9,
+                "value": {
+                  "hex": "02000000030000000200000003000000",
+                  "ints": [
+                    2,
+                    3,
+                    2,
+                    3
+                  ]
+                }
+              },
+              {
+                "key": "normalBackground",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "CCC3CACE-E43D-45DC-A326-548C8FB058B6"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": []
+                  },
+                  {
+                    "key": "children",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "1",
+                        "type": 11,
+                        "value": [
+                          {
+                            "key": "iid",
+                            "type": 8,
+                            "value": "40C0A0B4-33E3-4091-AE36-918F9C09E350"
+                          },
+                          {
+                            "key": "properties",
+                            "type": 11,
+                            "value": [
+                              {
+                                "key": "colorize",
+                                "type": 1,
+                                "value": {
+                                  "hex": "01000000",
+                                  "ints": [
+                                    1
+                                  ]
+                                }
+                              },
+                              {
+                                "key": "trans",
+                                "type": 1,
+                                "value": {
+                                  "hex": "01000000",
+                                  "ints": [
+                                    1
+                                  ]
+                                }
+                              },
+                              {
+                                "key": "file",
+                                "type": 8,
+                                "value": "platformtheme:All_down_arrow.bmp"
+                              }
+                            ]
+                          },
+                          {
+                            "key": "attachParam",
+                            "type": 11,
+                            "value": [
+                              {
+                                "key": "autoHeight",
+                                "type": 1,
+                                "value": {
+                                  "hex": "01000000",
+                                  "ints": [
+                                    1
+                                  ]
+                                }
+                              },
+                              {
+                                "key": "autoWidth",
+                                "type": 1,
+                                "value": {
+                                  "hex": "01000000",
+                                  "ints": [
+                                    1
+                                  ]
+                                }
+                              },
+                              {
+                                "key": "anchor",
+                                "type": 8,
+                                "value": "RIGHTCENTER"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "key": "highlightBackground",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "CCC3CACE-E43D-45DC-A326-548C8FB058B6"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "background",
+                        "type": 11,
+                        "value": [
+                          {
+                            "key": "iid",
+                            "type": 8,
+                            "value": "40C0A0B4-33E3-4091-AE36-918F9C09E350"
+                          },
+                          {
+                            "key": "properties",
+                            "type": 11,
+                            "value": [
+                              {
+                                "key": "colorize",
+                                "type": 1,
+                                "value": {
+                                  "hex": "01000000",
+                                  "ints": [
+                                    1
+                                  ]
+                                }
+                              },
+                              {
+                                "key": "trans",
+                                "type": 1,
+                                "value": {
+                                  "hex": "01000000",
+                                  "ints": [
+                                    1
+                                  ]
+                                }
+                              },
+                              {
+                                "key": "file",
+                                "type": 8,
+                                "value": "platformtheme:Button\\All_iconbutton_highlightBackground.bmp"
+                              },
+                              {
+                                "key": "coordMode",
+                                "type": 7,
+                                "value": {
+                                  "hex": "00000000",
+                                  "ints": [
+                                    0
+                                  ]
+                                }
+                              },
+                              {
+                                "key": "drawMode",
+                                "type": 7,
+                                "value": {
+                                  "hex": "01000000",
+                                  "ints": [
+                                    1
+                                  ]
+                                }
+                              },
+                              {
+                                "key": "internalMargins",
+                                "type": 9,
+                                "value": {
+                                  "hex": "0000000000000840000000000000084000000000000032400000000000003240",
+                                  "ints": [
+                                    0,
+                                    1074266112,
+                                    0,
+                                    1074266112,
+                                    0,
+                                    1077018624,
+                                    0,
+                                    1077018624
+                                  ]
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "key": "children",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "1",
+                        "type": 11,
+                        "value": [
+                          {
+                            "key": "iid",
+                            "type": 8,
+                            "value": "40C0A0B4-33E3-4091-AE36-918F9C09E350"
+                          },
+                          {
+                            "key": "properties",
+                            "type": 11,
+                            "value": [
+                              {
+                                "key": "trans",
+                                "type": 1,
+                                "value": {
+                                  "hex": "01000000",
+                                  "ints": [
+                                    1
+                                  ]
+                                }
+                              },
+                              {
+                                "key": "colorize",
+                                "type": 1,
+                                "value": {
+                                  "hex": "01000000",
+                                  "ints": [
+                                    1
+                                  ]
+                                }
+                              },
+                              {
+                                "key": "file",
+                                "type": 8,
+                                "value": "platformtheme:All_down_arrow.bmp"
+                              }
+                            ]
+                          },
+                          {
+                            "key": "attachParam",
+                            "type": 11,
+                            "value": [
+                              {
+                                "key": "autoHeight",
+                                "type": 1,
+                                "value": {
+                                  "hex": "01000000",
+                                  "ints": [
+                                    1
+                                  ]
+                                }
+                              },
+                              {
+                                "key": "autoWidth",
+                                "type": 1,
+                                "value": {
+                                  "hex": "01000000",
+                                  "ints": [
+                                    1
+                                  ]
+                                }
+                              },
+                              {
+                                "key": "anchor",
+                                "type": 8,
+                                "value": "RIGHTCENTER"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "key": "pushedBackground",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "CCC3CACE-E43D-45DC-A326-548C8FB058B6"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "background",
+                        "type": 11,
+                        "value": [
+                          {
+                            "key": "iid",
+                            "type": 8,
+                            "value": "40C0A0B4-33E3-4091-AE36-918F9C09E350"
+                          },
+                          {
+                            "key": "properties",
+                            "type": 11,
+                            "value": [
+                              {
+                                "key": "colorize",
+                                "type": 1,
+                                "value": {
+                                  "hex": "01000000",
+                                  "ints": [
+                                    1
+                                  ]
+                                }
+                              },
+                              {
+                                "key": "trans",
+                                "type": 1,
+                                "value": {
+                                  "hex": "01000000",
+                                  "ints": [
+                                    1
+                                  ]
+                                }
+                              },
+                              {
+                                "key": "file",
+                                "type": 8,
+                                "value": "platformtheme:Button\\all_iconbutton_pushedBackground.bmp"
+                              },
+                              {
+                                "key": "coordMode",
+                                "type": 7,
+                                "value": {
+                                  "hex": "00000000",
+                                  "ints": [
+                                    0
+                                  ]
+                                }
+                              },
+                              {
+                                "key": "drawMode",
+                                "type": 7,
+                                "value": {
+                                  "hex": "01000000",
+                                  "ints": [
+                                    1
+                                  ]
+                                }
+                              },
+                              {
+                                "key": "internalMargins",
+                                "type": 9,
+                                "value": {
+                                  "hex": "0000000000000840000000000000084000000000000032400000000000003240",
+                                  "ints": [
+                                    0,
+                                    1074266112,
+                                    0,
+                                    1074266112,
+                                    0,
+                                    1077018624,
+                                    0,
+                                    1077018624
+                                  ]
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "key": "children",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "1",
+                        "type": 11,
+                        "value": [
+                          {
+                            "key": "iid",
+                            "type": 8,
+                            "value": "40C0A0B4-33E3-4091-AE36-918F9C09E350"
+                          },
+                          {
+                            "key": "properties",
+                            "type": 11,
+                            "value": [
+                              {
+                                "key": "trans",
+                                "type": 1,
+                                "value": {
+                                  "hex": "01000000",
+                                  "ints": [
+                                    1
+                                  ]
+                                }
+                              },
+                              {
+                                "key": "colorize",
+                                "type": 1,
+                                "value": {
+                                  "hex": "01000000",
+                                  "ints": [
+                                    1
+                                  ]
+                                }
+                              },
+                              {
+                                "key": "file",
+                                "type": 8,
+                                "value": "platformtheme:All_down_arrow.bmp"
+                              }
+                            ]
+                          },
+                          {
+                            "key": "attachParam",
+                            "type": 11,
+                            "value": [
+                              {
+                                "key": "autoHeight",
+                                "type": 1,
+                                "value": {
+                                  "hex": "01000000",
+                                  "ints": [
+                                    1
+                                  ]
+                                }
+                              },
+                              {
+                                "key": "autoWidth",
+                                "type": 1,
+                                "value": {
+                                  "hex": "01000000",
+                                  "ints": [
+                                    1
+                                  ]
+                                }
+                              },
+                              {
+                                "key": "anchor",
+                                "type": 8,
+                                "value": "RIGHTCENTER"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "Login_RsLinkItem",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "Login_RsLinkItem"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "Login_RsLinkItem"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFRSLinkItem"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "color",
+                "type": 6,
+                "value": {
+                  "hex": "c17200ff",
+                  "ints": [
+                    -16747839
+                  ]
+                }
+              },
+              {
+                "key": "colorLButtonDown",
+                "type": 6,
+                "value": {
+                  "hex": "eb7016ff",
+                  "ints": [
+                    -15306517
+                  ]
+                }
+              },
+              {
+                "key": "colorMouseOn",
+                "type": 6,
+                "value": {
+                  "hex": "eb7016ff",
+                  "ints": [
+                    -15306517
+                  ]
+                }
+              },
+              {
+                "key": "font",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "208308FE-CD22-4420-BF71-80396E326181"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "height",
+                        "type": 15,
+                        "value": {
+                          "hex": "0000000000002240",
+                          "ints": [
+                            0,
+                            1075970048
+                          ]
+                        }
+                      },
+                      {
+                        "key": "underline",
+                        "type": 1,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "key": "fontLButtonDown",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "208308FE-CD22-4420-BF71-80396E326181"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "height",
+                        "type": 15,
+                        "value": {
+                          "hex": "0000000000002240",
+                          "ints": [
+                            0,
+                            1075970048
+                          ]
+                        }
+                      },
+                      {
+                        "key": "underline",
+                        "type": 1,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "key": "fontMouseOn",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "208308FE-CD22-4420-BF71-80396E326181"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "height",
+                        "type": 15,
+                        "value": {
+                          "hex": "0000000000002240",
+                          "ints": [
+                            0,
+                            1075970048
+                          ]
+                        }
+                      },
+                      {
+                        "key": "underline",
+                        "type": 1,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "key": "sink",
+                "type": 1,
+                "value": {
+                  "hex": "01000000",
+                  "ints": [
+                    1
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "LoginPanel_LoginLogoFrame",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "LoginPanel_LoginLogoFrame"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "LoginPanel_LoginLogoFrame"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFFrame"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "background",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "40C0A0B4-33E3-4091-AE36-918F9C09E350"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "file",
+                        "type": 8,
+                        "value": "platformres:loginpanel\\LoginPanel_LoginLogoFrame_background.bmp"
+                      },
+                      {
+                        "key": "drawMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "02000000",
+                          "ints": [
+                            2
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "key": "padding",
+                "type": 9,
+                "value": {
+                  "hex": "00000000000000000000000001000000",
+                  "ints": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ]
+                }
+              },
+              {
+                "key": "paddingDraw",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "02E0D433-A732-417b-9109-4054079CDD74"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "clrFrom",
+                        "type": 6,
+                        "value": {
+                          "hex": "d09a39ff",
+                          "ints": [
+                            -13002032
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "LoginPanel_Holiday_Shadow",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "LoginPanel_Holiday_Shadow"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "LoginPanel_Holiday_Shadow"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFFrame"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "padding",
+                "type": 9,
+                "value": {
+                  "hex": "00000000010000000000000000000000",
+                  "ints": [
+                    0,
+                    1,
+                    0,
+                    0
+                  ]
+                }
+              },
+              {
+                "key": "paddingDraw",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "02E0D433-A732-417b-9109-4054079CDD74"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "clrFrom",
+                        "type": 6,
+                        "value": {
+                          "hex": "ffffffff",
+                          "ints": [
+                            -1
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "key": "background",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "02E0D433-A732-417b-9109-4054079CDD74"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "drawType",
+                        "type": 7,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "clrFrom",
+                        "type": 6,
+                        "value": {
+                          "hex": "f2d1a0ff",
+                          "ints": [
+                            -6237710
+                          ]
+                        }
+                      },
+                      {
+                        "key": "clrTo",
+                        "type": 6,
+                        "value": {
+                          "hex": "ffeed6ff",
+                          "ints": [
+                            -2691329
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "loginexceptionframe_linkitem",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "loginexceptionframe_linkitem"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "loginexceptionframe_linkitem"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFRSLinkItem"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "color",
+                "type": 6,
+                "value": {
+                  "hex": "eb7016ff",
+                  "ints": [
+                    -15306517
+                  ]
+                }
+              },
+              {
+                "key": "colorMouseOn",
+                "type": 6,
+                "value": {
+                  "hex": "eb7016ff",
+                  "ints": [
+                    -15306517
+                  ]
+                }
+              },
+              {
+                "key": "colorLButtonDown",
+                "type": 6,
+                "value": {
+                  "hex": "eb7016ff",
+                  "ints": [
+                    -15306517
+                  ]
+                }
+              },
+              {
+                "key": "font",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "208308FE-CD22-4420-BF71-80396E326181"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "height",
+                        "type": 15,
+                        "value": {
+                          "hex": "0000000000002240",
+                          "ints": [
+                            0,
+                            1075970048
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "key": "fontMouseOn",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "208308FE-CD22-4420-BF71-80396E326181"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "height",
+                        "type": 15,
+                        "value": {
+                          "hex": "0000000000002240",
+                          "ints": [
+                            0,
+                            1075970048
+                          ]
+                        }
+                      },
+                      {
+                        "key": "underline",
+                        "type": 1,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "key": "fontLButtonDown",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "208308FE-CD22-4420-BF71-80396E326181"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "height",
+                        "type": 15,
+                        "value": {
+                          "hex": "0000000000002240",
+                          "ints": [
+                            0,
+                            1075970048
+                          ]
+                        }
+                      },
+                      {
+                        "key": "underline",
+                        "type": 1,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "key": "sink",
+                "type": 1,
+                "value": {
+                  "hex": "01000000",
+                  "ints": [
+                    1
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "LoginPanel_softkeyboardclosebutton",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "LoginPanel_softkeyboardclosebutton"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "LoginPanel_softkeyboardclosebutton"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFButton"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "autoWidth",
+                "type": 1,
+                "value": {
+                  "hex": "01000000",
+                  "ints": [
+                    1
+                  ]
+                }
+              },
+              {
+                "key": "autoHeight",
+                "type": 1,
+                "value": {
+                  "hex": "01000000",
+                  "ints": [
+                    1
+                  ]
+                }
+              },
+              {
+                "key": "normalBackground",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "40C0A0B4-33E3-4091-AE36-918F9C09E350"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "file",
+                        "type": 8,
+                        "value": "platformres:SoftKeyboard\\\\LoginPanel_softkeyboardclosebutton_normalBackground.bmp"
+                      },
+                      {
+                        "key": "trans",
+                        "type": 1,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "key": "highlightBackground",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "40C0A0B4-33E3-4091-AE36-918F9C09E350"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "file",
+                        "type": 8,
+                        "value": "platformres:SoftKeyboard\\\\LoginPanel_softkeyboardclosebutton_pushedBackground.bmp"
+                      },
+                      {
+                        "key": "trans",
+                        "type": 1,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "key": "pushedBackground",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "40C0A0B4-33E3-4091-AE36-918F9C09E350"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "file",
+                        "type": 8,
+                        "value": "platformres:SoftKeyboard\\\\LoginPanel_softkeyboardclosebutton_pushedBackground.bmp"
+                      },
+                      {
+                        "key": "trans",
+                        "type": 1,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "key": "border",
+                "type": 9,
+                "value": {
+                  "hex": "00000000000000000000000000000000",
+                  "ints": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              },
+              {
+                "key": "toolTip",
+                "type": 8,
+                "value": "$platform:CloseWindow"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "LoginPanel_softkeyboard",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "LoginPanel_softkeyboard"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "LoginPanel_softkeyboard"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "ISoftKeyboard"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "background",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "40C0A0B4-33E3-4091-AE36-918F9C09E350"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "drawMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "02000000",
+                          "ints": [
+                            2
+                          ]
+                        }
+                      },
+                      {
+                        "key": "file",
+                        "type": 8,
+                        "value": "platformres:SoftKeyboard\\\\LoginPanel_softkeyboard_background.bmp"
+                      },
+                      {
+                        "key": "trans",
+                        "type": 1,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "internalMargins",
+                        "type": 9,
+                        "value": {
+                          "hex": "9a9999999999c93f9a9999999999b93f9a9999999999e93fcdccccccccccec3f",
+                          "ints": [
+                            -1717986918,
+                            1070176665,
+                            -1717986918,
+                            1069128089,
+                            -1717986918,
+                            1072273817,
+                            -858993459,
+                            1072483532
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "key": "size",
+                "type": 9,
+                "value": {
+                  "hex": "680100006e000000",
+                  "ints": [
+                    360,
+                    110
+                  ]
+                }
+              },
+              {
+                "key": "bkgNormal",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "40C0A0B4-33E3-4091-AE36-918F9C09E350"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "drawMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "02000000",
+                          "ints": [
+                            2
+                          ]
+                        }
+                      },
+                      {
+                        "key": "file",
+                        "type": 8,
+                        "value": "platformres:SoftKeyboard\\\\LoginPanel_softkeyboard_bkgNormal.bmp"
+                      },
+                      {
+                        "key": "internalMargins",
+                        "type": 9,
+                        "value": {
+                          "hex": "333333333333c33f333333333333c33f333333333333eb3f333333333333eb3f",
+                          "ints": [
+                            858993459,
+                            1069757235,
+                            858993459,
+                            1069757235,
+                            858993459,
+                            1072378675,
+                            858993459,
+                            1072378675
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "key": "bkgDown",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "40C0A0B4-33E3-4091-AE36-918F9C09E350"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "drawMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "02000000",
+                          "ints": [
+                            2
+                          ]
+                        }
+                      },
+                      {
+                        "key": "file",
+                        "type": 8,
+                        "value": "platformres:SoftKeyboard\\\\LoginPanel_softkeyboard_bkgDown.bmp"
+                      },
+                      {
+                        "key": "internalMargins",
+                        "type": 9,
+                        "value": {
+                          "hex": "333333333333c33f333333333333c33f333333333333eb3f333333333333eb3f",
+                          "ints": [
+                            858993459,
+                            1069757235,
+                            858993459,
+                            1069757235,
+                            858993459,
+                            1072378675,
+                            858993459,
+                            1072378675
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "key": "bkgHover",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "40C0A0B4-33E3-4091-AE36-918F9C09E350"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "drawMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "02000000",
+                          "ints": [
+                            2
+                          ]
+                        }
+                      },
+                      {
+                        "key": "file",
+                        "type": 8,
+                        "value": "platformres:SoftKeyboard\\\\LoginPanel_softkeyboard_bkgHover.bmp"
+                      },
+                      {
+                        "key": "internalMargins",
+                        "type": 9,
+                        "value": {
+                          "hex": "333333333333c33f333333333333c33f333333333333eb3f333333333333eb3f",
+                          "ints": [
+                            858993459,
+                            1069757235,
+                            858993459,
+                            1069757235,
+                            858993459,
+                            1072378675,
+                            858993459,
+                            1072378675
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "key": "activeColor",
+                "type": 6,
+                "value": {
+                  "hex": "00000000",
+                  "ints": [
+                    0
+                  ]
+                }
+              },
+              {
+                "key": "inactiveColor",
+                "type": 6,
+                "value": {
+                  "hex": "80808000",
+                  "ints": [
+                    8421504
+                  ]
+                }
+              },
+              {
+                "key": "closeBtnConfig",
+                "type": 8,
+                "value": "LoginPanel_softkeyboardclosebutton"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "MainPanel_MainFrameTitle",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "MainPanel_MainFrameTitle"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "MainPanel_MainFrameTitle"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFImageStatic"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "file",
+                "type": 8,
+                "value": "platformtheme:MainPanel\\MainPanel_MainFrameTitle_file.png"
+              },
+              {
+                "key": "autoWidth",
+                "type": 1,
+                "value": {
+                  "hex": "01000000",
+                  "ints": [
+                    1
+                  ]
+                }
+              },
+              {
+                "key": "autoHeight",
+                "type": 1,
+                "value": {
+                  "hex": "01000000",
+                  "ints": [
+                    1
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "MainPanel_MainFrameTitleNoActivate",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "MainPanel_MainFrameTitleNoActivate"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "MainPanel_MainFrameTitleNoActivate"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFImageStatic"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "file",
+                "type": 8,
+                "value": "platformtheme:MainPanel\\MainPanel_MainFrameTitleNoActivate_file.png"
+              },
+              {
+                "key": "autoWidth",
+                "type": 1,
+                "value": {
+                  "hex": "01000000",
+                  "ints": [
+                    1
+                  ]
+                }
+              },
+              {
+                "key": "autoHeight",
+                "type": 1,
+                "value": {
+                  "hex": "01000000",
+                  "ints": [
+                    1
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "SafeCenter_Logo_Normal",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "SafeCenter_Logo_Normal"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "SafeCenter_Logo_Normal"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFImageStatic"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "file",
+                "type": 8,
+                "value": "platformres:LoginPanel\\main_QQdoctortip36_normal.png"
+              },
+              {
+                "key": "autoWidth",
+                "type": 1,
+                "value": {
+                  "hex": "01000000",
+                  "ints": [
+                    1
+                  ]
+                }
+              },
+              {
+                "key": "autoHeight",
+                "type": 1,
+                "value": {
+                  "hex": "01000000",
+                  "ints": [
+                    1
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "SafeCenter_Logo_Normal2",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "SafeCenter_Logo_Normal2"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "SafeCenter_Logo_Normal2"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFImageStatic"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "file",
+                "type": 8,
+                "value": "platformres:LoginPanel\\main_QQdoctortip36_normal2.png"
+              },
+              {
+                "key": "autoWidth",
+                "type": 1,
+                "value": {
+                  "hex": "01000000",
+                  "ints": [
+                    1
+                  ]
+                }
+              },
+              {
+                "key": "autoHeight",
+                "type": 1,
+                "value": {
+                  "hex": "01000000",
+                  "ints": [
+                    1
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "SafeCenter_Logo_Info",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "SafeCenter_Logo_Info"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "SafeCenter_Logo_Info"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFImageStatic"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "file",
+                "type": 8,
+                "value": "platformres:LoginPanel\\main_QQdoctortip36_infor.png"
+              },
+              {
+                "key": "autoWidth",
+                "type": 1,
+                "value": {
+                  "hex": "01000000",
+                  "ints": [
+                    1
+                  ]
+                }
+              },
+              {
+                "key": "autoHeight",
+                "type": 1,
+                "value": {
+                  "hex": "01000000",
+                  "ints": [
+                    1
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "SafeCenter_Logo_Help",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "SafeCenter_Logo_Help"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "SafeCenter_Logo_Help"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFImageStatic"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "file",
+                "type": 8,
+                "value": "platformres:LoginPanel\\main_QQdoctortip36_help.png"
+              },
+              {
+                "key": "autoWidth",
+                "type": 1,
+                "value": {
+                  "hex": "01000000",
+                  "ints": [
+                    1
+                  ]
+                }
+              },
+              {
+                "key": "autoHeight",
+                "type": 1,
+                "value": {
+                  "hex": "01000000",
+                  "ints": [
+                    1
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "SafeCenter_Logo_Good",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "SafeCenter_Logo_Good"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "SafeCenter_Logo_Good"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFImageStatic"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "file",
+                "type": 8,
+                "value": "platformres:LoginPanel\\main_QQdoctortip36_good.png"
+              },
+              {
+                "key": "autoWidth",
+                "type": 1,
+                "value": {
+                  "hex": "01000000",
+                  "ints": [
+                    1
+                  ]
+                }
+              },
+              {
+                "key": "autoHeight",
+                "type": 1,
+                "value": {
+                  "hex": "01000000",
+                  "ints": [
+                    1
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "SafeCenter_Logo_Attention",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "SafeCenter_Logo_Attention"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "SafeCenter_Logo_Attention"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFImageStatic"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "file",
+                "type": 8,
+                "value": "platformres:LoginPanel\\main_QQdoctortip36_attention.png"
+              },
+              {
+                "key": "autoWidth",
+                "type": 1,
+                "value": {
+                  "hex": "01000000",
+                  "ints": [
+                    1
+                  ]
+                }
+              },
+              {
+                "key": "autoHeight",
+                "type": 1,
+                "value": {
+                  "hex": "01000000",
+                  "ints": [
+                    1
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "SafeCenter_Logo_Alert",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "SafeCenter_Logo_Alert"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "SafeCenter_Logo_Alert"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFImageStatic"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "file",
+                "type": 8,
+                "value": "platformres:LoginPanel\\main_QQdoctortip36_alert.png"
+              },
+              {
+                "key": "autoWidth",
+                "type": 1,
+                "value": {
+                  "hex": "01000000",
+                  "ints": [
+                    1
+                  ]
+                }
+              },
+              {
+                "key": "autoHeight",
+                "type": 1,
+                "value": {
+                  "hex": "01000000",
+                  "ints": [
+                    1
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "SafeCenter_Small_Normal",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "SafeCenter_Small_Normal"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "SafeCenter_Small_Normal"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFImageStatic"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "file",
+                "type": 8,
+                "value": "platformres:LoginPanel\\main_QQdoctortip20_normal.png"
+              },
+              {
+                "key": "autoWidth",
+                "type": 1,
+                "value": {
+                  "hex": "01000000",
+                  "ints": [
+                    1
+                  ]
+                }
+              },
+              {
+                "key": "autoHeight",
+                "type": 1,
+                "value": {
+                  "hex": "01000000",
+                  "ints": [
+                    1
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "SafeCenter_Small_Info",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "SafeCenter_Small_Info"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "SafeCenter_Small_Info"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFImageStatic"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "file",
+                "type": 8,
+                "value": "platformres:LoginPanel\\main_QQdoctortip20_infor.png"
+              },
+              {
+                "key": "autoWidth",
+                "type": 1,
+                "value": {
+                  "hex": "01000000",
+                  "ints": [
+                    1
+                  ]
+                }
+              },
+              {
+                "key": "autoHeight",
+                "type": 1,
+                "value": {
+                  "hex": "01000000",
+                  "ints": [
+                    1
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "SafeCenter_Small_Help",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "SafeCenter_Small_Help"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "SafeCenter_Small_Help"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFImageStatic"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "file",
+                "type": 8,
+                "value": "platformres:LoginPanel\\main_QQdoctortip20_help.png"
+              },
+              {
+                "key": "autoWidth",
+                "type": 1,
+                "value": {
+                  "hex": "01000000",
+                  "ints": [
+                    1
+                  ]
+                }
+              },
+              {
+                "key": "autoHeight",
+                "type": 1,
+                "value": {
+                  "hex": "01000000",
+                  "ints": [
+                    1
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "SafeCenter_Small_Good",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "SafeCenter_Small_Good"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "SafeCenter_Small_Good"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFImageStatic"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "file",
+                "type": 8,
+                "value": "platformres:LoginPanel\\main_QQdoctortip20_good.png"
+              },
+              {
+                "key": "autoWidth",
+                "type": 1,
+                "value": {
+                  "hex": "01000000",
+                  "ints": [
+                    1
+                  ]
+                }
+              },
+              {
+                "key": "autoHeight",
+                "type": 1,
+                "value": {
+                  "hex": "01000000",
+                  "ints": [
+                    1
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "SafeCenter_Small_Attention",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "SafeCenter_Small_Attention"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "SafeCenter_Small_Attention"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFImageStatic"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "file",
+                "type": 8,
+                "value": "platformres:LoginPanel\\main_QQdoctortip20_attention.png"
+              },
+              {
+                "key": "autoWidth",
+                "type": 1,
+                "value": {
+                  "hex": "01000000",
+                  "ints": [
+                    1
+                  ]
+                }
+              },
+              {
+                "key": "autoHeight",
+                "type": 1,
+                "value": {
+                  "hex": "01000000",
+                  "ints": [
+                    1
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "SafeCenter_Small_Alert",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "SafeCenter_Small_Alert"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "SafeCenter_Small_Alert"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFImageStatic"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "file",
+                "type": 8,
+                "value": "platformres:LoginPanel\\main_QQdoctortip20_alert.png"
+              },
+              {
+                "key": "autoWidth",
+                "type": 1,
+                "value": {
+                  "hex": "01000000",
+                  "ints": [
+                    1
+                  ]
+                }
+              },
+              {
+                "key": "autoHeight",
+                "type": 1,
+                "value": {
+                  "hex": "01000000",
+                  "ints": [
+                    1
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "SafeCenter_Small_Speaker",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "SafeCenter_Small_Speaker"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "SafeCenter_Small_Speaker"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFImageStatic"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "file",
+                "type": 8,
+                "value": "platformres:LoginPanel\\speaker.ico"
+              },
+              {
+                "key": "autoWidth",
+                "type": 1,
+                "value": {
+                  "hex": "01000000",
+                  "ints": [
+                    1
+                  ]
+                }
+              },
+              {
+                "key": "autoHeight",
+                "type": 1,
+                "value": {
+                  "hex": "01000000",
+                  "ints": [
+                    1
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "LoginPanelNotifyFrame",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "LoginPanelNotifyFrame"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "LoginPanelNotifyFrame"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFFrame"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "background",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "40C0A0B4-33E3-4091-AE36-918F9C09E350"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "file",
+                        "type": 8,
+                        "value": "platformtheme:loginpanelbluebar\\LoginPanelNotifyFrame_background.bmp"
+                      },
+                      {
+                        "key": "drawMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "02000000",
+                          "ints": [
+                            2
+                          ]
+                        }
+                      },
+                      {
+                        "key": "coordMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "00000000",
+                          "ints": [
+                            0
+                          ]
+                        }
+                      },
+                      {
+                        "key": "internalMargins",
+                        "type": 9,
+                        "value": {
+                          "hex": "00000000000000000000000000405e400000000000001c400000000000405f40",
+                          "ints": [
+                            0,
+                            0,
+                            0,
+                            1079918592,
+                            0,
+                            1075576832,
+                            0,
+                            1079984128
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "LoginPanel_Today",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "LoginPanel_Today"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "LoginPanel_Today"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFImageStatic"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "file",
+                "type": 8,
+                "value": "platformres:LoginPanel\\\\holiday_normal.bmp"
+              },
+              {
+                "key": "autoWidth",
+                "type": 1,
+                "value": {
+                  "hex": "01000000",
+                  "ints": [
+                    1
+                  ]
+                }
+              },
+              {
+                "key": "autoHeight",
+                "type": 1,
+                "value": {
+                  "hex": "01000000",
+                  "ints": [
+                    1
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "MiniLoginPanel_DefaultBanner",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "MiniLoginPanel_DefaultBanner"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "MiniLoginPanel_DefaultBanner"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFImageStatic"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "file",
+                "type": 8,
+                "value": "platformres:LoginPanel\\\\MiniLoginPanel_DefaultBanner.bmp"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "LoginPanelCheckButton",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "LoginPanelCheckButton"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "LoginPanelCheckButton"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFCheckButton"
+          },
+          {
+            "key": "comboConfig",
+            "type": 8,
+            "value": "checkbutton"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "clrText",
+                "type": 6,
+                "value": {
+                  "hex": "301c00ff",
+                  "ints": [
+                    -16770000
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "BlueBarCloseBtn",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "BlueBarCloseBtn"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "BlueBarCloseBtn"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFButton"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "autoWidth",
+                "type": 1,
+                "value": {
+                  "hex": "01000000",
+                  "ints": [
+                    1
+                  ]
+                }
+              },
+              {
+                "key": "autoHeight",
+                "type": 1,
+                "value": {
+                  "hex": "01000000",
+                  "ints": [
+                    1
+                  ]
+                }
+              },
+              {
+                "key": "normalBackground",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "40C0A0B4-33E3-4091-AE36-918F9C09E350"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "file",
+                        "type": 8,
+                        "value": "platformres:ChatFrame\\\\BluebarCloseButton_normal.bmp"
+                      },
+                      {
+                        "key": "trans",
+                        "type": 1,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "key": "highlightBackground",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "40C0A0B4-33E3-4091-AE36-918F9C09E350"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "file",
+                        "type": 8,
+                        "value": "platformres:ChatFrame\\\\BluebarCloseButton_highlight.bmp"
+                      },
+                      {
+                        "key": "trans",
+                        "type": 1,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "key": "pushedBackground",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "40C0A0B4-33E3-4091-AE36-918F9C09E350"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "file",
+                        "type": 8,
+                        "value": "platformres:ChatFrame\\\\BluebarCloseButton_normaldown.bmp"
+                      },
+                      {
+                        "key": "trans",
+                        "type": 1,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "key": "border",
+                "type": 9,
+                "value": {
+                  "hex": "00000000000000000000000000000000",
+                  "ints": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              },
+              {
+                "key": "toolTip",
+                "type": 8,
+                "value": "$platform:CloseWindow"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "StaticLargeTitle",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "StaticLargeTitle"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "StaticLargeTitle"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFStatic"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "font",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "208308FE-CD22-4420-BF71-80396E326181"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "height",
+                        "type": 15,
+                        "value": {
+                          "hex": "0000000000002640",
+                          "ints": [
+                            0,
+                            1076232192
+                          ]
+                        }
+                      },
+                      {
+                        "key": "weight",
+                        "type": 7,
+                        "value": {
+                          "hex": "58020000",
+                          "ints": [
+                            600
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "key": "format",
+                "type": 6,
+                "value": {
+                  "hex": "10000000",
+                  "ints": [
+                    16
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "MutiLineLinkStatic",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "MutiLineLinkStatic"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "MutiLineLinkStatic"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFStatic"
+          },
+          {
+            "key": "comboConfig",
+            "type": 8,
+            "value": "LinkStatic"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "format",
+                "type": 6,
+                "value": {
+                  "hex": "10000000",
+                  "ints": [
+                    16
+                  ]
+                }
+              },
+              {
+                "key": "cursor",
+                "type": 8,
+                "value": "hand"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "SingleLineLinkStatic",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "SingleLineLinkStatic"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "SingleLineLinkStatic"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFStatic"
+          },
+          {
+            "key": "comboConfig",
+            "type": 8,
+            "value": "LinkStatic"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "cursor",
+                "type": 8,
+                "value": "hand"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "LoginPanelPreview_Std",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "LoginPanelPreview_Std"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "LoginPanelPreview_Std"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFImageStatic"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "colorize",
+                "type": 1,
+                "value": {
+                  "hex": "00000000",
+                  "ints": [
+                    0
+                  ]
+                }
+              },
+              {
+                "key": "file",
+                "type": 8,
+                "value": "platformres:ConfigCenter\\LoginPanelPreview_Std.bmp"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "LoginPanelPreview_Mini",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "LoginPanelPreview_Mini"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "LoginPanelPreview_Mini"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFImageStatic"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "colorize",
+                "type": 1,
+                "value": {
+                  "hex": "00000000",
+                  "ints": [
+                    0
+                  ]
+                }
+              },
+              {
+                "key": "file",
+                "type": 8,
+                "value": "platformres:ConfigCenter\\LoginPanelPreview_Mini.bmp"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,1401 @@
+[
+  {
+    "key": "RichFindResultCtrl",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "0BFBD0C8-507B-46dc-BC8C-D68AF3BAF298"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "RichFindResultCtrl"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "size",
+            "type": 9,
+            "value": {
+              "hex": "f601000038010000",
+              "ints": [
+                502,
+                312
+              ]
+            }
+          },
+          {
+            "key": "name",
+            "type": 8,
+            "value": "RichFindResultCtrl"
+          },
+          {
+            "key": "location",
+            "type": 9,
+            "value": {
+              "hex": "0000000000000000",
+              "ints": [
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "key": "sizeAsParent",
+            "type": 1,
+            "value": {
+              "hex": "01000000",
+              "ints": [
+                1
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "key": "children",
+        "type": 11,
+        "value": [
+          {
+            "key": "FindResultItemContainer",
+            "type": 11,
+            "value": [
+              {
+                "key": "iid",
+                "type": 8,
+                "value": "FCAA4CE1-0CCE-4D72-BC81-E95F3CCB86D9"
+              },
+              {
+                "key": "name",
+                "type": 8,
+                "value": "FindResultItemContainer"
+              },
+              {
+                "key": "properties",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "location",
+                    "type": 9,
+                    "value": {
+                      "hex": "700000007d000000",
+                      "ints": [
+                        112,
+                        125
+                      ]
+                    }
+                  },
+                  {
+                    "key": "size",
+                    "type": 9,
+                    "value": {
+                      "hex": "5000000016000000",
+                      "ints": [
+                        80,
+                        22
+                      ]
+                    }
+                  },
+                  {
+                    "key": "sizeAsParent",
+                    "type": 1,
+                    "value": {
+                      "hex": "00000000",
+                      "ints": [
+                        0
+                      ]
+                    }
+                  },
+                  {
+                    "key": "name",
+                    "type": 8,
+                    "value": "FindResultItemContainer"
+                  },
+                  {
+                    "key": "autoHeight",
+                    "type": 1,
+                    "value": {
+                      "hex": "01000000",
+                      "ints": [
+                        1
+                      ]
+                    }
+                  },
+                  {
+                    "key": "autoWidth",
+                    "type": 1,
+                    "value": {
+                      "hex": "01000000",
+                      "ints": [
+                        1
+                      ]
+                    }
+                  },
+                  {
+                    "key": "applyAnchor",
+                    "type": 1,
+                    "value": {
+                      "hex": "01000000",
+                      "ints": [
+                        1
+                      ]
+                    }
+                  },
+                  {
+                    "key": "anchor",
+                    "type": 8,
+                    "value": "TOPLEFT"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "RichFindResultItem",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "0BFBD0C8-507B-46dc-BC8C-D68AF3BAF298"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "RichFindResultItem"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "size",
+            "type": 9,
+            "value": {
+              "hex": "e401000049000000",
+              "ints": [
+                484,
+                73
+              ]
+            }
+          },
+          {
+            "key": "name",
+            "type": 8,
+            "value": "RichFindResultItem"
+          },
+          {
+            "key": "location",
+            "type": 9,
+            "value": {
+              "hex": "0000000000000000",
+              "ints": [
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "key": "autoWidth",
+            "type": 1,
+            "value": {
+              "hex": "00000000",
+              "ints": [
+                0
+              ]
+            }
+          },
+          {
+            "key": "autoHeight",
+            "type": 1,
+            "value": {
+              "hex": "00000000",
+              "ints": [
+                0
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "key": "children",
+        "type": 11,
+        "value": [
+          {
+            "key": "1",
+            "type": 11,
+            "value": [
+              {
+                "key": "iid",
+                "type": 8,
+                "value": "FCAA4CE1-0CCE-4D72-BC81-E95F3CCB86D9"
+              },
+              {
+                "key": "properties",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "size",
+                    "type": 9,
+                    "value": {
+                      "hex": "9f01000049000000",
+                      "ints": [
+                        415,
+                        73
+                      ]
+                    }
+                  },
+                  {
+                    "key": "orientation",
+                    "type": 7,
+                    "value": {
+                      "hex": "01000000",
+                      "ints": [
+                        1
+                      ]
+                    }
+                  },
+                  {
+                    "key": "autoWidth",
+                    "type": 1,
+                    "value": {
+                      "hex": "01000000",
+                      "ints": [
+                        1
+                      ]
+                    }
+                  },
+                  {
+                    "key": "autoHeight",
+                    "type": 1,
+                    "value": {
+                      "hex": "01000000",
+                      "ints": [
+                        1
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "key": "children",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "1",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "iid",
+                        "type": 8,
+                        "value": "FCAA4CE1-0CCE-4D72-BC81-E95F3CCB86D9"
+                      },
+                      {
+                        "key": "properties",
+                        "type": 11,
+                        "value": [
+                          {
+                            "key": "location",
+                            "type": 9,
+                            "value": {
+                              "hex": "2900000025000000",
+                              "ints": [
+                                41,
+                                37
+                              ]
+                            }
+                          },
+                          {
+                            "key": "size",
+                            "type": 9,
+                            "value": {
+                              "hex": "5000000016000000",
+                              "ints": [
+                                80,
+                                22
+                              ]
+                            }
+                          },
+                          {
+                            "key": "autoWidth",
+                            "type": 1,
+                            "value": {
+                              "hex": "01000000",
+                              "ints": [
+                                1
+                              ]
+                            }
+                          },
+                          {
+                            "key": "autoHeight",
+                            "type": 1,
+                            "value": {
+                              "hex": "01000000",
+                              "ints": [
+                                1
+                              ]
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "key": "children",
+                        "type": 11,
+                        "value": [
+                          {
+                            "key": "HeadContainer",
+                            "type": 11,
+                            "value": [
+                              {
+                                "key": "iid",
+                                "type": 8,
+                                "value": "A5DFF81A-B003-4967-A286-87EB38041C7C"
+                              },
+                              {
+                                "key": "name",
+                                "type": 8,
+                                "value": "HeadContainer"
+                              },
+                              {
+                                "key": "properties",
+                                "type": 11,
+                                "value": [
+                                  {
+                                    "key": "location",
+                                    "type": 9,
+                                    "value": {
+                                      "hex": "0000000000000000",
+                                      "ints": [
+                                        0,
+                                        0
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "key": "size",
+                                    "type": 9,
+                                    "value": {
+                                      "hex": "3400000034000000",
+                                      "ints": [
+                                        52,
+                                        52
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "key": "name",
+                                    "type": 8,
+                                    "value": "HeadContainer"
+                                  },
+                                  {
+                                    "key": "margin",
+                                    "type": 9,
+                                    "value": {
+                                      "hex": "05000000030000000400000000000000",
+                                      "ints": [
+                                        5,
+                                        3,
+                                        4,
+                                        0
+                                      ]
+                                    }
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "key": "Security_Report",
+                            "type": 11,
+                            "value": [
+                              {
+                                "key": "iid",
+                                "type": 8,
+                                "value": "70551436-19C4-4f25-BFC8-322D86AE1A9C"
+                              },
+                              {
+                                "key": "name",
+                                "type": 8,
+                                "value": "Security_Report"
+                              },
+                              {
+                                "key": "properties",
+                                "type": 11,
+                                "value": [
+                                  {
+                                    "key": "location",
+                                    "type": 9,
+                                    "value": {
+                                      "hex": "0000000037000000",
+                                      "ints": [
+                                        0,
+                                        55
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "key": "size",
+                                    "type": 9,
+                                    "value": {
+                                      "hex": "1700000011000000",
+                                      "ints": [
+                                        23,
+                                        17
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "key": "config",
+                                    "type": 8,
+                                    "value": "linkbutton"
+                                  },
+                                  {
+                                    "key": "reportId",
+                                    "type": 8,
+                                    "value": "76000239-785A-4D9A-A2C4-7C0C512DC45D"
+                                  },
+                                  {
+                                    "key": "autoWidth",
+                                    "type": 1,
+                                    "value": {
+                                      "hex": "01000000",
+                                      "ints": [
+                                        1
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "key": "autoHeight",
+                                    "type": 1,
+                                    "value": {
+                                      "hex": "00000000",
+                                      "ints": [
+                                        0
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "key": "texture",
+                                    "type": 8,
+                                    "value": "platformres:fingerframe\\allert.png"
+                                  },
+                                  {
+                                    "key": "anchor",
+                                    "type": 8,
+                                    "value": "CENTER"
+                                  },
+                                  {
+                                    "key": "cursor",
+                                    "type": 8,
+                                    "value": "hand"
+                                  },
+                                  {
+                                    "key": "hidden",
+                                    "type": 1,
+                                    "value": {
+                                      "hex": "01000000",
+                                      "ints": [
+                                        1
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "key": "name",
+                                    "type": 8,
+                                    "value": "Security_Report"
+                                  },
+                                  {
+                                    "key": "text",
+                                    "type": 8,
+                                    "value": "$platform:Finger_SecurityReport"
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "key": "2",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "iid",
+                        "type": 8,
+                        "value": "FCAA4CE1-0CCE-4D72-BC81-E95F3CCB86D9"
+                      },
+                      {
+                        "key": "properties",
+                        "type": 11,
+                        "value": [
+                          {
+                            "key": "location",
+                            "type": 9,
+                            "value": {
+                              "hex": "4100000000000000",
+                              "ints": [
+                                65,
+                                0
+                              ]
+                            }
+                          },
+                          {
+                            "key": "size",
+                            "type": 9,
+                            "value": {
+                              "hex": "600100002c000000",
+                              "ints": [
+                                352,
+                                44
+                              ]
+                            }
+                          },
+                          {
+                            "key": "margin",
+                            "type": 9,
+                            "value": {
+                              "hex": "03000000060000000000000000000000",
+                              "ints": [
+                                3,
+                                6,
+                                0,
+                                0
+                              ]
+                            }
+                          },
+                          {
+                            "key": "autoHeight",
+                            "type": 1,
+                            "value": {
+                              "hex": "01000000",
+                              "ints": [
+                                1
+                              ]
+                            }
+                          },
+                          {
+                            "key": "autoWidth",
+                            "type": 1,
+                            "value": {
+                              "hex": "01000000",
+                              "ints": [
+                                1
+                              ]
+                            }
+                          },
+                          {
+                            "key": "hidden",
+                            "type": 1,
+                            "value": {
+                              "hex": "00000000",
+                              "ints": [
+                                0
+                              ]
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "key": "children",
+                        "type": 11,
+                        "value": [
+                          {
+                            "key": "1",
+                            "type": 11,
+                            "value": [
+                              {
+                                "key": "iid",
+                                "type": 8,
+                                "value": "A5DFF81A-B003-4967-A286-87EB38041C7C"
+                              },
+                              {
+                                "key": "properties",
+                                "type": 11,
+                                "value": [
+                                  {
+                                    "key": "location",
+                                    "type": 9,
+                                    "value": {
+                                      "hex": "0000000000000000",
+                                      "ints": [
+                                        0,
+                                        0
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "key": "size",
+                                    "type": 9,
+                                    "value": {
+                                      "hex": "a401000010000000",
+                                      "ints": [
+                                        420,
+                                        16
+                                      ]
+                                    }
+                                  }
+                                ]
+                              },
+                              {
+                                "key": "children",
+                                "type": 11,
+                                "value": [
+                                  {
+                                    "key": "NickName",
+                                    "type": 11,
+                                    "value": [
+                                      {
+                                        "key": "iid",
+                                        "type": 8,
+                                        "value": "8120B592-654D-4F3D-82EF-0BF35DAA0943"
+                                      },
+                                      {
+                                        "key": "name",
+                                        "type": 8,
+                                        "value": "NickName"
+                                      },
+                                      {
+                                        "key": "properties",
+                                        "type": 11,
+                                        "value": [
+                                          {
+                                            "key": "location",
+                                            "type": 9,
+                                            "value": {
+                                              "hex": "0500000001000000",
+                                              "ints": [
+                                                5,
+                                                1
+                                              ]
+                                            }
+                                          },
+                                          {
+                                            "key": "size",
+                                            "type": 9,
+                                            "value": {
+                                              "hex": "010000000f000000",
+                                              "ints": [
+                                                1,
+                                                15
+                                              ]
+                                            }
+                                          },
+                                          {
+                                            "key": "reportId",
+                                            "type": 8,
+                                            "value": "DB28EE73-7261-4A41-A706-F35655E8BDF5"
+                                          },
+                                          {
+                                            "key": "name",
+                                            "type": 8,
+                                            "value": "NickName"
+                                          },
+                                          {
+                                            "key": "autoHeight",
+                                            "type": 1,
+                                            "value": {
+                                              "hex": "01000000",
+                                              "ints": [
+                                                1
+                                              ]
+                                            }
+                                          },
+                                          {
+                                            "key": "autoWidth",
+                                            "type": 1,
+                                            "value": {
+                                              "hex": "01000000",
+                                              "ints": [
+                                                1
+                                              ]
+                                            }
+                                          },
+                                          {
+                                            "key": "singleLine",
+                                            "type": 1,
+                                            "value": {
+                                              "hex": "01000000",
+                                              "ints": [
+                                                1
+                                              ]
+                                            }
+                                          },
+                                          {
+                                            "key": "anchor",
+                                            "type": 8,
+                                            "value": "TOPLEFT"
+                                          },
+                                          {
+                                            "key": "applyAnchor",
+                                            "type": 1,
+                                            "value": {
+                                              "hex": "01000000",
+                                              "ints": [
+                                                1
+                                              ]
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "key": "ViewInfo",
+                                    "type": 11,
+                                    "value": [
+                                      {
+                                        "key": "iid",
+                                        "type": 8,
+                                        "value": "8120B592-654D-4F3D-82EF-0BF35DAA0943"
+                                      },
+                                      {
+                                        "key": "name",
+                                        "type": 8,
+                                        "value": "ViewInfo"
+                                      },
+                                      {
+                                        "key": "properties",
+                                        "type": 11,
+                                        "value": [
+                                          {
+                                            "key": "location",
+                                            "type": 9,
+                                            "value": {
+                                              "hex": "2801000000000000",
+                                              "ints": [
+                                                296,
+                                                0
+                                              ]
+                                            }
+                                          },
+                                          {
+                                            "key": "size",
+                                            "type": 9,
+                                            "value": {
+                                              "hex": "3100000010000000",
+                                              "ints": [
+                                                49,
+                                                16
+                                              ]
+                                            }
+                                          },
+                                          {
+                                            "key": "config",
+                                            "type": 8,
+                                            "value": "richstatic"
+                                          },
+                                          {
+                                            "key": "reportId",
+                                            "type": 8,
+                                            "value": "38E266A3-74D0-4681-897D-6862F2AB1890"
+                                          },
+                                          {
+                                            "key": "text",
+                                            "type": 8,
+                                            "value": "$platform:Finger_ViewInfo"
+                                          },
+                                          {
+                                            "key": "autoWidth",
+                                            "type": 1,
+                                            "value": {
+                                              "hex": "01000000",
+                                              "ints": [
+                                                1
+                                              ]
+                                            }
+                                          },
+                                          {
+                                            "key": "autoHeight",
+                                            "type": 1,
+                                            "value": {
+                                              "hex": "01000000",
+                                              "ints": [
+                                                1
+                                              ]
+                                            }
+                                          },
+                                          {
+                                            "key": "name",
+                                            "type": 8,
+                                            "value": "ViewInfo"
+                                          },
+                                          {
+                                            "key": "margin",
+                                            "type": 9,
+                                            "value": {
+                                              "hex": "22010000000000000000000000000000",
+                                              "ints": [
+                                                290,
+                                                0,
+                                                0,
+                                                0
+                                              ]
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "key": "AddFrd",
+                                    "type": 11,
+                                    "value": [
+                                      {
+                                        "key": "iid",
+                                        "type": 8,
+                                        "value": "8120B592-654D-4F3D-82EF-0BF35DAA0943"
+                                      },
+                                      {
+                                        "key": "name",
+                                        "type": 8,
+                                        "value": "AddFrd"
+                                      },
+                                      {
+                                        "key": "properties",
+                                        "type": 11,
+                                        "value": [
+                                          {
+                                            "key": "location",
+                                            "type": 9,
+                                            "value": {
+                                              "hex": "6701000000000000",
+                                              "ints": [
+                                                359,
+                                                0
+                                              ]
+                                            }
+                                          },
+                                          {
+                                            "key": "size",
+                                            "type": 9,
+                                            "value": {
+                                              "hex": "3100000010000000",
+                                              "ints": [
+                                                49,
+                                                16
+                                              ]
+                                            }
+                                          },
+                                          {
+                                            "key": "config",
+                                            "type": 8,
+                                            "value": "richstatic"
+                                          },
+                                          {
+                                            "key": "reportId",
+                                            "type": 8,
+                                            "value": "437D2651-E15B-4CAD-8299-A05E8D3C84A1"
+                                          },
+                                          {
+                                            "key": "text",
+                                            "type": 8,
+                                            "value": "$platform:Button_AddBuddyFrame_AddBuddy"
+                                          },
+                                          {
+                                            "key": "autoHeight",
+                                            "type": 1,
+                                            "value": {
+                                              "hex": "01000000",
+                                              "ints": [
+                                                1
+                                              ]
+                                            }
+                                          },
+                                          {
+                                            "key": "autoWidth",
+                                            "type": 1,
+                                            "value": {
+                                              "hex": "01000000",
+                                              "ints": [
+                                                1
+                                              ]
+                                            }
+                                          },
+                                          {
+                                            "key": "margin",
+                                            "type": 9,
+                                            "value": {
+                                              "hex": "0a000000000000000000000000000000",
+                                              "ints": [
+                                                10,
+                                                0,
+                                                0,
+                                                0
+                                              ]
+                                            }
+                                          },
+                                          {
+                                            "key": "name",
+                                            "type": 8,
+                                            "value": "AddFrd"
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "key": "2",
+                            "type": 11,
+                            "value": [
+                              {
+                                "key": "iid",
+                                "type": 8,
+                                "value": "FCAA4CE1-0CCE-4D72-BC81-E95F3CCB86D9"
+                              },
+                              {
+                                "key": "properties",
+                                "type": 11,
+                                "value": [
+                                  {
+                                    "key": "location",
+                                    "type": 9,
+                                    "value": {
+                                      "hex": "0000000011000000",
+                                      "ints": [
+                                        0,
+                                        17
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "key": "size",
+                                    "type": 9,
+                                    "value": {
+                                      "hex": "2101000016000000",
+                                      "ints": [
+                                        289,
+                                        22
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "key": "orientation",
+                                    "type": 7,
+                                    "value": {
+                                      "hex": "01000000",
+                                      "ints": [
+                                        1
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "key": "autoHeight",
+                                    "type": 1,
+                                    "value": {
+                                      "hex": "01000000",
+                                      "ints": [
+                                        1
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "key": "margin",
+                                    "type": 9,
+                                    "value": {
+                                      "hex": "00000000030000000000000000000000",
+                                      "ints": [
+                                        0,
+                                        3,
+                                        0,
+                                        0
+                                      ]
+                                    }
+                                  }
+                                ]
+                              },
+                              {
+                                "key": "children",
+                                "type": 11,
+                                "value": [
+                                  {
+                                    "key": "Gender",
+                                    "type": 11,
+                                    "value": [
+                                      {
+                                        "key": "iid",
+                                        "type": 8,
+                                        "value": "CEE5ADED-CDE8-4977-AB89-F83DD988F4B2"
+                                      },
+                                      {
+                                        "key": "name",
+                                        "type": 8,
+                                        "value": "Gender"
+                                      },
+                                      {
+                                        "key": "properties",
+                                        "type": 11,
+                                        "value": [
+                                          {
+                                            "key": "location",
+                                            "type": 9,
+                                            "value": {
+                                              "hex": "1c00000000000000",
+                                              "ints": [
+                                                28,
+                                                0
+                                              ]
+                                            }
+                                          },
+                                          {
+                                            "key": "size",
+                                            "type": 9,
+                                            "value": {
+                                              "hex": "1400000000000000",
+                                              "ints": [
+                                                20,
+                                                0
+                                              ]
+                                            }
+                                          },
+                                          {
+                                            "key": "reportId",
+                                            "type": 8,
+                                            "value": "C1300598-EA5F-40B3-A3E4-9920831488D7"
+                                          },
+                                          {
+                                            "key": "autoHeight",
+                                            "type": 1,
+                                            "value": {
+                                              "hex": "01000000",
+                                              "ints": [
+                                                1
+                                              ]
+                                            }
+                                          },
+                                          {
+                                            "key": "autoWidth",
+                                            "type": 1,
+                                            "value": {
+                                              "hex": "00000000",
+                                              "ints": [
+                                                0
+                                              ]
+                                            }
+                                          },
+                                          {
+                                            "key": "name",
+                                            "type": 8,
+                                            "value": "Gender"
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "key": "Age",
+                                    "type": 11,
+                                    "value": [
+                                      {
+                                        "key": "iid",
+                                        "type": 8,
+                                        "value": "CEE5ADED-CDE8-4977-AB89-F83DD988F4B2"
+                                      },
+                                      {
+                                        "key": "name",
+                                        "type": 8,
+                                        "value": "Age"
+                                      },
+                                      {
+                                        "key": "properties",
+                                        "type": 11,
+                                        "value": [
+                                          {
+                                            "key": "location",
+                                            "type": 9,
+                                            "value": {
+                                              "hex": "8500000004000000",
+                                              "ints": [
+                                                133,
+                                                4
+                                              ]
+                                            }
+                                          },
+                                          {
+                                            "key": "size",
+                                            "type": 9,
+                                            "value": {
+                                              "hex": "1e00000016000000",
+                                              "ints": [
+                                                30,
+                                                22
+                                              ]
+                                            }
+                                          },
+                                          {
+                                            "key": "reportId",
+                                            "type": 8,
+                                            "value": "6424EF16-131B-4036-90D9-1952E0E62D31"
+                                          },
+                                          {
+                                            "key": "autoHeight",
+                                            "type": 1,
+                                            "value": {
+                                              "hex": "01000000",
+                                              "ints": [
+                                                1
+                                              ]
+                                            }
+                                          },
+                                          {
+                                            "key": "margin",
+                                            "type": 9,
+                                            "value": {
+                                              "hex": "08000000000000000000000000000000",
+                                              "ints": [
+                                                8,
+                                                0,
+                                                0,
+                                                0
+                                              ]
+                                            }
+                                          },
+                                          {
+                                            "key": "name",
+                                            "type": 8,
+                                            "value": "Age"
+                                          },
+                                          {
+                                            "key": "autoWidth",
+                                            "type": 1,
+                                            "value": {
+                                              "hex": "00000000",
+                                              "ints": [
+                                                0
+                                              ]
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "key": "Area",
+                                    "type": 11,
+                                    "value": [
+                                      {
+                                        "key": "iid",
+                                        "type": 8,
+                                        "value": "CEE5ADED-CDE8-4977-AB89-F83DD988F4B2"
+                                      },
+                                      {
+                                        "key": "name",
+                                        "type": 8,
+                                        "value": "Area"
+                                      },
+                                      {
+                                        "key": "properties",
+                                        "type": 11,
+                                        "value": [
+                                          {
+                                            "key": "location",
+                                            "type": 9,
+                                            "value": {
+                                              "hex": "eb00000008000000",
+                                              "ints": [
+                                                235,
+                                                8
+                                              ]
+                                            }
+                                          },
+                                          {
+                                            "key": "size",
+                                            "type": 9,
+                                            "value": {
+                                              "hex": "3000000016000000",
+                                              "ints": [
+                                                48,
+                                                22
+                                              ]
+                                            }
+                                          },
+                                          {
+                                            "key": "reportId",
+                                            "type": 8,
+                                            "value": "45CC084F-328D-4D84-8B30-A38A73ACE584"
+                                          },
+                                          {
+                                            "key": "autoHeight",
+                                            "type": 1,
+                                            "value": {
+                                              "hex": "01000000",
+                                              "ints": [
+                                                1
+                                              ]
+                                            }
+                                          },
+                                          {
+                                            "key": "margin",
+                                            "type": 9,
+                                            "value": {
+                                              "hex": "08000000000000000000000000000000",
+                                              "ints": [
+                                                8,
+                                                0,
+                                                0,
+                                                0
+                                              ]
+                                            }
+                                          },
+                                          {
+                                            "key": "name",
+                                            "type": 8,
+                                            "value": "Area"
+                                          },
+                                          {
+                                            "key": "autoWidth",
+                                            "type": 1,
+                                            "value": {
+                                              "hex": "01000000",
+                                              "ints": [
+                                                1
+                                              ]
+                                            }
+                                          },
+                                          {
+                                            "key": "maxAutoWidth",
+                                            "type": 7,
+                                            "value": {
+                                              "hex": "4e000000",
+                                              "ints": [
+                                                78
+                                              ]
+                                            }
+                                          },
+                                          {
+                                            "key": "endEllipsis",
+                                            "type": 1,
+                                            "value": {
+                                              "hex": "01000000",
+                                              "ints": [
+                                                1
+                                              ]
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "key": "TextRegionExtContainer",
+                            "type": 11,
+                            "value": [
+                              {
+                                "key": "iid",
+                                "type": 8,
+                                "value": "FCAA4CE1-0CCE-4D72-BC81-E95F3CCB86D9"
+                              },
+                              {
+                                "key": "name",
+                                "type": 8,
+                                "value": "TextRegionExtContainer"
+                              },
+                              {
+                                "key": "properties",
+                                "type": 11,
+                                "value": [
+                                  {
+                                    "key": "location",
+                                    "type": 9,
+                                    "value": {
+                                      "hex": "1e00000035000000",
+                                      "ints": [
+                                        30,
+                                        53
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "key": "size",
+                                    "type": 9,
+                                    "value": {
+                                      "hex": "5000000016000000",
+                                      "ints": [
+                                        80,
+                                        22
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "key": "name",
+                                    "type": 8,
+                                    "value": "TextRegionExtContainer"
+                                  },
+                                  {
+                                    "key": "autoWidth",
+                                    "type": 1,
+                                    "value": {
+                                      "hex": "01000000",
+                                      "ints": [
+                                        1
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "key": "autoHeight",
+                                    "type": 1,
+                                    "value": {
+                                      "hex": "01000000",
+                                      "ints": [
+                                        1
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "key": "margin",
+                                    "type": 9,
+                                    "value": {
+                                      "hex": "00000000050000000000000000000000",
+                                      "ints": [
+                                        0,
+                                        5,
+                                        0,
+                                        0
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "key": "maxAutoSize",
+                                    "type": 9,
+                                    "value": {
+                                      "hex": "9001000000000000",
+                                      "ints": [
+                                        400,
+                                        0
+                                      ]
+                                    }
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

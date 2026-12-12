@@ -1,0 +1,445 @@
+[
+  {
+    "key": "CustomFaceMgr_TopBarComboButton",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "CustomFaceMgr_TopBarComboButton"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "CustomFaceMgr_TopBarComboButton"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFComboButton"
+          },
+          {
+            "key": "comboConfig",
+            "type": 8,
+            "value": "combobutton"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "size",
+                "type": 9,
+                "value": {
+                  "hex": "2f00000025000000",
+                  "ints": [
+                    47,
+                    37
+                  ]
+                }
+              },
+              {
+                "key": "clrText",
+                "type": 6,
+                "value": {
+                  "hex": "301c00ff",
+                  "ints": [
+                    -16770000
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "CustomFaceMgr_TopBarButton",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "CustomFaceMgr_TopBarButton"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "CustomFaceMgr_TopBarButton"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFButton"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "highlightBackground",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "40C0A0B4-33E3-4091-AE36-918F9C09E350"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "trans",
+                        "type": 1,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "file",
+                        "type": 8,
+                        "value": "platformtheme:Button\\All_iconbutton_highlightBackground.bmp"
+                      },
+                      {
+                        "key": "coordMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "00000000",
+                          "ints": [
+                            0
+                          ]
+                        }
+                      },
+                      {
+                        "key": "drawMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "colorize",
+                        "type": 1,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "internalMargins",
+                        "type": 9,
+                        "value": {
+                          "hex": "0000000000000840000000000000084000000000000032400000000000003240",
+                          "ints": [
+                            0,
+                            1074266112,
+                            0,
+                            1074266112,
+                            0,
+                            1077018624,
+                            0,
+                            1077018624
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "key": "margin",
+                "type": 9,
+                "value": {
+                  "hex": "01000000000000000000000000000000",
+                  "ints": [
+                    1,
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              },
+              {
+                "key": "pushedBackground",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "40C0A0B4-33E3-4091-AE36-918F9C09E350"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "trans",
+                        "type": 1,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "file",
+                        "type": 8,
+                        "value": "platformtheme:Button\\all_iconbutton_pushedBackground.bmp"
+                      },
+                      {
+                        "key": "coordMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "00000000",
+                          "ints": [
+                            0
+                          ]
+                        }
+                      },
+                      {
+                        "key": "drawMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "colorize",
+                        "type": 1,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "internalMargins",
+                        "type": 9,
+                        "value": {
+                          "hex": "0000000000000840000000000000084000000000000032400000000000003240",
+                          "ints": [
+                            0,
+                            1074266112,
+                            0,
+                            1074266112,
+                            0,
+                            1077018624,
+                            0,
+                            1077018624
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "key": "size",
+                "type": 9,
+                "value": {
+                  "hex": "2f00000025000000",
+                  "ints": [
+                    47,
+                    37
+                  ]
+                }
+              },
+              {
+                "key": "normalColor",
+                "type": 6,
+                "value": {
+                  "hex": "301c00ff",
+                  "ints": [
+                    -16770000
+                  ]
+                }
+              },
+              {
+                "key": "pushedColor",
+                "type": 6,
+                "value": {
+                  "hex": "301c00ff",
+                  "ints": [
+                    -16770000
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "customfacePlusButton",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "customfacePlusButton"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "customfacePlusButton"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFButton"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "toolTip",
+                "type": 8,
+                "value": "$platform:FaceMgr_AddGroup"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "SosoFaceBubbleTip",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "SosoFaceBubbleTip"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "SosoFaceBubbleTip"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFBubbleTip"
+          },
+          {
+            "key": "comboConfig",
+            "type": 8,
+            "value": "BubbleTip"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "icon",
+                "type": 8,
+                "value": "platformres:customface\\BubbleTitleIcon.png"
+              },
+              {
+                "key": "titleFont",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "208308FE-CD22-4420-BF71-80396E326181"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "height",
+                        "type": 15,
+                        "value": {
+                          "hex": "0000000000002440",
+                          "ints": [
+                            0,
+                            1076101120
+                          ]
+                        }
+                      },
+                      {
+                        "key": "weight",
+                        "type": 7,
+                        "value": {
+                          "hex": "58020000",
+                          "ints": [
+                            600
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "key": "showCloseButton",
+                "type": 1,
+                "value": {
+                  "hex": "01000000",
+                  "ints": [
+                    1
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

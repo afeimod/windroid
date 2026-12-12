@@ -1,0 +1,1508 @@
+{
+  "source": "vxia_qq/Resource.1.41.1430/Themes/Default.rdb",
+  "sha256": "c4be15a73dcab2af5de438dbe7f7a27ec0af3b55babef532ed2384044ac8b70c",
+  "count": 250,
+  "index_end": 24780,
+  "entries": [
+    {
+      "name": "All_down_arrow.bmp",
+      "offset": 0,
+      "size": 332,
+      "sha256": "e66d0f3346fcc5f381ed6badbd062360616e111c15937ded4f1764283deafef6"
+    },
+    {
+      "name": "BubbleTip/bubbletipBL_background.bmp",
+      "offset": 332,
+      "size": 4032,
+      "sha256": "3439160123835b2460cfb7a0ebe5a065ede4b501fa22ef5f26b550f81fa97da0"
+    },
+    {
+      "name": "BubbleTip/bubbletipBR_background.bmp",
+      "offset": 4364,
+      "size": 4032,
+      "sha256": "08214840e18ebd82b8fa50025fbe7d05a0f4489c53e9f46d7ffdb6e58a5a6706"
+    },
+    {
+      "name": "BubbleTip/bubbletipLB_background.bmp",
+      "offset": 8396,
+      "size": 3564,
+      "sha256": "b939d756e5ff8ff9fa37cb7016ac8f7e76fb0c147e4736366a6e47cf1ac280d9"
+    },
+    {
+      "name": "BubbleTip/bubbletipLT_background.bmp",
+      "offset": 11960,
+      "size": 3552,
+      "sha256": "d328e7b737bb13f795f250d790b4d8edf0f014b4829c0496c848e121e2cc1d72"
+    },
+    {
+      "name": "BubbleTip/bubbletipRB_background.bmp",
+      "offset": 15512,
+      "size": 3568,
+      "sha256": "421ff41cf2e1d6e8ed93be44b58b2e7dee6a8bf6fdcf230ce3144d72c65acd20"
+    },
+    {
+      "name": "BubbleTip/bubbletipRT_background.bmp",
+      "offset": 19080,
+      "size": 3556,
+      "sha256": "cc91fd90a910fc80b84fd7308e58420f8c67879f1b1ba061928c7e61206e0468"
+    },
+    {
+      "name": "BubbleTip/bubbletipTL_background.bmp",
+      "offset": 22636,
+      "size": 4060,
+      "sha256": "b2d2a9612a3ed6d305c1f04ad0667ff9f38bc5ff653015a0fb93b756c1df1c2d"
+    },
+    {
+      "name": "BubbleTip/bubbletipTR_background.bmp",
+      "offset": 26696,
+      "size": 4048,
+      "sha256": "3329866220927f4e8d0c04ef5b52adfd16b3e1b211b4d96fcc214c7640c4b5fc"
+    },
+    {
+      "name": "BubbleTip/tips_close_mouseover.png",
+      "offset": 30744,
+      "size": 3169,
+      "sha256": "7973c45f70b49b077b19538152d15ca266a2a41097bdca6bf2472df8c4a7e8fd"
+    },
+    {
+      "name": "BubbleTip/tips_close_normal.png",
+      "offset": 33913,
+      "size": 3166,
+      "sha256": "6c657678d0da22b3841cccb389deffe9638ad586dd81c2be0bb366d15472605c"
+    },
+    {
+      "name": "Button/All_iconbutton_highlightBackground.bmp",
+      "offset": 37079,
+      "size": 692,
+      "sha256": "86b79a0d391c805afb2b033341194a247e701a85573ae18b4cef6a2a46e69049"
+    },
+    {
+      "name": "Button/CameraToolbar_BtnDown.bmp",
+      "offset": 37771,
+      "size": 712,
+      "sha256": "e5f279cd953742ad8587351a3fac0c809fe9a3021788aba613afcc354276e324"
+    },
+    {
+      "name": "Button/CameraToolbar_BtnHover.bmp",
+      "offset": 38483,
+      "size": 712,
+      "sha256": "a6844937383a5928c64563187ba8a1c4152d1a85728c3a28e6f7346ae82996bb"
+    },
+    {
+      "name": "Button/CameraToolbar_BtnNormal.bmp",
+      "offset": 39195,
+      "size": 1256,
+      "sha256": "d927d00c5c737486d042175e00298ec69f14bfa5aeb32228450056a281f7c7cf"
+    },
+    {
+      "name": "Button/FaceEditTipBtn_selected.bmp",
+      "offset": 40451,
+      "size": 712,
+      "sha256": "09cadb903d0fb0f1226c81be1189ff7df1c9bbee1e4dcb37986ef9557412e984"
+    },
+    {
+      "name": "Button/aio_bluebar_close.bmp",
+      "offset": 41163,
+      "size": 216,
+      "sha256": "c5d4e813bdc078bcb0431d3b61d29ec70e00a3454d29cfb1993107a7567a2231"
+    },
+    {
+      "name": "Button/all_iconbutton_pushedBackground.bmp",
+      "offset": 41379,
+      "size": 792,
+      "sha256": "1621e670d8087fe15adb6763c29966392e9cd64bb55819b4f24a885e80a8ddfc"
+    },
+    {
+      "name": "Button/btn_down.bmp",
+      "offset": 42171,
+      "size": 2456,
+      "sha256": "20b60dd5bbfabd6eaa88bdcaed15369b4ed7cf1646bd2e2c467caedac3417910"
+    },
+    {
+      "name": "Button/btn_focus.bmp",
+      "offset": 44627,
+      "size": 2232,
+      "sha256": "c2876364f3133fd57b5d9f5fd7faf643e394b96684648ca3d40b7f5c5123d497"
+    },
+    {
+      "name": "Button/btn_highlight.bmp",
+      "offset": 46859,
+      "size": 2388,
+      "sha256": "dd3e34cbe8909eefbb1718d13ee98959c143f16e96b74283d721a948e4c9aefb"
+    },
+    {
+      "name": "Button/btn_normal.bmp",
+      "offset": 49247,
+      "size": 1784,
+      "sha256": "1dfd87c41939df92de31ca3305b3e7f76b20b87514b25ee507c334fcd176b61b"
+    },
+    {
+      "name": "Calendar/calendar.png",
+      "offset": 51031,
+      "size": 3360,
+      "sha256": "1d1b089931a1efc68f03ed6d148907d1756637938f52d28ec3aab1edc902d969"
+    },
+    {
+      "name": "Calendar/calendar_bkg.bmp",
+      "offset": 54391,
+      "size": 7048,
+      "sha256": "27ce7a037566f29ee58832bf5bc55077d28d9445c9ef64da8a794f51963d1c98"
+    },
+    {
+      "name": "Calendar/close_button_hightlightbkg.bmp",
+      "offset": 61439,
+      "size": 476,
+      "sha256": "ef4fbaa1195d87bf71672eff55fbefeaa95c612912b02523c9e5aee12b973920"
+    },
+    {
+      "name": "Calendar/close_button_normalbkg.bmp",
+      "offset": 61915,
+      "size": 452,
+      "sha256": "c5e8636aad470011200af11e513a93d969b677d7cf5568f75ac585dbd30012c1"
+    },
+    {
+      "name": "Calendar/close_button_pushedbkg.bmp",
+      "offset": 62367,
+      "size": 496,
+      "sha256": "f5973d16f76cc09d4131fab200df28b0135f6b9dd6c9c6c914b03d684f069031"
+    },
+    {
+      "name": "Calendar/help_button_hightlightbkg.bmp",
+      "offset": 62863,
+      "size": 468,
+      "sha256": "7c45568811cf7265950c3001258ca70fcb8586caf23f24ca9e40ba27edac289a"
+    },
+    {
+      "name": "Calendar/help_button_normalbkg.bmp",
+      "offset": 63331,
+      "size": 448,
+      "sha256": "c8bc31643c870d0a53bb5ba5be155d1367a68bb3af857420a18901fc9004e349"
+    },
+    {
+      "name": "Calendar/help_button_pushedbkg.bmp",
+      "offset": 63779,
+      "size": 512,
+      "sha256": "91acc63a317124a1c95f62cdf414b0ecbc8448fcf069f51d7c84b8dea4f7346f"
+    },
+    {
+      "name": "Calendar/nextmonth_button_hightlightbkg.bmp",
+      "offset": 64291,
+      "size": 460,
+      "sha256": "b4e1a6dba47f726450ed6b8d47b4199abc75b439cddff4c54c45f80d1ea45366"
+    },
+    {
+      "name": "Calendar/nextmonth_button_normalbkg.bmp",
+      "offset": 64751,
+      "size": 440,
+      "sha256": "ca5d486260bef36b846f6cbda1072b2d1512f52fabd7ac21cace853fa7fa8ca0"
+    },
+    {
+      "name": "Calendar/nextmonth_button_pushedbkg.bmp",
+      "offset": 65191,
+      "size": 492,
+      "sha256": "d6bc8f95dade23cb5ef0fa559d25329aee26c8202227eb6cf7246e30e7c5cbe5"
+    },
+    {
+      "name": "Calendar/nextyear_button_hightlightbkg.bmp",
+      "offset": 65683,
+      "size": 460,
+      "sha256": "85fa4e5f37d55ea968383bfa718d44441d85e03a7cc261335efcd89b9b141b4d"
+    },
+    {
+      "name": "Calendar/nextyear_button_normalbkg.bmp",
+      "offset": 66143,
+      "size": 440,
+      "sha256": "52d296e8d36b24b28fdcb33298ff994f5e95fe6812b74450b8d28cb38ba847c7"
+    },
+    {
+      "name": "Calendar/nextyear_button_pushedbkg.bmp",
+      "offset": 66583,
+      "size": 492,
+      "sha256": "66fcbe1dc1a3ebd8595c2b65aa38c4f3ac51ce13e53e75120bea88e30e990f3a"
+    },
+    {
+      "name": "Calendar/premonth_button_hightlightbkg.bmp",
+      "offset": 67075,
+      "size": 460,
+      "sha256": "871bdad41cadcbcf89f9df3ab6c8bd50b11954489a7257d754620604d69f0deb"
+    },
+    {
+      "name": "Calendar/premonth_button_normalbkg.bmp",
+      "offset": 67535,
+      "size": 440,
+      "sha256": "d312dcae988204826af6fcc1e1e9ad4f8a6801a12850c18da3f2c60456314940"
+    },
+    {
+      "name": "Calendar/premonth_button_pushedbkg.bmp",
+      "offset": 67975,
+      "size": 492,
+      "sha256": "0c354af5708ae101b7f7520b75e977691b964313fff340ce07c965003cf9b5e6"
+    },
+    {
+      "name": "Calendar/preyear_button_hightlightbkg.bmp",
+      "offset": 68467,
+      "size": 460,
+      "sha256": "dedb591f411eca2745455e5ad4a1f223b5b2901a56e222b70fe7ff3207a0b0f0"
+    },
+    {
+      "name": "Calendar/preyear_button_normalbkg.bmp",
+      "offset": 68927,
+      "size": 440,
+      "sha256": "8c199b63d849b84ca92d18dfbaa2b2faecd27f9d2ffecfac095328c4e695a18d"
+    },
+    {
+      "name": "Calendar/preyear_button_pushedbkg.bmp",
+      "offset": 69367,
+      "size": 492,
+      "sha256": "ee00af71ada6164eb99eae3f04432d7e6748b6c89c82f4e4e10439b30bf27b6e"
+    },
+    {
+      "name": "CheckButton/checkbutton_checkedNormalTexture.bmp",
+      "offset": 69859,
+      "size": 368,
+      "sha256": "d49c25bfe3c5f6568bb5f70c01773000b392d9d109ef8613fd0324de1df3c84c"
+    },
+    {
+      "name": "CheckButton/checkbutton_checkedPushedTexture.bmp",
+      "offset": 70227,
+      "size": 368,
+      "sha256": "fe67ffd9b096407502ea5ad00d04f075edad09ac1081afc8fcdae2d91e8b5b17"
+    },
+    {
+      "name": "CheckButton/checkbutton_uncheckedNormalTexture.bmp",
+      "offset": 70595,
+      "size": 336,
+      "sha256": "ce37a0cb26caffd36939420f8e69d05595b14b9f1a2b740e13fbd906b2f7ae90"
+    },
+    {
+      "name": "CheckButton/checkbutton_uncheckedPushedTexture.bmp",
+      "offset": 70931,
+      "size": 336,
+      "sha256": "0abc14a59be6b3fa51ea0960576f25af3847f9a914d4ba103892133a0f7d6a3c"
+    },
+    {
+      "name": "CheckButton/halfcheckbutton_checkedNormalTexture.bmp",
+      "offset": 71267,
+      "size": 364,
+      "sha256": "8f2c00347ec088aacc1769fdb93173ac04d76680597d38308fe375e65ff5dae4"
+    },
+    {
+      "name": "CheckButton/halfcheckbutton_checkedPushedTexture.bmp",
+      "offset": 71631,
+      "size": 364,
+      "sha256": "19cb3a7b3d96044889fabf0e08b1971ef0e62625af6becbbbecb58f3c8ce9c07"
+    },
+    {
+      "name": "ComboBox/All_combobox_highlightBkg.bmp",
+      "offset": 71995,
+      "size": 592,
+      "sha256": "ac5b93a1fadc535e4f91ad2e762abe38a6c5c1c30b29328aacf1bef51d54971a"
+    },
+    {
+      "name": "ComboBox/comboboxEraseButton_Hover.png",
+      "offset": 72587,
+      "size": 3166,
+      "sha256": "e153c6cf880329890132dbf9af1ed34b4be076fc87d84bb404a78677e6d10652"
+    },
+    {
+      "name": "ComboBox/comboboxEraseButton_Normal.bmp",
+      "offset": 75753,
+      "size": 356,
+      "sha256": "001cc6fbab03884f5627d627535efdd18999dbd3392f45d7be75541138fcfe7a"
+    },
+    {
+      "name": "ComboBox/comboboxEraseButton_Push.png",
+      "offset": 76109,
+      "size": 3144,
+      "sha256": "75da683a9e75c02f9d9d84fdc39e637643427219b53de6bcf450753817e52f18"
+    },
+    {
+      "name": "ComboBox/combobox_buttonHighlightDraw.bmp",
+      "offset": 79253,
+      "size": 572,
+      "sha256": "a0b3c938d122a2328ce81d6e55e035faf65118f402d0da1e8ec9d278ac477eb0"
+    },
+    {
+      "name": "ComboBox/combobox_buttonNormalDraw.bmp",
+      "offset": 79825,
+      "size": 440,
+      "sha256": "e9bc71dad50b7f1d730f188aff34724ce91cc4715789a69e7d04a992cc13d19c"
+    },
+    {
+      "name": "ComboBox/combobox_buttonPushedDraw.bmp",
+      "offset": 80265,
+      "size": 572,
+      "sha256": "44cc24f3755c242cc6c38739f2ae62219139ecde444e36fa1b7b7936448b23e3"
+    },
+    {
+      "name": "ComboBox/combobox_normalBkg.bmp",
+      "offset": 80837,
+      "size": 592,
+      "sha256": "ac5b93a1fadc535e4f91ad2e762abe38a6c5c1c30b29328aacf1bef51d54971a"
+    },
+    {
+      "name": "ComboBox/login_inputbtn_down.bmp",
+      "offset": 81429,
+      "size": 800,
+      "sha256": "8c6ea3b5560b37d54ae16dfd9746904abcfa682a6cbef10b534afb2fbd0a9d71"
+    },
+    {
+      "name": "ComboBox/login_inputbtn_highlight.bmp",
+      "offset": 82229,
+      "size": 800,
+      "sha256": "f6690cc4f87879fb7929de41c9e8bf182b4e04c293071dff5238a51fa44befbe"
+    },
+    {
+      "name": "ComboBox/login_inputbtn_normal.bmp",
+      "offset": 83029,
+      "size": 636,
+      "sha256": "a006587612fe7f6bbde2cfcf3a9649a649c10035efd2a2e92a503ab60b4d691b"
+    },
+    {
+      "name": "Common/All_Loading_Loop.gif",
+      "offset": 83665,
+      "size": 6336,
+      "sha256": "20f6fcbd27d9fb60c66163c3de2e094afab91dbb99c8477459f58e71c20367fa"
+    },
+    {
+      "name": "Common/All_SelectedItem_itemBgHighlight.bmp",
+      "offset": 90001,
+      "size": 1396,
+      "sha256": "73b8356f3731d1f28f9ef8762a1037cb59259202e1da32c05afc72748fee4601"
+    },
+    {
+      "name": "Common/All_arrowbtn_down.bmp",
+      "offset": 91397,
+      "size": 144,
+      "sha256": "f680172c4753806851e80b4173ec678db29f0f61ca82b5b1f612d477ceb1b361"
+    },
+    {
+      "name": "Common/All_close_highlight.bmp",
+      "offset": 91541,
+      "size": 364,
+      "sha256": "287d53b12f1169e69456f132f8a1bb7aae4f9945c378ca069372f14b7638e174"
+    },
+    {
+      "name": "Common/All_close_normal.bmp",
+      "offset": 91905,
+      "size": 372,
+      "sha256": "82b87069b797ef4e1f67fe4942919624ba5e2ad11db60f5091a2d208b34123b6"
+    },
+    {
+      "name": "Config/AddGroupFrameConfig.xml.gmd",
+      "offset": 92277,
+      "size": 4134,
+      "sha256": "5b95757b540acd4c46306d59396a3cfa536aafd5483a42b07f81384bb944388d"
+    },
+    {
+      "name": "Config/AppCtrlConfig.xml.gmd",
+      "offset": 96411,
+      "size": 1920,
+      "sha256": "45b244fd0c569bd9ccd8b60d65827ee6ea2b1ab915e1584f02f4b680ca2e6c28"
+    },
+    {
+      "name": "Config/CameraConfig.xml.gmd",
+      "offset": 98331,
+      "size": 10359,
+      "sha256": "9248b7dde26aa39c246a14fb31b93c1269e856a088a98c7cdfc5718ab30898af"
+    },
+    {
+      "name": "Config/ChatFrameConfig.xml.gmd",
+      "offset": 108690,
+      "size": 61493,
+      "sha256": "6149616a2756b7e95efbdbc9dc12e88414a7ccc48ba7c7588018ddbf28bdf584"
+    },
+    {
+      "name": "Config/Config.xml.gmd",
+      "offset": 170183,
+      "size": 78017,
+      "sha256": "66341bb722901a64b442ede3c762ed7d764dc39086315f31a7c86a2879113602"
+    },
+    {
+      "name": "Config/ConfigCenterConfig.xml.gmd",
+      "offset": 248200,
+      "size": 30028,
+      "sha256": "fd0e9cd584dd3f912288bb05f57003f5c4ce8d2ad9ccb2b1ef52b3363d0d618a"
+    },
+    {
+      "name": "Config/ContactInfoFrameConfig.xml.gmd",
+      "offset": 278228,
+      "size": 30998,
+      "sha256": "43e6f0777eca6a7706f41b1e32c526894b85296f508768330fdf8391fffa62ca"
+    },
+    {
+      "name": "Config/ContactTipsConfig.xml.gmd",
+      "offset": 309226,
+      "size": 14439,
+      "sha256": "2e8859cba7ce0ad06b9f4c962c8795568fac2d92253ed9c290df463c03a45f00"
+    },
+    {
+      "name": "Config/CustomFaceMgrConfig.xml.gmd",
+      "offset": 323665,
+      "size": 3162,
+      "sha256": "9db2352e2ffbfa9a385e0573bd69bce4fb77c3134810a9b0297daa82db50047a"
+    },
+    {
+      "name": "Config/GFConfigAgent.xml.gmd",
+      "offset": 326827,
+      "size": 112402,
+      "sha256": "bf26c0bc804d6aaffd4154de53767ba5161161e41e81b9f7e403ceeeb4b15ca5"
+    },
+    {
+      "name": "Config/GroupSettingConfig.xml.gmd",
+      "offset": 439229,
+      "size": 5167,
+      "sha256": "fa8666cabc873c3c52e8882ebec76e8fa811568c5c276598120ea5c68934687c"
+    },
+    {
+      "name": "Config/InformationBoxConfig.xml.gmd",
+      "offset": 444396,
+      "size": 9560,
+      "sha256": "834fc35cd113c4158e410fbcc095b8a9cec09d98e38d4658ac41b1277603b5a4"
+    },
+    {
+      "name": "Config/LoginPanelConfig.xml.gmd",
+      "offset": 453956,
+      "size": 31038,
+      "sha256": "715b18e2ecff9bbbe862f5d25dc418083c251436c472ee034c0b1586fe1cf810"
+    },
+    {
+      "name": "Config/MainMenuFrameConfig.xml.gmd",
+      "offset": 484994,
+      "size": 6796,
+      "sha256": "3743da1e5d23613c785985b3be7d2dce25a777f9a93046cf5408f49adb627419"
+    },
+    {
+      "name": "Config/MainPanelConfig.xml.gmd",
+      "offset": 491790,
+      "size": 125105,
+      "sha256": "21cc8a4bacc3d7dc56f28c92ece14eb204c774d14125d7b7d5607fcf4cabce37"
+    },
+    {
+      "name": "Config/MsgMgrConfig.xml.gmd",
+      "offset": 616895,
+      "size": 18818,
+      "sha256": "2c4eefe75bb75897b02f774a5334516bfa96748d82598740558a6bb27b28b7d0"
+    },
+    {
+      "name": "Config/TaskTrayConfig.xml.gmd",
+      "offset": 635713,
+      "size": 5805,
+      "sha256": "e55fea63dd980638d36860106f238187d306e328249745ca48a3399405300e63"
+    },
+    {
+      "name": "Config/Theme.xml",
+      "offset": 641518,
+      "size": 10089,
+      "sha256": "97eb4613cff1481a8f3f96ccce2f14bd2c352d6c5e85df0e207a51502909fc9b"
+    },
+    {
+      "name": "FrameBorder/frameBorderEffect_mouseDownDraw.bmp",
+      "offset": 651607,
+      "size": 816,
+      "sha256": "8369a8864092cdd6eb9c9265120efd01954a44cd420a78b1bdef6e5ba21fc2e2"
+    },
+    {
+      "name": "FrameBorder/frameBorderEffect_mouseDownDraw.png",
+      "offset": 652423,
+      "size": 2931,
+      "sha256": "1b613a7ef2f5fff291d65b91e76cfb782ee23dc1b6cccbc1907421d2b9e9052f"
+    },
+    {
+      "name": "FrameBorder/frameBorderEffect_normalDraw.bmp",
+      "offset": 655354,
+      "size": 808,
+      "sha256": "b06d39ac8006465fe31900ca657371e8c4256ab0b019fcb8a1c70ea116afc92c"
+    },
+    {
+      "name": "FrameBorder/frameBorderEffect_normalDraw.png",
+      "offset": 656162,
+      "size": 2929,
+      "sha256": "89fd9227b5de747d39768647a55ba3e757753122eef71cf20d2b3a52eef0b1d4"
+    },
+    {
+      "name": "IE/IEErr.png",
+      "offset": 659091,
+      "size": 5677,
+      "sha256": "2a6445fe7f3bd0171eff625f80bb7293f3bc958c992af2dac77eb019622f2a68"
+    },
+    {
+      "name": "IE/IEErr16.png",
+      "offset": 664768,
+      "size": 3387,
+      "sha256": "812ea9b9bfa5b2c6e6d1f66502f17a508c9c4da8bf8008b774e01700f9f6f10c"
+    },
+    {
+      "name": "IE/IEErrTipCloseButton_highlight.bmp",
+      "offset": 668155,
+      "size": 244,
+      "sha256": "11e53d708e5bc4ad1d925f125b1526ef43a9311880175cee84fa014a88408ba6"
+    },
+    {
+      "name": "IE/IEErrTipCloseButton_normal.bmp",
+      "offset": 668399,
+      "size": 232,
+      "sha256": "ba6ee8093a9e11cbe2d35e22f3e236ebb2f7b6843b6641643d251139f6a55e5b"
+    },
+    {
+      "name": "IE/IEErrTipCloseButton_normaldown.bmp",
+      "offset": 668631,
+      "size": 244,
+      "sha256": "5c605f8f4a62ff91f0dc6bfd47bfc4a07ed6d046463e56516c40e083b185c4b7"
+    },
+    {
+      "name": "IE/ie_loadingGif.gif",
+      "offset": 668875,
+      "size": 14888,
+      "sha256": "603f289b507607aeea492a387d4debb9889e07655dfb0b78a0b1652c967414a9"
+    },
+    {
+      "name": "ListCtrl/All_listctrl_arrowDown.bmp",
+      "offset": 683763,
+      "size": 164,
+      "sha256": "401346eb77606158d13f1726860a37c66002ef40876e6e7a02ce6266196cd794"
+    },
+    {
+      "name": "ListCtrl/All_listctrl_arrowUp.bmp",
+      "offset": 683927,
+      "size": 164,
+      "sha256": "b60ad693784685b3796807cbb8e12c3f8c54527d31cf80bc76aa33c67598ef48"
+    },
+    {
+      "name": "ListCtrl/All_listctrl_titleBg.bmp",
+      "offset": 684091,
+      "size": 912,
+      "sha256": "073ed95bbdfbb00bf42f71f15183876d7db2d1a90ccf7bc19ac5c15f4620a814"
+    },
+    {
+      "name": "ListCtrl/All_listctrl_titleDownBg.bmp",
+      "offset": 685003,
+      "size": 976,
+      "sha256": "a90da46b1cfa734146df12c60bf0877763fa7a407e632f6356b31736b868e5dc"
+    },
+    {
+      "name": "ListCtrl/All_listctrl_titleHightLightBg.bmp",
+      "offset": 685979,
+      "size": 956,
+      "sha256": "76c286b9f102fef8c68ff1db63b6bf4e4519eac6741c1496144875e1bf7f89b4"
+    },
+    {
+      "name": "ListCtrl/All_listctrl_titleLine.png",
+      "offset": 686935,
+      "size": 2884,
+      "sha256": "e20b07406baee9fc27963350e0a9ca671c579716237a98ec29ea5000c5ba166a"
+    },
+    {
+      "name": "LoginPanelBlueBar/LoginPanelNotifyFrame_background.bmp",
+      "offset": 689819,
+      "size": 2100,
+      "sha256": "72345715d95797575d64cf86a219d57e3fa2f1ac541aef9befb4ae07160420b2"
+    },
+    {
+      "name": "LoginPanel/LoginPanel_window_windowBkg.bmp",
+      "offset": 691919,
+      "size": 22312,
+      "sha256": "566f351bc8be46b33529605aa47063114b9c0b147fd829c09110183350cc7221"
+    },
+    {
+      "name": "MainPanelSideBar_TabButton/MainPanelSideBar_TabButton_pushedHighlightBkg.bmp",
+      "offset": 714231,
+      "size": 3012,
+      "sha256": "61cf57b0d553bc08866534bc2d957cbfa985282c775c5a8c0164c152e3f5fb06"
+    },
+    {
+      "name": "MainPanelSideBar_TabButton/MainPanelSideBar_TabButton_pushedNormalBkg.bmp",
+      "offset": 717243,
+      "size": 3094,
+      "sha256": "1f2b6a1f28a8039983a07dca9c179fcaaa11376cc4eca3df6cbc6b9ab28e6c84"
+    },
+    {
+      "name": "MainPanelSideBar_TabButton/MainPanelSideBar_TabButton_pushedPushedBkg.bmp",
+      "offset": 720337,
+      "size": 3012,
+      "sha256": "61cf57b0d553bc08866534bc2d957cbfa985282c775c5a8c0164c152e3f5fb06"
+    },
+    {
+      "name": "MainPanelSideBar_TabButton/MainPanelSideBar_TabButton_unpushedHighlightBkg.bmp",
+      "offset": 723349,
+      "size": 3012,
+      "sha256": "61cf57b0d553bc08866534bc2d957cbfa985282c775c5a8c0164c152e3f5fb06"
+    },
+    {
+      "name": "MainPanelSideBar_TabButton/MainPanelSideBar_TabButton_unpushedPushedBkg.bmp",
+      "offset": 726361,
+      "size": 3012,
+      "sha256": "61cf57b0d553bc08866534bc2d957cbfa985282c775c5a8c0164c152e3f5fb06"
+    },
+    {
+      "name": "MainPanel/All_MainPanel_TabButtonBase_pushedBackground2.bmp",
+      "offset": 729373,
+      "size": 600,
+      "sha256": "760b686bf7f5b6dd3bdf452b1ccf79c4d7e42fb5831c82550708435466f52d6d"
+    },
+    {
+      "name": "MainPanel/HorizonLine_background.png",
+      "offset": 729973,
+      "size": 2997,
+      "sha256": "e391b7ba55273e7d61abb17e401d7b8c7415cc397342017fa54699ac76faf5d5"
+    },
+    {
+      "name": "MainPanel/MainMenuButton/All_MainPanel_MainMenuButton_highlight_on.png",
+      "offset": 732970,
+      "size": 4103,
+      "sha256": "d6aa528b89502fb76180b949b421fdea76b97e331db5ee7b785c0447838e2380"
+    },
+    {
+      "name": "MainPanel/MainMenuButton/MainPanel_MainMenuButton_Background_background.png",
+      "offset": 737073,
+      "size": 6268,
+      "sha256": "93bf4153c02573a1fd059ddf2b65c086da9162230e92f8d75fc838d702ef0996"
+    },
+    {
+      "name": "MainPanel/MainPanel_BottomBackgroundBluelight_background.png",
+      "offset": 743341,
+      "size": 3999,
+      "sha256": "181c0cbfb9ab107910e9a26904209f62766987c61af23a01c0cc9ac545c0ab88"
+    },
+    {
+      "name": "MainPanel/MainPanel_ContactHeadNormal_paddingDraw.png",
+      "offset": 747340,
+      "size": 3118,
+      "sha256": "dd8002b3625a0a5352b8917f0dede8a926bedd9f1f1c31366b770fac6b864823"
+    },
+    {
+      "name": "MainPanel/MainPanel_ContactHeadSelect_paddingDraw.png",
+      "offset": 750458,
+      "size": 3258,
+      "sha256": "c7a32dac5fc268c74c6b756b10f655e7dceaf301669ba6e009ad5f4de73998d7"
+    },
+    {
+      "name": "MainPanel/MainPanel_ContactMainTabButton_texture.png",
+      "offset": 753716,
+      "size": 3403,
+      "sha256": "b7024023fe389eb0c45a2772eab78a2ebffe26b02b21bf8849ac0ae617dc1933"
+    },
+    {
+      "name": "MainPanel/MainPanel_ContactMainTabButton_texture2.png",
+      "offset": 757119,
+      "size": 3512,
+      "sha256": "71071f95ebabbbfd285e14451f0bc3ba64bfb3b1bd0a8782a0c03700f56d233f"
+    },
+    {
+      "name": "MainPanel/MainPanel_Cutline_file.png",
+      "offset": 760631,
+      "size": 2997,
+      "sha256": "e391b7ba55273e7d61abb17e401d7b8c7415cc397342017fa54699ac76faf5d5"
+    },
+    {
+      "name": "MainPanel/MainPanel_FolderNode_collapseTexture.png",
+      "offset": 763628,
+      "size": 3022,
+      "sha256": "b8d7e81ccd18023d1f6517bb03546ce0ee4fb035cfe46245fdc12233cbd7b5d0"
+    },
+    {
+      "name": "MainPanel/MainPanel_FolderNode_collapseTextureHighlight.png",
+      "offset": 766650,
+      "size": 3029,
+      "sha256": "1f457d405b853027713ca7000eae3e44fdae298549dc42a1a01aca565977f25d"
+    },
+    {
+      "name": "MainPanel/MainPanel_FolderNode_expandTexture.png",
+      "offset": 769679,
+      "size": 2985,
+      "sha256": "ef52ade2e04492c70e3f5356505102a47f67b937a4c2ede89e8820368fa3946c"
+    },
+    {
+      "name": "MainPanel/MainPanel_FolderNode_expandTextureHighlight.png",
+      "offset": 772664,
+      "size": 2993,
+      "sha256": "d7fcb2bfe92908e58941b63ee9da39518b398bd8ba7be31aea3d7e636413c35d"
+    },
+    {
+      "name": "MainPanel/MainPanel_GroupMainTabButton_texture.png",
+      "offset": 775657,
+      "size": 3500,
+      "sha256": "55bb99864137cd37e0b6a7f828e48d90ea2fa7a7eb27d40db22a322bdf982c5a"
+    },
+    {
+      "name": "MainPanel/MainPanel_GroupMainTabButton_texture2.png",
+      "offset": 779157,
+      "size": 3707,
+      "sha256": "becefe1e7c33b7d9219f1164a07661ee7a78f07dff46df74655bd0f217e0960a"
+    },
+    {
+      "name": "MainPanel/MainPanel_MainFrameTitleNoActivate_file.png",
+      "offset": 782864,
+      "size": 3499,
+      "sha256": "62c5f35c4b75aa811eca36a87417c76e46c7966ab79ad88e613bf07bfa98aeda"
+    },
+    {
+      "name": "MainPanel/MainPanel_MainFrameTitle_file.png",
+      "offset": 786363,
+      "size": 3529,
+      "sha256": "2c4228c48a78ddebe4be8964dd7e97e384d6f1c44de1539a803d82a90bb6c7d6"
+    },
+    {
+      "name": "MainPanel/MainPanel_MainHeadImage_mouseOnDraw.png",
+      "offset": 789892,
+      "size": 3379,
+      "sha256": "fa2c45c6a1ba5fab142f9de86aeec8e1c7a343bb14850f0cabfc02ecefe1ecec"
+    },
+    {
+      "name": "MainPanel/MainPanel_MainHeadImage_paddingDraw.png",
+      "offset": 793271,
+      "size": 3500,
+      "sha256": "bb8e7c3cb559faa66e91677b25fdf35b8d4ceb918aed0d920603e4c33a5e9cb9"
+    },
+    {
+      "name": "MainPanel/MainPanel_MainTabBk_paddingDraw.bmp",
+      "offset": 796771,
+      "size": 828,
+      "sha256": "f697c2bdf631a091302e872e815bd3a10b4f0bff3c295bef7bd0363d27cd3235"
+    },
+    {
+      "name": "MainPanel/MainPanel_RecentMainTabButton_texture.png",
+      "offset": 797599,
+      "size": 3463,
+      "sha256": "30a2bae0b4e1a23f522abf0b9403318f4104d22699099385dcbd505054af5aaa"
+    },
+    {
+      "name": "MainPanel/MainPanel_RecentMainTabButton_texture2.png",
+      "offset": 801062,
+      "size": 3668,
+      "sha256": "54a4f0613be1789f00a364d3b693910f339667815c0800b74f5590ffb874bbee"
+    },
+    {
+      "name": "MainPanel/MainPanel_TabButtonBase_highlightBackground.bmp",
+      "offset": 804730,
+      "size": 720,
+      "sha256": "8ea38f27bf8a87615036f27c655e8ac8eec54d40d1f7e89d9cea41f16b3943f7"
+    },
+    {
+      "name": "MainPanel/MainPanel_TitleBackgroundBluelight_background.png",
+      "offset": 805450,
+      "size": 5811,
+      "sha256": "2edfde6ea4af2099e6c02d29dc4f31ad2c361316e4f4dc5d5a3654db28b811ca"
+    },
+    {
+      "name": "MainPanel/MainPanel_YellowBar_background.bmp",
+      "offset": 811261,
+      "size": 560,
+      "sha256": "8ac32a1587b1e09346e7e9d2be80d56fefa0cbc3413ebcf5447e6229b2c81e7b"
+    },
+    {
+      "name": "MainPanel/MainPanel_tabright_highlight.bmp",
+      "offset": 811821,
+      "size": 636,
+      "sha256": "6cb39d7977ff1d154634da165416d56419276810c44bdf510aaa069b3a5c5b11"
+    },
+    {
+      "name": "MainPanel/MainPanel_tabright_pushed.bmp",
+      "offset": 812457,
+      "size": 644,
+      "sha256": "7283af689b86a5b0746b46c8261d360cc0cb6183b623edc3cb12c17f18594ab0"
+    },
+    {
+      "name": "MainPanel/MainPanel_window_windowBkg.bmp",
+      "offset": 813101,
+      "size": 48836,
+      "sha256": "7101e3a68289cb2cc8f77cbded727d067322b8c61f232aaf2001083c19b768b7"
+    },
+    {
+      "name": "MainPanel/MiniBlog/MiniBlogTabLeftHighlight.png",
+      "offset": 861937,
+      "size": 2939,
+      "sha256": "0a86161dfa4cc36adfddcadfbfed45181226f5792db87ecaab49ee67b0b1167b"
+    },
+    {
+      "name": "MainPanel/MiniBlog/MiniBlogTabLeftUnPushedNormal.png",
+      "offset": 864876,
+      "size": 2959,
+      "sha256": "f6dd8b06781d18146a553e1a71c506c412b3a7cbd3fbf3ac6d5276608da4adbe"
+    },
+    {
+      "name": "MainPanel/MiniBlog/MiniBlogTabRightHighlight.png",
+      "offset": 867835,
+      "size": 2946,
+      "sha256": "570f0dc5f4a815a32346c3b907bcd29a7f0bb517aea5935ae4382e6bf815588b"
+    },
+    {
+      "name": "MainPanel/MiniBlog/MiniBlogTabRightUnPushedNormal.png",
+      "offset": 870781,
+      "size": 2975,
+      "sha256": "dfd5e12c97af9d16a67d900713d2172f0260ab384bc678508bd2b99b3dad2812"
+    },
+    {
+      "name": "MainPanel/OldBroadcast_head.png",
+      "offset": 873756,
+      "size": 3012,
+      "sha256": "5daca1599b705a1436e06ee037b678d6f513896dbe61a49ed2def9beea244d1f"
+    },
+    {
+      "name": "MainPanel/friendlist_background.jpg",
+      "offset": 876768,
+      "size": 380,
+      "sha256": "d11e2badf93c359efa9afb61c18b74971cd41472e776113dbc944a3a0ef23e19"
+    },
+    {
+      "name": "MainPanel/mainpanel_sidebar_backbtn.jpg",
+      "offset": 877148,
+      "size": 3121,
+      "sha256": "7dba5403d815491121e1a0414437c398ac42743ccb973cc4e8f380eb624e4b00"
+    },
+    {
+      "name": "MainPanel/mainpanel_sidebar_forwardbtn.jpg",
+      "offset": 880269,
+      "size": 3121,
+      "sha256": "9eef3e01257903d557add412805b19d33a72a616d0c4b648d587c6ac3aec3de7"
+    },
+    {
+      "name": "MainPanel/mainpanel_tabctrl_background.jpg",
+      "offset": 883390,
+      "size": 8524,
+      "sha256": "8942c409f1700c91f54ad22805ace4872fa69be10363ba331ca67c8382a2cbca"
+    },
+    {
+      "name": "MainPanel/search/ChatFrame_SearchContact_imageBtnRightDown.bmp",
+      "offset": 891914,
+      "size": 740,
+      "sha256": "4fe6eb51df1fb12d0f08458ec8b1f71c56c4d8447aa3ba54963912b1bd4706c0"
+    },
+    {
+      "name": "MainPanel/search/ChatFrame_SearchContact_imageBtnRightHigh.bmp",
+      "offset": 892654,
+      "size": 740,
+      "sha256": "4e074081eb12487e1f3b8337c387d3a2be5cf6d91596cb9009763fca57173761"
+    },
+    {
+      "name": "MainPanel/search/ChatFrame_SearchContact_imageBtnRightNormal.bmp",
+      "offset": 893394,
+      "size": 740,
+      "sha256": "3159da80116733fd50002b2d477a5f271a749266725306e3c7d3d1022123d102"
+    },
+    {
+      "name": "MainPanel/search/MainPanel_SearchContact_background.png",
+      "offset": 894134,
+      "size": 3756,
+      "sha256": "d048f493ed1ad1a5abe9e54a9617a45e22c4b72e929b2eaec72f1c8eebd43e79"
+    },
+    {
+      "name": "MainPanel/search/MainPanel_SearchContact_imageBtnClearDown.bmp",
+      "offset": 897890,
+      "size": 572,
+      "sha256": "da27ceb50cc6915d6e347650f1c54d2fed766fe6ed1392739bf3e76734554eb3"
+    },
+    {
+      "name": "MainPanel/search/MainPanel_SearchContact_imageBtnClearHigh.bmp",
+      "offset": 898462,
+      "size": 568,
+      "sha256": "fe0f88e8860bc99b0e41f87780e5516e021c969fb43e19657c503b6346cd20ed"
+    },
+    {
+      "name": "MainPanel/search/MainPanel_SearchContact_imageBtnClearNormal.bmp",
+      "offset": 899030,
+      "size": 564,
+      "sha256": "17a57d44d80808c148198bf1318e53e9cbaa82dce0b18d79dcc2813d3e5e8df9"
+    },
+    {
+      "name": "MainPanel/search/MainPanel_SearchContact_imageBtnRightDown.bmp",
+      "offset": 899594,
+      "size": 1868,
+      "sha256": "7ebdccd32816ec5844a1f297b973453563622b4323c6d4967f77b06da7dd2610"
+    },
+    {
+      "name": "MainPanel/search/MainPanel_SearchContact_imageBtnRightHigh.bmp",
+      "offset": 901462,
+      "size": 1868,
+      "sha256": "e1029b9f1854b41449614aef5152476f74cb37dd60f4623f9ecff71b9820fbb2"
+    },
+    {
+      "name": "MainPanel/search/MainPanel_SearchContact_imageBtnRightNormal.bmp",
+      "offset": 903330,
+      "size": 1868,
+      "sha256": "9a33940a77b90b9640f1d39ce7f65447745f2214ef5dcfcbbb1531484f590f4f"
+    },
+    {
+      "name": "MainPanel/search/MainPanel_SearchContact_imageNoInputBtnRightNormal.bmp",
+      "offset": 905198,
+      "size": 1436,
+      "sha256": "da8bb762428f4b5031cce4e2d9a9ae63fe341c28cb9eb0b9da57f03288cee8fd"
+    },
+    {
+      "name": "Menu/menuEx_background.bmp",
+      "offset": 906634,
+      "size": 8332,
+      "sha256": "b160c1e64e4c9ee71520e2c78ca94326ab653d3578b4170968d6ed6689282b7a"
+    },
+    {
+      "name": "Menu/menuItemEx_arrowTexture.bmp",
+      "offset": 914966,
+      "size": 108,
+      "sha256": "268d9b2bdcc521a1ab8717cc683436866bb25027de03f393c0b0838bc3587921"
+    },
+    {
+      "name": "Menu/menuItemEx_checkTexture.bmp",
+      "offset": 915074,
+      "size": 332,
+      "sha256": "6a52bfecb7b4c0d14773882252e39e7f44971f3d449cb5368d3531e7d0170f02"
+    },
+    {
+      "name": "Menu/menuItemEx_delHightlightTexture.bmp",
+      "offset": 915406,
+      "size": 296,
+      "sha256": "65e2adf0cddb589540fbc1905cac04d301e733b4f675e10546ac25fa76fad367"
+    },
+    {
+      "name": "Menu/menuItemEx_delTexture.bmp",
+      "offset": 915702,
+      "size": 296,
+      "sha256": "ccacc1cedcf31d28a2574a4be9f58d9c08d01821436a7c05d5b61153e389fa4d"
+    },
+    {
+      "name": "Menu/menuItemEx_seperatorDraw.bmp",
+      "offset": 915998,
+      "size": 2987,
+      "sha256": "9f0e71556e78e047c2c21a83b6cf6155bc37621b893867961355085ad54bcbfd"
+    },
+    {
+      "name": "Menu/menu_arrow_down.bmp",
+      "offset": 918985,
+      "size": 870,
+      "sha256": "0653c7546f92ada8790de8ac96f30339e1f88c1d4e453190f3d6e46461ad4631"
+    },
+    {
+      "name": "Menu/menu_arrow_up.bmp",
+      "offset": 919855,
+      "size": 870,
+      "sha256": "580e58ed16e97cf59154d6266737bc9fde2b38a6c19cefc49344492f29e9378c"
+    },
+    {
+      "name": "Menu/mune_select_bkg.bmp",
+      "offset": 920725,
+      "size": 1396,
+      "sha256": "73b8356f3731d1f28f9ef8762a1037cb59259202e1da32c05afc72748fee4601"
+    },
+    {
+      "name": "MessageBox/sysmessagebox_errorFile.png",
+      "offset": 922121,
+      "size": 6104,
+      "sha256": "d1706b0fc0036bb569dd8d3c5997e182b120dd1eb0cd791d2854a3f5ee7b7af1"
+    },
+    {
+      "name": "MessageBox/sysmessagebox_inforFile.png",
+      "offset": 928225,
+      "size": 5400,
+      "sha256": "7af1df73207dbe4cec45c3a62adec6c394da6831c270e75521a0c5ffc95fffe1"
+    },
+    {
+      "name": "MessageBox/sysmessagebox_questionFile.png",
+      "offset": 933625,
+      "size": 5670,
+      "sha256": "15521479de20999acfd6acfcd23664e8a61c97d0d46af5551ef938b55785fa11"
+    },
+    {
+      "name": "MessageBox/sysmessagebox_warningFile.png",
+      "offset": 939295,
+      "size": 5677,
+      "sha256": "2a6445fe7f3bd0171eff625f80bb7293f3bc958c992af2dac77eb019622f2a68"
+    },
+    {
+      "name": "Progress/progress_background.bmp",
+      "offset": 944972,
+      "size": 1640,
+      "sha256": "d492c10f9af7f007c10b18ce8e7a18ccce9face231bfdb946b4036d93ad01537"
+    },
+    {
+      "name": "Progress/progress_foreground.bmp",
+      "offset": 946612,
+      "size": 2596,
+      "sha256": "62adfdfd981827946bed1c9ef18fc103639d6db5194f560c9857cf84c2811a9d"
+    },
+    {
+      "name": "RadioButton/radiobutton_checkedNormalTexture.bmp",
+      "offset": 949208,
+      "size": 480,
+      "sha256": "12dd1b0739b02ed54abb3c07c280c93b6e42ddcee0b9e18d8a594458000d4d46"
+    },
+    {
+      "name": "RadioButton/radiobutton_checkedPushedTexture.bmp",
+      "offset": 949688,
+      "size": 504,
+      "sha256": "81874da50c8831f911cf7d22bd682e652180eff885b8ca2685a0e6e50740cba2"
+    },
+    {
+      "name": "RadioButton/radiobutton_uncheckedNormalTexture.bmp",
+      "offset": 950192,
+      "size": 432,
+      "sha256": "a4e97626eb55e3f91c4e1d4936ae911fc1d196f62f733e7caeab86b4cd8eb577"
+    },
+    {
+      "name": "RadioButton/radiobutton_uncheckedPushedTexture.bmp",
+      "offset": 950624,
+      "size": 452,
+      "sha256": "40a2a27bc8cde40a90cab88c6f21a5c6816e46837189c4bb0b23200176f1ecc1"
+    },
+    {
+      "name": "ScrollBar/All_horzscrollbar_arrowLeftDown.bmp",
+      "offset": 951076,
+      "size": 632,
+      "sha256": "f0fdf95c35ab94db22f2cfacae46532789df1020668eabc5f689a81cb2554aa2"
+    },
+    {
+      "name": "ScrollBar/All_horzscrollbar_arrowLeftHover.bmp",
+      "offset": 951708,
+      "size": 536,
+      "sha256": "1694cae4b853fce34f47886d4378096bcafb36a91431e2ac10d8de4b3cfa2799"
+    },
+    {
+      "name": "ScrollBar/All_horzscrollbar_arrowLeftNormal.bmp",
+      "offset": 952244,
+      "size": 548,
+      "sha256": "81a2661d72969e1ed52083e6674d315f09c52d131ca81961ea75f4c9e050e2a6"
+    },
+    {
+      "name": "ScrollBar/All_horzscrollbar_arrowRightDown.bmp",
+      "offset": 952792,
+      "size": 632,
+      "sha256": "d75d7cbed9ca56802573a0882bf0eb3232b229f7b46280d4b2a8dd1c4ba93080"
+    },
+    {
+      "name": "ScrollBar/All_horzscrollbar_arrowRightHover.bmp",
+      "offset": 953424,
+      "size": 536,
+      "sha256": "b0f2297eb76c31e52f48ea7fbd5449a0234b1bea48e591daf40ac4c030f0f7a6"
+    },
+    {
+      "name": "ScrollBar/All_horzscrollbar_arrowRightNormal.bmp",
+      "offset": 953960,
+      "size": 552,
+      "sha256": "0c56c0bcc5eaa15b5454c972578aed1a3cf388d78a1f8b7d388dc8158a42caff"
+    },
+    {
+      "name": "ScrollBar/All_horzscrollbar_barHorzDown.bmp",
+      "offset": 954512,
+      "size": 552,
+      "sha256": "986ebe0fcc4cab37e6ea1679b9179c4e54299271f38bed20f26042d343857879"
+    },
+    {
+      "name": "ScrollBar/All_horzscrollbar_barHorzHover.bmp",
+      "offset": 955064,
+      "size": 464,
+      "sha256": "1591cc2926667a47530109ad3b8a1aa847a5484e867bd68b25304bd1005ec242"
+    },
+    {
+      "name": "ScrollBar/All_horzscrollbar_barHorzNormal.bmp",
+      "offset": 955528,
+      "size": 464,
+      "sha256": "8c45e20ef485a32c6a587b5804ce4fcfde1b9f61d9f9741e71ce50eb6b7de440"
+    },
+    {
+      "name": "ScrollBar/All_horzscrollbar_bkgHorz.bmp",
+      "offset": 955992,
+      "size": 380,
+      "sha256": "e5ff8ac88189d58866555ce61195097dd91fce7215675a55c3b5e75b66858f14"
+    },
+    {
+      "name": "ScrollBar/All_vertscrollbar_arrowDownDown.bmp",
+      "offset": 956372,
+      "size": 636,
+      "sha256": "29ab6fd619370e6047ff20a72a292f0ca9e4108e602a8a01f094b2eb460b99e0"
+    },
+    {
+      "name": "ScrollBar/All_vertscrollbar_arrowDownHover.bmp",
+      "offset": 957008,
+      "size": 548,
+      "sha256": "e1f31c412b9b3ffe626f9e278f5638fbfd463642719e21e28ab9d0d2c5833af1"
+    },
+    {
+      "name": "ScrollBar/All_vertscrollbar_arrowDownNormal.bmp",
+      "offset": 957556,
+      "size": 544,
+      "sha256": "31eb9ff41708f8c57602f3d0fb9d9267287e0937774fa024395e13820743cd4b"
+    },
+    {
+      "name": "ScrollBar/All_vertscrollbar_arrowUpDown.bmp",
+      "offset": 958100,
+      "size": 636,
+      "sha256": "eec5b312e2ddef576150abe49e8bdf0fcd75a81f19deb29f2490518e08111be1"
+    },
+    {
+      "name": "ScrollBar/All_vertscrollbar_arrowUpHover.bmp",
+      "offset": 958736,
+      "size": 544,
+      "sha256": "600aa03f2e9e2492d6168c1abd4f42c24fdb5c58234e2aaa5436a70b9f78a230"
+    },
+    {
+      "name": "ScrollBar/All_vertscrollbar_arrowUpNormal.bmp",
+      "offset": 959280,
+      "size": 544,
+      "sha256": "a0540a3274e5d8312c97444e8490800cf111aeb074a19e52511f99c0f05ae799"
+    },
+    {
+      "name": "ScrollBar/All_vertscrollbar_barVertDown.bmp",
+      "offset": 959824,
+      "size": 564,
+      "sha256": "de629d42b3195ba1b377b8e086c44b55f6ad2b6a0639df73b3abe358cc4323d4"
+    },
+    {
+      "name": "ScrollBar/All_vertscrollbar_barVertHover.bmp",
+      "offset": 960388,
+      "size": 480,
+      "sha256": "c11ba330cda721212ca6bb7546df245f7f8f2cb0a638377b29778d808b8d6498"
+    },
+    {
+      "name": "ScrollBar/All_vertscrollbar_barVertNormal.bmp",
+      "offset": 960868,
+      "size": 472,
+      "sha256": "66eede9624d680f2c1080ed0597e90b5443789c5e0b67e026a161ec4ae28307c"
+    },
+    {
+      "name": "ScrollBar/All_vertscrollbar_bkgVert.bmp",
+      "offset": 961340,
+      "size": 380,
+      "sha256": "8201475aa124d478022912ab20ee56576f50efa7ab279faffbf846a76a932d59"
+    },
+    {
+      "name": "ScrollBar/richeditbottombutton_highlightBackground.bmp",
+      "offset": 961720,
+      "size": 648,
+      "sha256": "23da2a61446b02e8addd6c6129c190adbca0e1c5c68fd22dbb1dbb47747672ad"
+    },
+    {
+      "name": "ScrollBar/richeditbottombutton_normalBackground.bmp",
+      "offset": 962368,
+      "size": 644,
+      "sha256": "1f70b9c31fc31b05a10d79f4fb7603cd81912b4d13cf832a3815305815479ec6"
+    },
+    {
+      "name": "ScrollBar/richeditbottombutton_pushedBackground.bmp",
+      "offset": 963012,
+      "size": 736,
+      "sha256": "d1277c8b3fa26d8cb65f40d27f2cf3ba1d2c4761eb5d1076fe01c5707aec8b01"
+    },
+    {
+      "name": "Slider/slider_background.bmp",
+      "offset": 963748,
+      "size": 2240,
+      "sha256": "56acdec5c0cb78ed2c6d54d71c7ba0a32eb29adb47387093b80e8d17035c9711"
+    },
+    {
+      "name": "Slider/slider_dragBackground.bmp",
+      "offset": 965988,
+      "size": 3227,
+      "sha256": "457ebc5af16ab2391c1d0686695639086d9975843632881935ca26e9e5d34b48"
+    },
+    {
+      "name": "Slider/slider_foreground.bmp",
+      "offset": 969215,
+      "size": 2916,
+      "sha256": "6287789356699cb356c178ea04f3de904986a69ac077768799588f5f20bfcd5f"
+    },
+    {
+      "name": "SpinControl/spin_highlight_down.bmp",
+      "offset": 972131,
+      "size": 312,
+      "sha256": "1d416b9d50762d0770361e89357acdb4eaf38745f21698ea92b9ba1a5703be66"
+    },
+    {
+      "name": "SpinControl/spin_highlight_up.bmp",
+      "offset": 972443,
+      "size": 312,
+      "sha256": "26dde29a43e51b6df3059ede09702ecd1e2c437331abb1c02e7fa3d285af7762"
+    },
+    {
+      "name": "SpinControl/spin_normal_down.bmp",
+      "offset": 972755,
+      "size": 256,
+      "sha256": "f039924f16e6fec3f8589c7c7a027fb400fda2a07c796a7dfb481198c7409d9f"
+    },
+    {
+      "name": "SpinControl/spin_normal_up.bmp",
+      "offset": 973011,
+      "size": 256,
+      "sha256": "49ad6a65fbd228399aca4bf7061cf210926163db45a7e4f3b949331e0642c59c"
+    },
+    {
+      "name": "SpinControl/spin_pushed_down.bmp",
+      "offset": 973267,
+      "size": 312,
+      "sha256": "132a376b90e941221a6ded2b786bf3801b63216757de05fda33ffcb20e25b6cc"
+    },
+    {
+      "name": "SpinControl/spin_pushed_up.bmp",
+      "offset": 973579,
+      "size": 312,
+      "sha256": "b7faa5bae050ef99b0e0cbcb8ad3624304820daca5c5ccef11ccd4ff163dfdea"
+    },
+    {
+      "name": "SysButton/Button_close_highlightBackground.bmp",
+      "offset": 973891,
+      "size": 1868,
+      "sha256": "f6f9de9b9abcdde118bb5ac46bfac05826ac9b58f5c39e92cb5c15444c1c28c6"
+    },
+    {
+      "name": "SysButton/Button_close_pushedBackground.bmp",
+      "offset": 975759,
+      "size": 1868,
+      "sha256": "989b132abde5e1cc95c459ead1f3aa36363291ca5b7caf0e9a87b42090923b4a"
+    },
+    {
+      "name": "SysButton/Button_colse_normal.bmp",
+      "offset": 977627,
+      "size": 1408,
+      "sha256": "957003027deacffa3b7f02a18d0ead3edf711895355ca694bb7e6e9a9b8b52ed"
+    },
+    {
+      "name": "SysButton/Button_max_highlightBackground.bmp",
+      "offset": 979035,
+      "size": 976,
+      "sha256": "9304035e7ca3ad85de69bc4027f8dfb0d08d2115d51233ff8cc1103dfba0c258"
+    },
+    {
+      "name": "SysButton/Button_max_normalBackground.bmp",
+      "offset": 980011,
+      "size": 976,
+      "sha256": "8d2a9d6e966f295a8e49ada63044831737a642cdf204c842fddc0a3f673fcd7c"
+    },
+    {
+      "name": "SysButton/Button_max_pushedBackground.bmp",
+      "offset": 980987,
+      "size": 1004,
+      "sha256": "e8f8588fe1fa57db3da4a575f4e1bceae3d75ef8bfd2fdf25b20cf7947a9eb3b"
+    },
+    {
+      "name": "SysButton/Button_min_highlightBackground.bmp",
+      "offset": 981991,
+      "size": 1028,
+      "sha256": "0cc807b15eb6b10757ed62d1619c46e589339b2af5f6a1898896a13fe5afb0eb"
+    },
+    {
+      "name": "SysButton/Button_min_normalBackground.bmp",
+      "offset": 983019,
+      "size": 1044,
+      "sha256": "1399afa851f16c8ecac7f1f8c92f4f3082633d2c977932d661ceeba05b60d25d"
+    },
+    {
+      "name": "SysButton/Button_min_pushedBackground.bmp",
+      "offset": 984063,
+      "size": 1192,
+      "sha256": "e75821c2683ff33103da2933495bb89946fedaf954ee4e00adb2b8d8a9457dbd"
+    },
+    {
+      "name": "SysButton/Button_restore_highlightBackground.bmp",
+      "offset": 985255,
+      "size": 1036,
+      "sha256": "b77434eac23c74b4d3248e5709526e852f6c80ad8d307d10268f677f33ce52f6"
+    },
+    {
+      "name": "SysButton/Button_restore_normal.bmp",
+      "offset": 986291,
+      "size": 1060,
+      "sha256": "8054266947d34c952e07e8417898f4b87aad7a01836416de658d075102827a55"
+    },
+    {
+      "name": "SysButton/Button_restore_pushedBackground.bmp",
+      "offset": 987351,
+      "size": 1040,
+      "sha256": "13be5f748f396e113cc632310f4f727a3f368247ae161d38618c7558b50e083e"
+    },
+    {
+      "name": "TabCtrl/All_tabbutton_round_pushedPushedBkg.bmp",
+      "offset": 988391,
+      "size": 1112,
+      "sha256": "282fb038e6a4314c18f9d187af80335d9fcaa372031fbfc8361f678aa992f32f"
+    },
+    {
+      "name": "TabCtrl/All_tabbutton_sharp_pushedPushedBkg.bmp",
+      "offset": 989503,
+      "size": 1112,
+      "sha256": "282fb038e6a4314c18f9d187af80335d9fcaa372031fbfc8361f678aa992f32f"
+    },
+    {
+      "name": "TabCtrl/tabbutton_round_AdjustColor_seperator.png",
+      "offset": 990615,
+      "size": 2884,
+      "sha256": "e20b07406baee9fc27963350e0a9ca671c579716237a98ec29ea5000c5ba166a"
+    },
+    {
+      "name": "TabCtrl/tabbutton_round_AdjustColor_unpushedHighlightBkg.bmp",
+      "offset": 993499,
+      "size": 1186,
+      "sha256": "a050bdc2fec7ab8459fff9ff46d3b8fd27fde907d7de6960c86c08e0f0867aab"
+    },
+    {
+      "name": "TabCtrl/tabbutton_round_AdjustColor_unpushedPushedBkg.bmp",
+      "offset": 994685,
+      "size": 1190,
+      "sha256": "75c5f0fe5690a497eeb39d5692bd4dcdd7b22b508cdac9347b796060653d257f"
+    },
+    {
+      "name": "TabCtrl/tabctrl_round_background.bmp",
+      "offset": 995875,
+      "size": 1084,
+      "sha256": "2a712e6e666e7c29a47cd376fa43db5b8b77064df3d388b6ac78c98b998b07d9"
+    },
+    {
+      "name": "TabCtrl/tabctrl_sharp_background.bmp",
+      "offset": 996959,
+      "size": 1084,
+      "sha256": "2a712e6e666e7c29a47cd376fa43db5b8b77064df3d388b6ac78c98b998b07d9"
+    },
+    {
+      "name": "TipWindow/tipclosebutton_normalBackground.bmp",
+      "offset": 998043,
+      "size": 1300,
+      "sha256": "6f359d3f7035511f40097b7206372e418f5d3c2865b58d57ce27ea3fd3cf6adb"
+    },
+    {
+      "name": "TipWindow/tipclosebutton_overedBackground.bmp",
+      "offset": 999343,
+      "size": 1724,
+      "sha256": "891a34bf6b62e0018e33865a23cc9a43861535a6d65b2635fe723969758d9722"
+    },
+    {
+      "name": "TipWindow/tipclosebutton_pushedBackground.bmp",
+      "offset": 1001067,
+      "size": 1724,
+      "sha256": "49f2772ff154ac9dce08a6b7b94cf851daef68f2e0b0a277547bb8987b909b14"
+    },
+    {
+      "name": "TipWindow/tipwindow_windowBkg.bmp",
+      "offset": 1002791,
+      "size": 11936,
+      "sha256": "c3c426b959d2624e879d3c39a9021d00d729fbb6cfab7593d85d7159a0f35fe4"
+    },
+    {
+      "name": "Toolbar/All_toolbarH_backwardFile.bmp",
+      "offset": 1014727,
+      "size": 376,
+      "sha256": "81526872e73149bf9ce8520a2b2a5cfb696e457232cbd89d7ee7ea99b92ce5e9"
+    },
+    {
+      "name": "Toolbar/All_toolbarH_forwardFile.bmp",
+      "offset": 1015103,
+      "size": 376,
+      "sha256": "d180ce0ecc75856e686e6deedc17e64328239e1c9b83b4ae10a4d79cee3a448c"
+    },
+    {
+      "name": "Toolbar/DropButtonTexture.bmp",
+      "offset": 1015479,
+      "size": 460,
+      "sha256": "6894d76577eac047d5f5be238728d2fab15b0b7e0fbe3982db7d0a6800b1a35a"
+    },
+    {
+      "name": "Toolbar/tabctrl_plusBtn_plusBtnFile.bmp",
+      "offset": 1015939,
+      "size": 670,
+      "sha256": "8b4e7b7fd255f7ae7c763c3328047b33079f22b5f2ef2eae41a8743aa49db41a"
+    },
+    {
+      "name": "Toolbar/toolbarV_backwardFile.bmp",
+      "offset": 1016609,
+      "size": 870,
+      "sha256": "0653c7546f92ada8790de8ac96f30339e1f88c1d4e453190f3d6e46461ad4631"
+    },
+    {
+      "name": "Toolbar/toolbarV_forwardFile.bmp",
+      "offset": 1017479,
+      "size": 870,
+      "sha256": "580e58ed16e97cf59154d6266737bc9fde2b38a6c19cefc49344492f29e9378c"
+    },
+    {
+      "name": "Window/All_window_nostatusbar_windowBkg.bmp",
+      "offset": 1018349,
+      "size": 21796,
+      "sha256": "8fde5c1abecf129eae5930e790b0563dff6b1ed9186e49ee30859541a1c7105a"
+    },
+    {
+      "name": "Window/All_window_sizeGripFile.bmp",
+      "offset": 1040145,
+      "size": 140,
+      "sha256": "5ab1d5900a81baa8f8d310d62ac3a94e475b43294e06b75b3dd7191de764a5e1"
+    },
+    {
+      "name": "Window/All_window_windowBkg.bmp",
+      "offset": 1040285,
+      "size": 21796,
+      "sha256": "8ec581c87fd3b506a5e9151a570ae8d7da3d5e9025801a478e445df787c794db"
+    },
+    {
+      "name": "aio/aio_toolbtn_down.png",
+      "offset": 1062081,
+      "size": 3174,
+      "sha256": "262688d18fdecb966e0a18464805e96fc2f7d46d762cc3625548e75685eaf721"
+    },
+    {
+      "name": "aio/aio_toolbtn_highlight.png",
+      "offset": 1065255,
+      "size": 3236,
+      "sha256": "a98ee6bed4bd2ef12d3d11e63d6b2b649596a3d17032d47dedab664c9b936e5b"
+    },
+    {
+      "name": "aio/aio_toolbtnleft_leftdown.png",
+      "offset": 1068491,
+      "size": 3135,
+      "sha256": "5c9126192fcd573760f43ac4f4afdb47e8b9c8b5655699c6a30dca42a61c164c"
+    },
+    {
+      "name": "aio/aio_toolbtnleft_lefthighlight.png",
+      "offset": 1071626,
+      "size": 3067,
+      "sha256": "3c1c6a58e9679ef64482b1b5263313037d121fa5145a4e8c7c0986a530d52943"
+    },
+    {
+      "name": "aio/aio_toolbtnright_rightdown.png",
+      "offset": 1074693,
+      "size": 3139,
+      "sha256": "9066b20e4d08f50586c1b9fc0dbadd56231d1530226b47924da19c83a770e3ac"
+    },
+    {
+      "name": "aio/aio_toolbtnright_righthighlight.png",
+      "offset": 1077832,
+      "size": 3099,
+      "sha256": "4c194a8745855322b36b9c006acdca61be0ed2e885fa613ffe7db23ab4f69b4a"
+    },
+    {
+      "name": "aio/allbtnleft_leftdown.png",
+      "offset": 1080931,
+      "size": 2960,
+      "sha256": "1472bc40d8794814ed6cd99259c013591594aa1d7223b972cf549a1495813d0a"
+    },
+    {
+      "name": "aio/allbtnleft_lefthighlight.png",
+      "offset": 1083891,
+      "size": 2962,
+      "sha256": "99901ebad28f56ad649a7454b4fddebb40239c70aae21ff779d9b4171a848b68"
+    },
+    {
+      "name": "aio/allbtnright_rightdown.png",
+      "offset": 1086853,
+      "size": 2967,
+      "sha256": "718556416e75a5144eb3cf6912e1c85c39e5b8ff1435131ce8185105c1e29400"
+    },
+    {
+      "name": "aio/allbtnright_righthighlight.png",
+      "offset": 1089820,
+      "size": 2975,
+      "sha256": "21e3fb753f2c1143d1b345ee711be33c878df4ef7ccebaa34efe2862a5ec5d58"
+    },
+    {
+      "name": "aio/login_key_down.bmp",
+      "offset": 1092795,
+      "size": 1044,
+      "sha256": "ee32bf895ad86be162d46d4c72b967815244ae539bebb5b8aa171f376999a9a3"
+    },
+    {
+      "name": "aio/login_key_highlight.bmp",
+      "offset": 1093839,
+      "size": 916,
+      "sha256": "e3037c806bec08dcc6b06dcc6f9e40f995fa1d75f4ea05f60ad985f68f1b952e"
+    },
+    {
+      "name": "flash/error.png",
+      "offset": 1094755,
+      "size": 3282,
+      "sha256": "d3d0e8e694687d9f7b7bc92272f18dd70cad18f90a87465411621df2eaff0c87"
+    }
+  ]
+}

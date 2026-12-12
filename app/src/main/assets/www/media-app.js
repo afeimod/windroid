@@ -10,9 +10,9 @@
     playing: t('正在播放', 'Playing'), paused: t('已暂停', 'Paused'), stopped: t('已停止', 'Stopped'), ended: t('播放结束', 'Playback ended'), cancelled: t('已取消选择', 'Selection cancelled'),
     unsupported_video: t('无法解码此视频。请确认设备支持该格式，损坏、加密或未支持的媒体仍可能无法播放。', 'Cannot decode this video. Check that the device supports this format; damaged, encrypted or unsupported media may still fail.'),
     decoder_unavailable: t('设备原生视频解码器不可用，请重新打开视频或检查设备支持的格式。', 'The device native video decoder is unavailable. Reopen the video or check supported formats.'),
-    permission_denied: t('无法读取此视频，请通过“系统文件”重新选择。', 'Cannot read this video. Select it again using System files.'),
+    permission_denied: t('无法读取此视频，请重新选择视频文件。', 'Cannot read this video. Select the video file again.'),
     source_unavailable: t('无法读取视频，文件可能已移动或存储设备已断开。', 'Cannot read the video. It may have moved or its storage is disconnected.'),
-    file_too_large: t('此桌面文件太大。请从 Android 存储或系统文件中打开原始视频。', 'This desktop file is too large. Open the original video from Android storage or System files.'),
+    file_too_large: t('此桌面文件太大。请从 Android 存储中打开原始视频。', 'This desktop file is too large. Open the original video from Android storage.'),
     video_timeout: t('视频打开超时，请重新选择文件。', 'Video timed out. Select the file again.'), picker_busy: t('请先完成当前文件或权限操作。', 'Finish the current file or permission operation first.'),
     unsupported_type: t('请选择视频文件。', 'Choose a video file.'), empty_source: t('视频文件为空。', 'The video file is empty.'), video_not_ready: t('请先打开视频。', 'Open a video first.'),
     video_locked: t('播放控制已锁定，请先解锁。', 'Playback controls are locked. Unlock first.'), track_unavailable: t('此轨道暂不可用。', 'This track is unavailable.'),
@@ -39,24 +39,33 @@
     let win, sessionId = '', connecting = null, closed = false, seq = 0, frame = 0, forced = false, signature = '', timer = 0, heartbeat = 0;
     let lastState = null, loadTurn = 0, scrubbing = false, pending = false, panelMode = '', loopA = -1, itemKey = '', listSignature = '', trackSignature = '';
     const nativeControls = [], optionInputs = new Map();
-    const button = (parent, label, fn, needsReady = false, native = true) => {
-      const b = E('button', 'xp-button', label); b.type = 'button'; b.onclick = fn; parent.append(b);
+    const iconPaths = {
+      open: 'M3 5h7l2 2h9v12H3z M3 9h18', files: 'M4 4h10l2 2h4v14H4z M7 10h10 M7 14h7', settings: 'M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z M12 2v3 M12 19v3 M4.9 4.9 7 7 M17 17l2.1 2.1 M2 12h3 M19 12h3 M4.9 19.1 7 17 M17 7l2.1-2.1', playlist: 'M4 6h12 M4 12h12 M4 18h12 M19 5v13 M19 18a2 2 0 1 1-2-2', fullscreen: 'M4 9V4h5 M15 4h5v5 M20 15v5h-5 M9 20H4v-5', exit: 'M9 4v5H4 M20 9h-5V4 M15 20v-5h5 M4 15h5v5', lock: 'M5 10h14v11H5z M8 10V7a4 4 0 0 1 8 0v3', unlock: 'M5 10h14v11H5z M8 10V7a4 4 0 0 1 7-3', close: 'M5 5l14 14 M19 5 5 19', previous: 'M6 5v14 M19 6 9 12l10 6z', play: 'M7 4v16l13-8z', pause: 'M7 5h4v14H7z M15 5h4v14h-4z', stop: 'M5 5h14v14H5z', next: 'M18 5v14 M5 6l10 6-10 6z', pointA: 'M4 19 12 4l8 15z M9 14h6', pointB: 'M6 4h8a4 4 0 0 1 0 8H6z M6 12h9a4 4 0 0 1 0 8H6z', clear: 'M5 5l14 14 M19 5 5 19', subtitles: 'M3 5h18v14H3z M6 10h5 M13 10h5 M6 14h3 M12 14h6', reset: 'M4 11a8 8 0 1 1 2 6 M4 5v6h6'
+    };
+    const button = (parent, label, fn, needsReady = false, native = true, icon = '') => {
+      const b = E('button', 'xp-button app-video-action', ''); b.type = 'button';
+      if (icon && iconPaths[icon]) { const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); svg.setAttribute('viewBox', '0 0 24 24'); svg.setAttribute('aria-hidden', 'true'); svg.classList.add('app-video-icon'); const path = document.createElementNS('http://www.w3.org/2000/svg', 'path'); path.setAttribute('d', iconPaths[icon]); svg.append(path); b.append(svg); }
+      const caption = E('span', 'app-video-action-label', label); b.append(caption); b.setAttribute('aria-label', label); b.title = label; b.onclick = fn; parent.append(b);
       if (native) nativeControls.push({ node: b, needsReady }); return b;
     };
-    const openButton = button(toolbar, t('打开视频…', 'Open video…'), () => perform('pick'));
-    const systemButton = button(toolbar, t('系统文件…', 'System files…'), () => perform('pickDocument'));
-    const settingsButton = button(toolbar, t('设置', 'Settings'), () => togglePanel('settings'), false, false);
-    const listButton = button(toolbar, t('播放列表', 'Playlist'), () => togglePanel('playlist'), false, false);
-    const fullscreen = button(toolbar, t('全屏', 'Fullscreen'), () => { togglePanel(''); win.setDesktopFullscreen(!win.desktopFullscreen); schedule(true); }, false, false);
-    const lockButton = button(toolbar, t('锁定', 'Lock'), () => perform('lock', { locked: !lastState?.locked }), false, false);
-    button(toolbar, t('关闭', 'Close'), () => win.close(), false, false);
-    const previous = button(transport, t('上一项', 'Previous'), () => perform('previous'), true);
-    const play = button(transport, t('播放', 'Play'), () => perform(lastState?.playing ? 'pause' : 'play'), true);
-    button(transport, t('停止', 'Stop'), () => perform('stop'), true);
-    const next = button(transport, t('下一项', 'Next'), () => perform('next'), true);
-    const aButton = button(transport, t('设 A 点', 'Set A'), () => { loopA = Number(lastState?.positionMs) || 0; render(); }, true, false);
-    const bButton = button(transport, t('设 B 点', 'Set B'), () => perform('setLoop', { aMs: loopA, bMs: Number(lastState?.positionMs) || 0 }), true);
-    const clearLoop = button(transport, t('清除 A-B', 'Clear A-B'), () => { loopA = -1; perform('setLoop', { aMs: -1, bMs: -1 }); }, true);
+    const updateButton = (b, label, icon) => {
+      b.querySelector('.app-video-action-label').textContent = label;
+      b.querySelector('path')?.setAttribute('d', iconPaths[icon]);
+      b.setAttribute('aria-label', label); b.title = label;
+    };
+    const openButton = button(toolbar, t('打开视频…', 'Open video…'), () => perform('pick'), false, true, 'open');
+    const settingsButton = button(toolbar, t('设置', 'Settings'), () => togglePanel('settings'), false, false, 'settings');
+    const listButton = button(toolbar, t('播放列表', 'Playlist'), () => togglePanel('playlist'), false, false, 'playlist');
+    const fullscreen = button(toolbar, t('全屏', 'Fullscreen'), () => { togglePanel(''); win.setDesktopFullscreen(!win.desktopFullscreen); schedule(true); }, false, false, 'fullscreen');
+    const lockButton = button(toolbar, t('锁定', 'Lock'), () => perform('lock', { locked: !lastState?.locked }), false, false, 'lock');
+    button(toolbar, t('关闭', 'Close'), () => win.close(), false, false, 'close');
+    const previous = button(transport, t('上一项', 'Previous'), () => perform('previous'), true, true, 'previous');
+    const play = button(transport, t('播放', 'Play'), () => perform(lastState?.playing ? 'pause' : 'play'), true, true, 'play');
+    button(transport, t('停止', 'Stop'), () => perform('stop'), true, true, 'stop');
+    const next = button(transport, t('下一项', 'Next'), () => perform('next'), true, true, 'next');
+    const aButton = button(transport, t('设 A 点', 'Set A'), () => { loopA = Number(lastState?.positionMs) || 0; render(); }, true, false, 'pointA');
+    const bButton = button(transport, t('设 B 点', 'Set B'), () => perform('setLoop', { aMs: loopA, bMs: Number(lastState?.positionMs) || 0 }), true, true, 'pointB');
+    const clearLoop = button(transport, t('清除 A-B', 'Clear A-B'), () => { loopA = -1; perform('setLoop', { aMs: -1, bMs: -1 }); }, true, true, 'clear');
     const loopLabel = E('span', 'app-video-loop'); transport.append(loopLabel);
     seek.type = 'range'; seek.min = '0'; seek.max = '0'; seek.step = '1000'; seek.value = '0'; seek.setAttribute('aria-label', t('播放进度', 'Playback position')); seekRow.append(seek, clock);
 
@@ -99,7 +108,7 @@
     function trackField(label, input, action) { const row = E('label', 'app-video-field'); input.setAttribute('aria-label', label); input.onchange = () => perform(action, { trackId: Number(input.value) }); row.append(E('span', '', label), input); settings.append(row); }
     trackField(t('音轨', 'Audio track'), audioTrack, 'audioTrack');
     heading(settings, t('字幕', 'Subtitles'));
-    const subtitleButton = button(settings, t('载入外挂字幕…', 'Load external subtitles…'), () => perform('pickSubtitle'), true);
+    const subtitleButton = button(settings, t('载入外挂字幕…', 'Load external subtitles…'), () => perform('pickSubtitle'), true, true, 'subtitles');
     trackField(t('字幕轨', 'Subtitle track'), subtitleTrack, 'subtitleTrack');
     field(settings, 'subtitleDelayMs', t('外挂字幕延迟（毫秒）', 'External subtitle delay (ms)'), 'number', null, -600000, 600000, 100);
     field(settings, 'subtitleSize', t('字幕字号', 'Subtitle size'), 'number', null, 12, 60, 1);
@@ -109,9 +118,9 @@
     heading(settings, t('操作帮助', 'Controls'));
     settings.append(E('p', 'app-video-note', t('画面双击：播放/暂停；横滑：定位；左侧上下滑：亮度；右侧上下滑：音量。键盘：空格播放，←/→ 10 秒，↑/↓ 音量，M 静音，F 全屏，Esc 退出全屏，N/P 上下项。锁定后用顶部“解锁”恢复控制。', 'Double-tap: play/pause. Swipe horizontally: seek. Swipe left side vertically: brightness; right side: volume. Keys: Space play, ←/→ 10 seconds, ↑/↓ volume, M mute, F fullscreen, Esc exit fullscreen, N/P next/previous. Use Unlock above to restore locked controls.')));
     const engineLabel = E('p', 'app-video-note'); settings.append(engineLabel);
-    button(settings, t('恢复播放器默认设置', 'Reset player settings'), () => perform('configure', { options: { ...defaults } }));
+    button(settings, t('恢复播放器默认设置', 'Reset player settings'), () => perform('configure', { options: { ...defaults } }), false, true, 'reset');
     heading(library, t('当前播放列表', 'Current playlist'));
-    library.append(E('p', 'app-video-note', t('“打开视频”或“系统文件”支持多选，并替换当前列表。桌面单文件打开会创建单项列表。', 'Open video or System files supports multiple selection and replaces the current playlist. Opening one desktop file creates a single-item list.')));
+    library.append(E('p', 'app-video-note', t('“打开视频”支持多选，并替换当前列表。桌面单文件打开会创建单项列表。', 'Open video supports multiple selection and replaces the current playlist. Opening one desktop file creates a single-item list.')));
     const filter = E('input', 'app-video-filter'); filter.type = 'search'; filter.placeholder = t('搜索文件名', 'Search filenames'); filter.setAttribute('aria-label', filter.placeholder);
     const list = E('div', 'app-video-items'); list.setAttribute('role', 'list'); library.append(filter, list); filter.oninput = () => renderPlaylist(true);
 
@@ -151,10 +160,10 @@
       aButton.disabled = pending || locked || !s.ready; bButton.disabled = pending || locked || !s.ready || loopA < 0;
       clearLoop.disabled = pending || locked || !(loopA >= 0 || s.loop?.aMs >= 0);
       seek.disabled = pending || locked || !s.ready || duration <= 0;
-      play.textContent = s.playing ? t('暂停', 'Pause') : t('播放', 'Play'); seek.max = String(duration);
+      updateButton(play, s.playing ? t('暂停', 'Pause') : t('播放', 'Play'), s.playing ? 'pause' : 'play'); seek.max = String(duration);
       if (!scrubbing) seek.value = String(Math.min(duration, position)); clock.textContent = time(scrubbing ? seek.value : position) + ' / ' + time(duration);
-      lockButton.disabled = pending || !sessionId; lockButton.textContent = locked ? t('解锁', 'Unlock') : t('锁定', 'Lock'); lockButton.setAttribute('aria-pressed', String(locked));
-      fullscreen.textContent = win?.desktopFullscreen ? t('退出全屏', 'Exit fullscreen') : t('全屏', 'Fullscreen'); fullscreen.disabled = locked;
+      lockButton.disabled = pending || !sessionId; updateButton(lockButton, locked ? t('解锁', 'Unlock') : t('锁定', 'Lock'), locked ? 'unlock' : 'lock'); lockButton.setAttribute('aria-pressed', String(locked));
+      updateButton(fullscreen, win?.desktopFullscreen ? t('退出全屏', 'Exit fullscreen') : t('全屏', 'Fullscreen'), win?.desktopFullscreen ? 'exit' : 'fullscreen'); fullscreen.disabled = locked;
       const opts = { ...defaults, ...s.options };
       for (const [key, input] of optionInputs) {
         if (document.activeElement === input) continue;
@@ -225,7 +234,7 @@
       const key = JSON.stringify({ ...payload, seq: 0 }); if (force || key !== signature) { signature = key; post('videoLayout', payload).catch(showError); }
       renderFullscreen();
     }
-    function renderFullscreen() { root.dataset.fullscreen = String(!!win?.desktopFullscreen); fullscreen.textContent = win?.desktopFullscreen ? t('退出全屏', 'Exit fullscreen') : t('全屏', 'Fullscreen'); }
+    function renderFullscreen() { root.dataset.fullscreen = String(!!win?.desktopFullscreen); updateButton(fullscreen, win?.desktopFullscreen ? t('退出全屏', 'Exit fullscreen') : t('全屏', 'Fullscreen'), win?.desktopFullscreen ? 'exit' : 'fullscreen'); }
     function schedule(force = false) { forced = forced || force === true; if (!frame) frame = requestAnimationFrame(() => { frame = 0; const force = forced; forced = false; layout(force); }); }
     const onVideo = event => { const d = event.detail; if (closed || !d || d.sessionId !== sessionId) return; if (d.event === 'focus') win.focus(); else if (d.event === 'cancelled') bar.textContent = text('cancelled'); else if (d.event === 'exitFullscreen') { if (win.desktopFullscreen) { win.setDesktopFullscreen(false); schedule(true); } } else if (d.state) state(d.state); };
     const pointer = event => { const d = event.detail; if (closed || !sessionId || !d || d.type !== 'click' || lastState?.locked && !win.desktopFullscreen) return; const r = slot.getBoundingClientRect(); if (d.x >= r.left && d.x <= r.right && d.y >= r.top && d.y <= r.bottom) post('videoInput', { sessionId, action: 'click', x: d.x, y: d.y }).catch(showError); };

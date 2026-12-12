@@ -49,8 +49,7 @@ test('native video opens opaque large storage entries and controls play, pause a
   await player(page).locator('.app-video-seek').evaluate(el => { el.value = '45000'; el.dispatchEvent(new Event('change', { bubbles: true })); });
   await expect.poll(async () => (await calls(page)).some(m => m.action === 'seek' && m.positionMs === 45000)).toBe(true);
   await expect(player(page).locator('.app-video-time')).toHaveText('00:45 / 02:00');
-  await player(page).getByRole('button', { name: '系统文件…' }).click();
-  await expect.poll(async () => (await calls(page)).some(m => m.action === 'pickDocument')).toBe(true);
+  await expect(player(page).getByRole('button', { name: '系统文件…' })).toHaveCount(0);
   await player(page).locator('.app-toolbar').getByRole('button', { name: '关闭', exact: true }).click();
   await expect.poll(async () => (await calls(page)).some(m => m.action === 'detach' && m.sessionId === 'native-video-session')).toBe(true);
 });
@@ -251,4 +250,31 @@ test('locked fullscreen still forwards native clicks while locked window blocks 
   const normalBox = await p.locator('.app-video-stage').boundingBox();
   await p.locator('.app-video-stage').dispatchEvent('xp:desktop-pointer', { detail: { type: 'click', x: normalBox.x + normalBox.width / 2, y: normalBox.y + normalBox.height / 2 } });
   await expect.poll(async () => (await calls(page)).filter(m => m.type === 'videoInput').length).toBe(1);
+});
+
+
+test('action icons remain visible and change with playback and lock state', async ({ page }) => {
+  await openMovie(page);
+  const p = player(page);
+  const pause = p.getByRole('button', { name: '暂停', exact: true });
+  const pausePath = await pause.locator('path').getAttribute('d');
+  await expect(pause.locator('svg')).toBeVisible();
+  await pause.click();
+  const play = p.getByRole('button', { name: '播放', exact: true });
+  await expect(play).toBeEnabled();
+  await expect(play.locator('svg')).toBeVisible();
+  expect(await play.locator('path').getAttribute('d')).not.toBe(pausePath);
+  const lock = p.getByRole('button', { name: '锁定', exact: true });
+  const lockPath = await lock.locator('path').getAttribute('d');
+  await lock.click();
+  const unlock = p.getByRole('button', { name: '解锁', exact: true });
+  await expect(unlock).toBeEnabled();
+  await expect(unlock.locator('svg')).toBeVisible();
+  expect(await unlock.locator('path').getAttribute('d')).not.toBe(lockPath);
+  await unlock.click();
+  await p.getByRole('button', { name: '设置', exact: true }).click();
+  for (const action of await p.locator('.app-video-action:visible').all()) {
+    await expect(action.locator('svg')).toBeVisible();
+    expect(await action.getAttribute('aria-label')).toBeTruthy();
+  }
 });

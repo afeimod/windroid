@@ -1,0 +1,216 @@
+[
+  {
+    "key": "MainFrame",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "5EF9D731-6286-480c-9084-7EED19371A70"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "MainFrame"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "MainFrame"
+          },
+          {
+            "key": "config",
+            "type": 8,
+            "value": "LoginPanel_window"
+          },
+          {
+            "key": "location",
+            "type": 9,
+            "value": {
+              "hex": "9300000037000000",
+              "ints": [
+                147,
+                55
+              ]
+            }
+          },
+          {
+            "key": "size",
+            "type": 9,
+            "value": {
+              "hex": "eb00000058020000",
+              "ints": [
+                235,
+                600
+              ]
+            }
+          },
+          {
+            "key": "minSize",
+            "type": 9,
+            "value": {
+              "hex": "eb00000049010000",
+              "ints": [
+                235,
+                329
+              ]
+            }
+          },
+          {
+            "key": "toolWindow",
+            "type": 1,
+            "value": {
+              "hex": "00000000",
+              "ints": [
+                0
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "key": "children",
+        "type": 11,
+        "value": [
+          {
+            "key": "MainFrameTitle",
+            "type": 11,
+            "value": [
+              {
+                "key": "iid",
+                "type": 8,
+                "value": "A280366E-B916-4930-9027-24D7F60134F3"
+              },
+              {
+                "key": "name",
+                "type": 8,
+                "value": "MainFrameTitle"
+              },
+              {
+                "key": "properties",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "name",
+                    "type": 8,
+                    "value": "MainFrameTitle"
+                  },
+                  {
+                    "key": "location",
+                    "type": 9,
+                    "value": {
+                      "hex": "0600000004000000",
+                      "ints": [
+                        6,
+                        4
+                      ]
+                    }
+                  },
+                  {
+                    "key": "config",
+                    "type": 8,
+                    "value": "MainPanel_MainFrameTitle"
+                  },
+                  {
+                    "key": "zOrder",
+                    "type": 7,
+                    "value": {
+                      "hex": "f8ffffff",
+                      "ints": [
+                        -8
+                      ]
+                    }
+                  },
+                  {
+                    "key": "size",
+                    "type": 9,
+                    "value": {
+                      "hex": "690000000f000000",
+                      "ints": [
+                        105,
+                        15
+                      ]
+                    }
+                  },
+                  {
+                    "key": "colorize",
+                    "type": 1,
+                    "value": {
+                      "hex": "01000000",
+                      "ints": [
+                        1
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "key": "attachParam",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "client",
+                    "type": 7,
+                    "value": {
+                      "hex": "00000000",
+                      "ints": [
+                        0
+                      ]
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "BanAltSpace",
+            "type": 11,
+            "value": [
+              {
+                "key": "iid",
+                "type": 8,
+                "value": "CEE5ADED-CDE8-4977-AB89-F83DD988F4B2"
+              },
+              {
+                "key": "name",
+                "type": 8,
+                "value": "BanAltSpace"
+              },
+              {
+                "key": "properties",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "name",
+                    "type": 8,
+                    "value": "BanAltSpace"
+                  },
+                  {
+                    "key": "location",
+                    "type": 9,
+                    "value": {
+                      "hex": "9cffffff9cffffff",
+                      "ints": [
+                        -100,
+                        -100
+                      ]
+                    }
+                  },
+                  {
+                    "key": "shortcut",
+                    "type": 8,
+                    "value": "ALT+SPACE"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

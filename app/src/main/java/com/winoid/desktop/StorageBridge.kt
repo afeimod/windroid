@@ -86,6 +86,37 @@ internal class StorageBridge(
             }
             "storageList" -> schedule(type, requestId, reply) { list(message) }
             "storageRead" -> schedule(type, requestId, reply) { read(message) }
+            "storageArchive", "storagePeIcon" -> schedule(type, requestId, reply) {
+                if (type == "storageArchive" && message.optString("action") != "list") throw Failure("read_only")
+                requireConnection(message)
+                val source = requireEntry(message)
+                if (source.directory) throw Failure("is_directory")
+                val extension = source.name.substringAfterLast('.', "bin").takeIf { it.matches(Regex("[A-Za-z0-9]{1,8}")) } ?: "bin"
+                val temporary = java.io.File.createTempFile("archive-preview-", ".$extension", activity.cacheDir)
+                try {
+                    activity.contentResolver.openInputStream(source.uri)?.use { input -> temporary.outputStream().use { output ->
+                        val buffer = ByteArray(65536); var total = 0L; val started = System.nanoTime()
+                        while (true) {
+                            requireConnection(message)
+                            if (Thread.currentThread().isInterrupted || (System.nanoTime() - started) / 1000000 > 120000) throw Failure("archive_limit")
+                            val count = input.read(buffer); if (count < 0) break
+                            total += count; if (total > 512L * 1024 * 1024) throw Failure("archive_limit")
+                            output.write(buffer, 0, count)
+                        }
+                    } } ?: throw Failure("storage_unavailable")
+                    if (type == "storagePeIcon") {
+                        val icon = PeIconExtractor.extract(temporary)
+                        JSONObject().put("available", icon != null).apply { if (icon != null) {
+                            put("mime", icon.mime); put("encoding", "base64"); put("base64", Base64.encodeToString(icon.bytes, Base64.NO_WRAP)); put("source", icon.source)
+                        } }
+                    } else {
+                        val summary = ArchiveEngine.list(temporary, active = { requireConnection(message); Unit })
+                        JSONObject().put("format", summary.format).put("session", message.getString("session"))
+                            .put("items", JSONArray().apply { summary.items.forEach { put(JSONObject().put("name", it.name).put("size", it.size).put("directory", it.directory)) } })
+                    }
+                } catch (failure: ArchiveEngine.Failure) { throw Failure(failure.code) }
+                finally { temporary.delete() }
+            }
             "storageCreate", "storageRename", "storageCopy", "storageMove", "storageDelete", "storageOpen" ->
                 send(reply, requestId, type, error = "read_only")
             else -> return false

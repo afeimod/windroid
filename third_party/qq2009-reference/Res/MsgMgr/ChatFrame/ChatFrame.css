@@ -1,0 +1,36 @@
+BODY
+{
+ 	font-size:8.5pt;
+	margin:2px;
+	margin-left:0px;
+	overflow-x: hidden;
+}
+
+TD
+{
+	font-size:8.5pt;
+	border:1px solid;
+}
+
+.pageDiv
+{
+	overflow-x: hidden; 
+	width: 100%;
+	 height: 100%
+}
+
+.msgContentDiv
+{	
+	float:top;
+	margin-top:5px;
+	padding-left:20px;
+	width:300px;
+	overflow-x: hidden;
+}
+
+.sysmsgContentDiv
+{	
+	float:top;
+	margin-top:5px;
+	padding-left:10px;
+}

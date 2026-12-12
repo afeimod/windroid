@@ -1,0 +1,988 @@
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<title>QQ消息管理器</title>
+
+<script language="javascript">
+
+var last;
+var lastkeysel;
+var iever = 5;
+var g_itemcount = 0;
+var clr_selbackground ;
+var clr_borderclr1;
+var clr_borderclr2;
+var clr_selborder;
+var multiselidlist = "";
+var g_notify = true;
+var g_gotoBottom = false;
+
+function OnThemeColorChange()
+{		 
+     clr_selbackground = external.GetColor("#DCF6FF");
+     clr_borderclr1      = external.GetColor("#FAFBFB");
+     clr_borderclr2      = external.GetColor("#F5F8FA");
+     clr_selborder =   external.GetColor("#B2D6F0");
+
+   try
+   {
+       with(document.body.style)
+       { 
+        scrollbar3dLightColor=external.GetColor("#BAC7DB") ;
+        scrollbarArrowColor=external.GetColor("#81B0D4"); 
+        scrollbarDarkShadowColor=external.GetColor("#FFFFFF") ;
+        scrollbarFaceColor=external.GetColor("#F5F8FC") ;
+        scrollbarHighlightColor=external.GetColor("#FFFFFF" );
+        scrollbarShadowColor=external.GetColor("#BAC7DB") ;
+        scrollbarTrackColor=external.GetColor("#F4F7FA" );
+     } 
+       if (iever > 5)
+        {
+    	    if (ItemTable.rows.length > 0)
+   	   {
+   		for(i=0;i<ItemTable.rows.length;i++)
+    		{
+			if (last == ItemTable.rows[i])
+            			 {
+                			ItemTable.rows[i].style.backgroundColor=clr_selbackground;
+				            if (ItemTable.rows[i].cells.length >0)
+				            {
+				                ItemTable.rows[i].cells[0].style.cssText="border:1px "+clr_selborder+" solid;";
+				            }
+             			}
+			else
+          	{
+          		    var bkIndex = ItemTable.rows[i].bkIndex;
+          		     var bdclr = clr_borderclr1;
+                        if (bkIndex == 2) 
+                        {
+	                        bdclr = clr_borderclr2;
+    	                }
+	   			        ItemTable.rows[i].style.backgroundColor=bdclr;
+	   			        ItemTable.rows[i].style.borderColor=bdclr;
+				        if (ItemTable.rows[i].cells.length >0){ItemTable.rows[i].cells[0].style.cssText="border:1px "+bdclr+" solid;";}
+               }
+		}
+	}
+    }
+   }catch(e){}
+}
+
+function GetRealRow(rowObj)
+{
+   if(rowObj != null)
+   {
+     return rowObj.rowIndex;
+     }
+   
+   return 0;
+}
+
+function OnClickReply(bsType, bsKey)
+{
+	external.OnClickReply(bsType, bsKey);
+}
+
+function OnDisposeItem(rowObj)
+{
+var index = GetRealRow(rowObj)
+   external.OnDisposeItem(index);
+}
+
+function OnDbClickItem(rowObj)
+{
+   var index = GetRealRow(rowObj)
+   external.ClickItem(index);
+}
+
+function OnMouseTrackIn(rowObj)
+{
+    if (rowObj.all.tn.all.tv != null)
+    {
+        rowObj.all.tn.all.tv.style.visibility='visible';
+    }
+    if (rowObj.all.tn.all.tv_reply != null)
+    {
+        rowObj.all.tn.all.tv_reply.style.visibility='visible';
+    }
+}
+
+function OnMouseTrackOut(rowObj)
+{
+  if (rowObj.all.tn.all.tv != null)
+  {
+     rowObj.all.tn.all.tv.style.visibility='hidden';
+  }
+  if (rowObj.all.tn.all.tv_reply != null)
+  {
+    rowObj.all.tn.all.tv_reply.style.visibility='hidden';
+  }
+}
+
+function AddToMultiSel(rowObj,bCheck)
+{   
+    if (!bCheck)
+    {
+      SetSelStyle(rowObj);
+      multiselidlist += GetRealRow(rowObj);
+      multiselidlist += ",";
+    }
+    else
+    {
+       var id = GetRealRow(rowObj);
+       if (multiselidlist!="")
+       {
+            var bfind = false;
+            var   d = new   Array();   
+             d = multiselidlist.split(",");   
+             multiselidlist="";
+             for   (var   i=0;i<d.length;i++)   
+             {   
+                 var m = d[i];
+                 if (m!="")
+                 {
+                     if ( m==id )
+                     {
+                        bfind = true;
+                     }
+                     else
+                     {
+                        multiselidlist += m;
+                        multiselidlist += ",";
+                     }
+                 };
+             }
+           
+             if (!bfind)
+             {
+                 multiselidlist += id;
+                 multiselidlist += ",";
+                  SetSelStyle(rowObj);
+             }
+             else
+             {
+                var item = document.getElementById("itemId_"+id);
+
+                ResetStyle(item);
+             }
+       }
+       else
+       {
+            var rowlast = GetRealRow(last);
+            if (rowlast!=id)
+            {
+                 multiselidlist += rowlast;
+                 multiselidlist += ",";
+            };
+            
+            multiselidlist += id;
+            multiselidlist += ",";
+             SetSelStyle(rowObj);
+       }
+    }
+      
+}
+
+function ClearMultiSel()
+{
+      multiselidlist = "";
+}
+
+function ResetMultiSel()
+{
+     if (multiselidlist == "") return;
+     var   d = new   Array();   
+     d = multiselidlist.split(",");   
+     for   (var   i=0;i<d.length;i++)   
+     {   
+         m=d[i];    
+
+         var item=document.getElementById("itemId_"+ m);
+        
+         ResetStyle(item);
+     }
+
+      multiselidlist = "";
+}
+
+function ResetStyle(rowObj)
+{
+     if (rowObj==null) return;
+
+     var bkIndex = rowObj.bkIndex;
+        var bdclr = clr_borderclr1;
+        if (bkIndex == 2) 
+        {
+	     bdclr = clr_borderclr2;
+       }
+       rowObj.style.backgroundColor=bdclr;
+       rowObj.style.borderColor=bdclr;
+      if (rowObj.cells.length >0){rowObj.cells[0].style.cssText="border:1px "+bdclr+" solid;";}
+}
+
+function SetSelStyle(rowObj)
+{
+    if (rowObj==null) return;
+    
+     rowObj.style.backgroundColor= clr_selbackground ;
+
+    if (iever > 5)
+    {
+       if (rowObj.cells.length > 0)
+       {
+          rowObj.cells[0].style.cssText="border:1px "+clr_selborder+" solid;";
+       }
+    }
+};
+
+function GetMultiSel()
+{
+      return multiselidlist;
+}
+
+function OnClickItem(rowObj)
+{
+    lastkeysel = rowObj;
+    var bMultiSel = false;
+    if ( external.EnableMultiSel() && (last !=null) && ( external.GetKeyState(17) < 0 || external.GetKeyState(16)<0))
+    {
+         bMultiSel = true;
+         
+         if (external.GetKeyState(16)<0) ///shift
+         {
+	        ResetMultiSel();
+              var row1 = GetRealRow(rowObj);
+              var row2 = GetRealRow(last);
+              if (row1 < row2)
+	            {
+	                for(i=row1;i<=row2;i++)
+	                {
+	                    var item = document.getElementById("itemId_"+i);
+                         AddToMultiSel(item,false);
+	                }
+	            }
+                 else
+	            {
+	                for(i=row2;i<=row1;i++)
+	                {
+	                     var item = document.getElementById("itemId_"+i);
+                         AddToMultiSel(item,false);
+	                }
+	            }
+         }
+        else
+        {
+              AddToMultiSel(rowObj,true);  //ctrl
+        }
+    }
+    else
+   {
+      ResetMultiSel();
+      ResetStyle(last);
+      SetSelStyle(rowObj);
+   }
+
+   
+    if (!bMultiSel )
+    {
+       last = rowObj;
+       if (g_notify)
+       {
+        external.SetCurSel(GetRealRow(last));
+       };
+       
+    }
+}
+
+function GetCurSel()
+{
+  if (last!=null )
+  {
+     return GetRealRow(last);
+  }
+  else
+  {
+	 return -1;
+  }
+}
+
+function DeleteCurRow()
+{
+   if (last!=null )
+  {
+     ItemTable.deleteRow(last.rowIndex);
+     last = null;
+  }
+}
+
+function DeleteRow(msgid)
+{
+  var item=document.getElementById("itemId_"+msgid);
+  if (item)
+  {
+    ItemTable.deleteRow(item.rowIndex);
+  }
+}
+
+function SetCurSelIndex(msgid)
+{
+    var item=document.getElementById("itemId_"+msgid);
+    if (item != null && msgid >= 0)
+    {  
+        OnClickItem(item);
+    }
+}
+
+function SelectMsgFromMonthCal(msgid)
+{
+  g_notify = false;
+  try
+  {
+    //SetCurSelIndex(msgid)
+    var item=document.getElementById("itemId_"+msgid);
+    var dateHeight = 26;    //显示消息记录上面的日期
+    var top = item.offsetTop - dateHeight;
+    if (top < 0)
+    {
+        top = 0;
+    }
+    if (top < document.body.scrollTop)
+    { 
+      document.body.scrollTop = top;
+    }
+    else if ((item.offsetTop + item.clientHeight) > (document.body.clientHeight+document.body.scrollTop))
+    {
+      document.body.scrollTop =( item.offsetTop + item.clientHeight - document.body.clientHeight);
+    }
+  }
+  catch(e){}
+  g_notify = true;
+}
+
+function SelectMsg(msgid,bsel)
+{
+  g_notify = true;
+  try
+  {
+    var item=document.getElementById("itemId_"+msgid);
+    if (bsel)
+    {
+       OnClickItem(item)
+    }
+ 
+    var top = item.offsetTop;
+    if (msgid == 0)
+    {   //选第0条要显示最顶
+        top = 0;
+    }
+
+    if (top< document.body.scrollTop)
+    { 
+      document.body.scrollTop = top;
+    }
+    else if ((item.offsetTop + item.clientHeight) > (document.body.clientHeight+document.body.scrollTop))
+    {
+      document.body.scrollTop =( item.offsetTop + item.clientHeight - document.body.clientHeight);
+    }
+  }
+  catch(e){}
+  g_notify = true;
+}
+
+function ScrollToBottom()
+{
+ g_itemcount = external.GetCount();
+ if (g_itemcount > 0)
+ {
+     scrollTo(0,document.body.scrollHeight);
+     //SelectMsg(g_itemcount-1,false);
+ }
+//   scrollTo(0,document.body.scrollHeight);
+}
+
+function ScrollToPosition() 
+{
+    //document.body.style.overflow.x == 'hidden'
+    if(true)
+    {
+        if(g_gotoBottom == true)
+        {
+            scrollTo(0,document.body.scrollHeight+20);
+        }
+    }
+}
+
+function ScrollToTop()
+{
+    scrollTo(0,0);
+     //SelectMsg(0,false);
+}
+
+function LoadSysInfo()
+{
+    var Curpage=document.getElementById("Curpage");
+    var nitem = external.GetCount();
+    var head = "<table id='ItemTable' width='100%' border='0' cellspacing='0' cellpadding='0'  style='word-wrap:break-word;word-break:break-all;'><tbody id='goaler'>";
+    var foot = "</tbody></table>";
+    g_itemcount = nitem;
+    
+    var ShowmsgHtml = "";
+    for ( i=0;i<nitem;i++)
+    {
+        var itemobj = external.GetAt(i);
+        var bdclr = clr_borderclr1;
+        var bkIndex = 1;
+        if (i%2 != 0) 
+        {
+            bkIndex = 2;
+	        bdclr = clr_borderclr2;
+    	}
+    	
+        ShowmsgHtml += "<tr bkIndex="+bkIndex+" style=border-color:"+bdclr+"; bgcolor='"+bdclr+"'id=itemId_"+i+" onclick='OnClickItem(this)' ondblclick ='OnDbClickItem(this)' dCount=0><td><table cellspacing='0' cellpadding='0' width=100% height=100% border=0><tr id='ir_"+i+"'><td style=border:0px;width:'180'><div style=float:left;padding-left:12px;><img name='face' headicon='true' src='"+itemobj.image+"' width='16' height='16' style='margin-right:5px;vertical-align: middle;'/>" +itemobj.name+ "</div></td><td style=border:0px;  >"+itemobj.text+"</td><td style=border:0px;width:'165'><div style=float:left;padding-left:10px;>"+itemobj.date+" " +itemobj.time+"</div></td></tr></table></td></tr>";
+    }	
+
+    ClearMultiSel();
+    Curpage.innerHTML = head + ShowmsgHtml + foot ;
+}
+
+function LoadItemInfo()
+{
+    var Curpage=document.getElementById("Curpage");
+    var nitem = external.GetCount();
+    var head = "<table id='ItemTable' width='100%' border='0' cellspacing='0' cellpadding='0'  style='word-wrap:break-word;word-break:break-all;'><tbody id='goaler'>";
+    var foot = "</tbody></table>";
+    g_itemcount = nitem;
+    
+    var ShowmsgHtml = "";
+    for ( i=0;i<nitem;i++)
+    {
+        var itemobj = external.GetAt(i);
+        var bdclr = clr_borderclr1;
+        var bkIndex = 1;
+        if (i%2 != 0) 
+        {
+            bkIndex = 2;
+	        bdclr = clr_borderclr2;
+    	}
+    	
+        ShowmsgHtml += "<tr bkIndex="+bkIndex+" style=border-color:"+bdclr+"; bgColor='"+bdclr+"' id=itemId_"+i+" onclick=OnClickItem(this) ondblclick ='OnDbClickItem(this)' dCount=0><td><table cellspacing='0' cellpadding='0' width=100% height=100% border=0><tr id='ir_"+i+"'><td style=border:0px; width='150'><div style=float:left;padding-left:12px;width:133px;><object classid='clsid:87AF538B-F052-4A0B-BAE0-E686AD921119'  name='face' width='16' height='16' style='margin-right:5px;vertical-align: middle;'><param name='src' value='"+itemobj.image+"'></object>" +itemobj.name+ "</div></td><td style=border:0px;width='150'><div style='overflow:hidden;width:150px;text-overflow:ellipsis;white-space:nowrap'>"+itemobj.id+"</div></td><td style=border:0px; >"+itemobj.date+" " +itemobj.time+"</td></tr></table></td></tr>";
+    }	
+
+    ClearMultiSel();
+    Curpage.innerHTML = head + ShowmsgHtml + foot ;
+    
+   // sortItemList(0);
+}
+
+function LoadNothing()
+{
+    g_itemcount = 0;
+   var Curpage=document.getElementById("Curpage");
+   ClearMultiSel();
+   Curpage.innerHTML = external.loadstring("MSGMGR_NOMSG");
+}
+
+function LoadSearchResult()
+{
+    var Curpage=document.getElementById("Curpage");
+    var head = "<table id='ItemTable' width=100% cellspacing=0  style='word-wrap:break-word;word-break:break-all;'>";
+    var foot = "</table>";
+    var nitem = external.GetCount();
+    var ShowmsgHtml = "";
+    var dCount = 0;
+    if (nitem == 0)
+    {
+     ClearMultiSel();
+     Curpage.innerHTML = "";
+     window.scrollTo(0,0);  
+     return;
+    }
+     g_itemcount = nitem;
+    var v1 = external.loadstring("MSGMGR_VIEWSYS");
+    var v2 = external.loadstring("MSGMGR_VIEWMSG");
+    var lastpath = "";
+var i = 0;
+var bbackchange = true;
+    for ( i=0;i<nitem;i++)
+ {  
+    var msgobj = external.GetAt(i);
+    var sender = msgobj.sender;
+    var recver = msgobj.recver;
+    var msgtext = msgobj.html;
+    var date   = msgobj.date;
+    var time  = msgobj.time;
+    var path  = msgobj.path;
+    var candispose = msgobj.candispose;
+    var id = msgobj.id;
+    var type = msgobj.type;
+    var bshowreply = msgobj.bshowreply;
+    var nodeuin = msgobj.nodeuin;
+    
+        var view = "";
+        if (candispose)
+        {
+            view = "<a href='javascript:OnDisposeItem(itemId_"+i+")'>"+v1+"</a>";
+        }
+         else
+        {
+            view = "<a href='javascript:OnDbClickItem(itemId_"+i+")'>"+v2+"</a>";
+        }
+        
+        var v_reply = external.loadstring("Link_Reply");
+        var reply = "<a href='javascript:OnClickReply(\""+type+"\",\""+nodeuin+"\")'>"+v_reply+"</a>";
+
+        var bdclr = clr_borderclr1;
+        
+        var bkIndex = 1;
+        if (i%2 != 0) 
+        {
+            bkIndex = 2;
+            bdclr = clr_borderclr2;
+       }
+        if (path != lastpath)
+        {
+            ShowmsgHtml +=  "<tr style=color:#898989><td>"+path+"</td></tr>";
+            lastpath = path;
+            dCount;
+         }
+         ShowmsgHtml += "<tr bkIndex="+bkIndex+" style=border-color:#FFFFFF;bgcolor="+bdclr+" id=itemId_"+i+" onclick='OnClickItem(this)' ondblclick ='OnDbClickItem(this)'  onMouseOver='OnMouseTrackIn(this)' onMouseOut='OnMouseTrackOut(this)' dCount="+dCount+"><td id='tn'><div style=color:#000000;padding-left:10px;float:left;>"+sender+"   "+date+" "+time+"</div><div id='tv' valign='top' align='right'  style=float:right;color:#898989;visibility:hidden;padding-left:20px;padding-right:8px;>"+view+"</div>";
+         if (bshowreply)
+         {
+            ShowmsgHtml += "<div id='tv_reply' valign='top' align='right'  style=float:right;color:#898989;visibility:hidden;>"+reply+"</div>";
+         }
+         ShowmsgHtml += "<div style=float:top;margin-top:20px;padding-left:20px;>"+msgtext+"</div></td></tr>";
+ }
+
+     ClearMultiSel();
+     Curpage.innerHTML = head +ShowmsgHtml + foot;
+     //window.scrollTo(0,0);  
+     window.setTimeout("window.scrollTo(0,0);",500);
+}
+
+function CreateFrames()
+{
+    if (document.all.oleFrame!=null)
+    {
+        if (document.all.oleFrame.length!=null)
+        {
+             for (i=0;i<document.all.oleFrame.length;i++)
+            {
+                external.OnCreateFrame(document.all.oleFrame[i].type,document.all.oleFrame[i].key,parseInt(document.all.oleFrame[i].mid),parseInt(document.all.oleFrame[i].im),document.all.oleFrame[i]);
+            }
+        }
+        else
+        {
+            external.OnCreateFrame(document.all.oleFrame.type,document.all.oleFrame.key,parseInt(document.all.oleFrame.mid),parseInt(document.all.oleFrame.im),document.all.oleFrame);
+        };
+    }
+}
+
+function LoadMsgInfo()
+{
+    var Curpage=document.getElementById("Curpage");
+   
+    var head = "<table id='ItemTable'  width=100% cellspacing=0  style='word-wrap:break-word;word-break:break-all;'>";
+    var foot = "</table>";
+    var nitem = external.GetCount();
+    external.BeginLoadMsg();
+
+var ShowmsgHtml = "";
+    var bdclr = clr_borderclr1;
+var lastdate = "";
+var i = 0;
+var bbackchange = true;
+    var dCount = 0;
+    var strDate = external.loadstring("MSGMGR_DATE");
+    g_itemcount = nitem;
+    for ( i=0;i<nitem;i++)
+     {  
+        try
+ {  
+    var msgobj = external.GetAt(i);
+    var sender = msgobj.sender;
+    var recver = msgobj.recver;
+    var msgtext = msgobj.html;
+    var date   = msgobj.date;
+    var time  = msgobj.time;
+    var bself = msgobj.bself;
+    var bshowhead = msgobj.bshowhead;
+
+        
+        //---- date head----
+    if(date != lastdate)
+    {
+      bbackchange =  !bbackchange;
+      lastdate = date;
+      dCount;
+
+       var bkIndex = 1;
+
+      if (bbackchange == true)
+      {
+              bdclr = clr_borderclr1;
+              bkIndex = 1;
+      }
+      else
+      {
+              bdclr = clr_borderclr2;
+              bkIndex = 2;
+      }
+
+//          ShowmsgHtml +=  "<tr bkIndex="+bkIndex+" style=border-color:#FFFFFF; bgcolor="+bdclr+"><td style=border-bottom-width:1px;border-bottom-color:#80A0C0;border-bottom-style:solid;color:#3568BB;font-weight:bold;height:24px;line-height:24px;padding-left:10px;margin-bottom:5px;>"+strDate+date+"</td></tr>"
+
+    }
+
+        var hdclr = "";
+    if (bself)
+	        hdclr = "#42B475";
+    else
+	        hdclr = "#006EFE";
+
+         ShowmsgHtml += "<tr bkIndex="+bkIndex+" style=border-color:"+bdclr+"; bgcolor="+bdclr+" id=itemId_"+i+" onclick=OnClickItem(this) ondblclick ='OnDbClickItem(this)' dCount="+dCount+"><td><div style=color:"+hdclr+";padding-left:10px;>";
+         if (bshowhead)
+         {
+          ShowmsgHtml += "<div style=float:left;margin-right:6px;>"+sender+"</div>"+time+"</div>";
+          ShowmsgHtml +=  "<div class=msgContentDiv>"+msgtext+"</div></td></tr>"; 
+         }
+         else
+         {
+            ShowmsgHtml +=  "<div style=float:top;margin-top:5px;padding-left:0px;>"+msgtext+"</div></td></tr>"; 
+         };
+    }
+   catch(e)
+   {
+	ShowmsgHtml += "<tr><td></td></tr>";
+   }
+       
+ }
+    ClearMultiSel();
+//    ShowmsgHtml += "<INPUT TYPE="+"button"+" VALUE="+"Create Rows"+" onclick="+"InsertRow(4)"+">";
+    Curpage.innerHTML = head +ShowmsgHtml + foot;   
+    
+    g_gotoBottom = true;
+    //window.scrollTo(0,document.body.scrollHeight);
+    external.EndLoadMsg();  
+     
+     CreateFrames();
+}
+function SelFirstItem()
+{
+   var row = 0;
+   SelectMsg(row,true);
+   lastkeysel = document.getElementById("itemId_"+row);
+}
+function SelLastItem()
+{
+   var row = external.GetCount();
+   row = row - 1;
+   SelectMsg(row,true);
+   lastkeysel = document.getElementById("itemId_"+row);
+   //scrollTo(0,document.body.scrollHeight + 20);
+}
+function InsertRow(index)
+{
+     var itemTable = document.getElementById("ItemTable");
+     
+    var nRowCount = itemTable.rows.length;
+        
+    var DefaultIndex = 888;
+    if (index == DefaultIndex)
+    {
+    	index = nRowCount;
+    }
+    
+    for (i=index; i<nRowCount; i++)
+    {
+        var Row = itemTable.rows(i);
+        if (Row)
+        {
+//            alert(i);
+            var j = i+1;
+//             alert(j);
+           Row.id = "itemId_" + j;
+//             alert(Row.id);
+       }
+    }
+    
+    var bkIndex = 2;
+    var dCount = 1;
+    var hdclr = "#006EFE";
+     
+    var msgobj = external.GetInsertMsg();
+    var sender = msgobj.sender;
+    var recver = msgobj.recver;
+    var msgtext = msgobj.html;
+    var date   = msgobj.date;
+    var time  = msgobj.time;
+    var bself = msgobj.bself;
+    var bshowhead = msgobj.bshowhead;
+    
+//    msgtext = "<font style="+"font-size:12pt;font-family:"+"宋体"+","+"MS Sans Serif"+",sans-serif;"+" color="+"000000"+">Preview </font>"+msgtext;
+
+    var InsertIndex = index;
+    if (index == nRowCount)
+    {
+        InsertIndex = -1;
+    }
+    
+//    alert(InsertIndex);
+    var newRow = itemTable.insertRow(InsertIndex);
+    
+    newRow.bkIndex = bkIndex;
+    newRow.style.borderColor = clr_borderclr1;
+    newRow.bgcolor = clr_borderclr1;       
+    newRow.id = "itemId_" + index;
+    newRow.onclick = function(){OnClickItem(this)};
+    newRow.ondblclick = function(){OnDbClickItem(this)};
+    newRow.dCount = dCount;
+    
+    
+    var newTd = newRow.insertCell();
+    var strTd = "<div style=color:"+hdclr+";padding-left:10px;>"+"<div style=float:left;margin-right:6px;>"+sender+"</div>"+time+"</div>"+"<div class=msgContentDiv>"+msgtext+"</div></td></tr>";
+    newTd.innerHTML = strTd;
+    
+    
+    var nRowCount = itemTable.rows.length;
+    var nMaxCount = external.GetPageMaxCount();
+//    alert(nMaxCount);
+//    alert(nRowCount);
+    if (nRowCount > nMaxCount)
+    {
+    	for (i=nMaxCount; i<nRowCount; i++)
+    	{
+    		var Row = itemTable.rows(i);
+//    		alert(Row);
+    		Row.removeNode(true);
+    	}
+    }
+
+}
+function RespondKeyDown(keyCode) {
+  if(keyCode == 38)
+  {
+       if (lastkeysel == null)
+             {
+                lastkeysel = last;
+             }
+           // event.returnValue=false;
+             var rowlast = GetRealRow(lastkeysel);
+             //alert(rowlast);
+             if (rowlast > 0)
+             {
+                rowlast --;
+                SelectMsg(rowlast,true);
+                lastkeysel = document.getElementById("itemId_"+rowlast);
+             }
+             else
+             {  // event.returnValue=true;
+                 external.NotifyChangePage(1);
+                 ScrollToBottom();
+                
+             };
+  }
+  else if(keyCode == 40)
+  {
+      if (lastkeysel == null)
+             {
+                lastkeysel = last;
+             }
+          //  event.returnValue=false;
+             var rowlast = GetRealRow(lastkeysel);
+             //alert(rowlast);
+             g_itemcount = external.GetCount();
+
+             if (rowlast < g_itemcount-1)
+             {
+                rowlast ++;
+                SelectMsg(rowlast,true);
+                 lastkeysel = document.getElementById("itemId_"+rowlast);
+             }
+             else
+             {  
+                 //event.returnValue=true;
+                 external.NotifyChangePage(0);
+                 ScrollToTop();
+                
+             };
+  }
+   else if (keyCode == 36)///Home
+          {
+           
+              if(lastkeysel != null)
+             {
+            
+                 SelectMsg(0,true);
+                 lastkeysel = document.getElementById("itemId_"+0);
+             };
+          }
+           else if (keyCode == 35)///End
+          {
+       
+             if(lastkeysel != null)
+             {
+                 g_itemcount = external.GetCount();
+                 SelectMsg(g_itemcount-1,true);
+                 lastkeysel = document.getElementById("itemId_"+(g_itemcount-1));
+             };
+          }
+    else if(keyCode == 33)  ///pageUp
+    {
+    
+       ScrollToTop();
+    }
+    else if(keyCode == 34)  ///pageDown
+    {
+       ScrollToBottom();
+    }
+  
+
+}
+</script>
+
+</head>
+<body bgcolor="#FAFBFB">
+
+
+    <div class=pageDiv id="ThePage">
+        <div class=pageDiv id="Curpage">
+        </div>
+    </div>
+
+    <script language="javascript">
+	iever = external.GetIEVer();
+	OnThemeColorChange();
+    </script>
+    <script>
+        document.onselectstart=function()
+        {
+           if (external.GetKeyState(17) < 0 || external.GetKeyState(16)<0)
+           {
+             event.returnValue=false;
+           }
+           else
+           {
+             event.returnValue=true;
+           };
+        }
+        document.onkeydown=function()
+        {
+         //external.SetCurSel(-1);
+         if (window.event.keyCode == 38)///up
+          {
+             if (lastkeysel == null)
+             {
+                lastkeysel = last;
+             }
+            event.returnValue=false;
+             var rowlast = GetRealRow(lastkeysel);
+             //alert(rowlast);
+             if (rowlast > 0)
+             {
+                rowlast --;
+                SelectMsg(rowlast,true);
+                lastkeysel = document.getElementById("itemId_"+rowlast);
+             }
+             else
+             {  // event.returnValue=true;
+                 external.NotifyChangePage(1);
+                
+             };
+          }
+          else if (window.event.keyCode == 40) //down
+          {
+           if (lastkeysel == null)
+             {
+                lastkeysel = last;
+             }
+            event.returnValue=false;
+             var rowlast = GetRealRow(lastkeysel);
+             g_itemcount = external.GetCount();
+
+             if (rowlast < g_itemcount-1)
+             {
+                rowlast ++;
+                SelectMsg(rowlast,true);
+                 lastkeysel = document.getElementById("itemId_"+rowlast);
+             }
+             else
+             {  
+                 //event.returnValue=true;
+                 external.NotifyChangePage(0);
+                
+             };
+          }
+         else if ( window.event.keyCode==116) 
+        { 
+                event.keyCode = 0; 
+                event.cancelBubble = true; 
+                event.returnValue=false;
+        }
+
+//          else if (window.event.keyCode == 46)///delete
+//          {
+//             if (lastkeysel == null)
+//             {
+//                lastkeysel = last;
+//             }
+//            event.returnValue=false;
+//             var rowlast = GetRealRow(lastkeysel);
+//             //alert(rowlast);
+//             if (rowlast > 0)
+//             {
+//                DeleteRow(rowlast);
+//             }
+//             else
+//             {
+//                 event.returnValue=true;
+//             };
+//          }
+           else if (window.event.keyCode == 36)///Home
+          {
+             if (lastkeysel == null)
+             {
+                event.returnValue=true;
+             }
+             else
+             {
+                 event.returnValue=false;
+                 SelectMsg(0,true);
+                 lastkeysel = document.getElementById("itemId_"+0);
+             };
+          }
+           else if (window.event.keyCode == 35)///End
+          {
+             if (lastkeysel == null)
+             {
+                event.returnValue=true;
+             }
+             else
+             {
+                 event.returnValue=false;
+                 g_itemcount = external.GetCount();
+                 SelectMsg(g_itemcount-1,true);
+                 lastkeysel = document.getElementById("itemId_"+(g_itemcount-1));
+             };
+          }
+          else
+          {
+             event.returnValue=true;
+          }
+        }
+    </script>
+
+<script>
+function OnMoveOle(obj)
+{
+ external.OnMouseMoveOle(event.screenX,event.screenY,obj);
+}
+function OnMoveDownOle(obj)
+{
+external.OnMouseDownOle(event.screenX,event.screenY,obj);
+}
+function OnMoveUpOle(obj)
+{
+external.OnMouseUpOle(event.screenX,event.screenY,obj);
+}
+</script>
+</body>
+</html>

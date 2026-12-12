@@ -130,7 +130,7 @@
     }
     function layout() {
       if (!grid.isConnected) return;
-      const size = Math.max(16, Math.floor(Math.min(grid.clientWidth / model.cols, grid.clientHeight / model.rows)));
+      const size = Math.max(16, grid.clientWidth / model.cols);
       grid.style.setProperty('--mine-cell-size', size + 'px'); grid.style.setProperty('--mine-cell-font-size', Math.max(12, Math.floor(size * .72)) + 'px');
     }
     const resize = new ResizeObserver(layout); resize.observe(grid);

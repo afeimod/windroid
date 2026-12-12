@@ -69,6 +69,16 @@ internal class AndroidFileStorage(
             "storageStatus" -> schedule(type, requestId, reply) { status(current()) }
             "storageList" -> schedule(type, requestId, reply) { list(message) }
             "storageRead" -> schedule(type, requestId, reply) { read(message) }
+            "storagePeIcon" -> schedule(type, requestId, reply) {
+                val selected = requireScope(message)
+                val file = selected.paths.checked(entry(selected, message))
+                checkActive(selected)
+                val icon = PeIconExtractor.extract(file)
+                JSONObject().put("available", icon != null).apply { if (icon != null) {
+                    put("mime", icon.mime); put("encoding", "base64"); put("base64", Base64.encodeToString(icon.bytes, Base64.NO_WRAP)); put("source", icon.source)
+                } }
+            }
+            "storageArchive" -> schedule(type, requestId, reply) { archive(message) }
             "storageOpen" -> schedule(type, requestId, reply) { open(message) }
             "storageCreate" -> schedule(type, requestId, reply) { create(message) }
             "storageRename" -> schedule(type, requestId, reply) { rename(message) }
@@ -350,6 +360,35 @@ internal class AndroidFileStorage(
         }
         return JSONObject().put("session", selected.session).put("entry", json(selected, file)).put("encoding", "base64")
             .put("base64", Base64.encodeToString(output.toByteArray(), Base64.NO_WRAP)).put("bytes", output.size())
+    }
+
+    private fun archive(message: JSONObject): JSONObject {
+        val selected = requireScope(message)
+        val check = selected.paths::checked
+        val active = { checkActive(selected) }
+        try {
+            return when (message.optString("action")) {
+                "list" -> {
+                    val summary = ArchiveEngine.list(entry(selected, message), check, active)
+                    JSONObject().put("session", selected.session).put("format", summary.format)
+                        .put("items", JSONArray().apply { summary.items.forEach { put(JSONObject().put("name", it.name).put("size", it.size).put("directory", it.directory)) } })
+                }
+                "extract" -> {
+                    val parent = directory(selected, message, "parentId")
+                    val result = ArchiveEngine.extract(entry(selected, message), parent, message.optString("name"), check, active)
+                    JSONObject().put("session", selected.session).put("entry", json(selected, result))
+                }
+                "create" -> {
+                    val parent = directory(selected, message, "parentId")
+                    val raw = message.optJSONArray("ids") ?: throw Failure("invalid_request")
+                    if (raw.length() !in 1..256) throw Failure("invalid_request")
+                    val sources = (0 until raw.length()).map { i -> entry(selected, JSONObject().put("id", raw.getString(i))) }
+                    val result = ArchiveEngine.create(sources, parent, message.optString("name"), message.optString("format"), check, active)
+                    JSONObject().put("session", selected.session).put("entry", json(selected, result))
+                }
+                else -> throw Failure("invalid_request")
+            }
+        } catch (failure: ArchiveEngine.Failure) { throw Failure(failure.code) }
     }
 
     private fun open(message: JSONObject): JSONObject {

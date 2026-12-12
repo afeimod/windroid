@@ -1,0 +1,1695 @@
+[
+  {
+    "key": "AddBuddyRequestPanel",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "0BFBD0C8-507B-46dc-BC8C-D68AF3BAF298"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "AddBuddyRequestPanel"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "AddBuddyRequestPanel"
+          },
+          {
+            "key": "sizeAsParent",
+            "type": 1,
+            "value": {
+              "hex": "01000000",
+              "ints": [
+                1
+              ]
+            }
+          },
+          {
+            "key": "size",
+            "type": 9,
+            "value": {
+              "hex": "5e01000018010000",
+              "ints": [
+                350,
+                280
+              ]
+            }
+          },
+          {
+            "key": "location",
+            "type": 9,
+            "value": {
+              "hex": "0000000000000000",
+              "ints": [
+                0,
+                0
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "key": "children",
+        "type": 11,
+        "value": [
+          {
+            "key": "PromptLinkItem_Li",
+            "type": 11,
+            "value": [
+              {
+                "key": "iid",
+                "type": 8,
+                "value": "6C75C0AE-217A-41AE-8BB0-05E0C300C84E"
+              },
+              {
+                "key": "name",
+                "type": 8,
+                "value": "PromptLinkItem_Li"
+              },
+              {
+                "key": "properties",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "name",
+                    "type": 8,
+                    "value": "PromptLinkItem_Li"
+                  },
+                  {
+                    "key": "config",
+                    "type": 8,
+                    "value": "addgroup_promfle_RsLinkItem"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "AddRequest_Head_Is",
+            "type": 11,
+            "value": [
+              {
+                "key": "iid",
+                "type": 8,
+                "value": "A280366E-B916-4930-9027-24D7F60134F3"
+              },
+              {
+                "key": "name",
+                "type": 8,
+                "value": "AddRequest_Head_Is"
+              },
+              {
+                "key": "properties",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "name",
+                    "type": 8,
+                    "value": "AddRequest_Head_Is"
+                  },
+                  {
+                    "key": "location",
+                    "type": 9,
+                    "value": {
+                      "hex": "1c00000012000000",
+                      "ints": [
+                        28,
+                        18
+                      ]
+                    }
+                  },
+                  {
+                    "key": "config",
+                    "type": 8,
+                    "value": "MainPanel_ContactHeadNormal"
+                  },
+                  {
+                    "key": "size",
+                    "type": 9,
+                    "value": {
+                      "hex": "2900000029000000",
+                      "ints": [
+                        41,
+                        41
+                      ]
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "3",
+            "type": 11,
+            "value": [
+              {
+                "key": "iid",
+                "type": 8,
+                "value": "FCAA4CE1-0CCE-4D72-BC81-E95F3CCB86D9"
+              },
+              {
+                "key": "properties",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "location",
+                    "type": 9,
+                    "value": {
+                      "hex": "000000000f000000",
+                      "ints": [
+                        0,
+                        15
+                      ]
+                    }
+                  },
+                  {
+                    "key": "size",
+                    "type": 9,
+                    "value": {
+                      "hex": "9001000028000000",
+                      "ints": [
+                        400,
+                        40
+                      ]
+                    }
+                  },
+                  {
+                    "key": "anchor",
+                    "type": 8,
+                    "value": "TOPLEFT,RIGHT"
+                  },
+                  {
+                    "key": "margin",
+                    "type": 9,
+                    "value": {
+                      "hex": "000000000f0000000000000000000000",
+                      "ints": [
+                        0,
+                        15,
+                        0,
+                        0
+                      ]
+                    }
+                  },
+                  {
+                    "key": "orientation",
+                    "type": 7,
+                    "value": {
+                      "hex": "00000000",
+                      "ints": [
+                        0
+                      ]
+                    }
+                  },
+                  {
+                    "key": "autoHeight",
+                    "type": 1,
+                    "value": {
+                      "hex": "01000000",
+                      "ints": [
+                        1
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "key": "children",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "1",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "iid",
+                        "type": 8,
+                        "value": "FCAA4CE1-0CCE-4D72-BC81-E95F3CCB86D9"
+                      },
+                      {
+                        "key": "properties",
+                        "type": 11,
+                        "value": [
+                          {
+                            "key": "margin",
+                            "type": 9,
+                            "value": {
+                              "hex": "58000000000000000700000003000000",
+                              "ints": [
+                                88,
+                                0,
+                                7,
+                                3
+                              ]
+                            }
+                          },
+                          {
+                            "key": "applyAnchor",
+                            "type": 1,
+                            "value": {
+                              "hex": "01000000",
+                              "ints": [
+                                1
+                              ]
+                            }
+                          },
+                          {
+                            "key": "anchor",
+                            "type": 8,
+                            "value": "TOPLEFT,RIGHT"
+                          },
+                          {
+                            "key": "autoHeight",
+                            "type": 1,
+                            "value": {
+                              "hex": "01000000",
+                              "ints": [
+                                1
+                              ]
+                            }
+                          },
+                          {
+                            "key": "orientation",
+                            "type": 7,
+                            "value": {
+                              "hex": "01000000",
+                              "ints": [
+                                1
+                              ]
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "key": "children",
+                        "type": 11,
+                        "value": [
+                          {
+                            "key": "AddRequest_PromprInfo_Rs",
+                            "type": 11,
+                            "value": [
+                              {
+                                "key": "iid",
+                                "type": 8,
+                                "value": "84C8769A-EEBB-4304-BC37-1420E5766AE9"
+                              },
+                              {
+                                "key": "name",
+                                "type": 8,
+                                "value": "AddRequest_PromprInfo_Rs"
+                              },
+                              {
+                                "key": "properties",
+                                "type": 11,
+                                "value": [
+                                  {
+                                    "key": "name",
+                                    "type": 8,
+                                    "value": "AddRequest_PromprInfo_Rs"
+                                  },
+                                  {
+                                    "key": "content",
+                                    "type": 8,
+                                    "value": "text"
+                                  },
+                                  {
+                                    "key": "autoWidth",
+                                    "type": 1,
+                                    "value": {
+                                      "hex": "01000000",
+                                      "ints": [
+                                        1
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "key": "autoHeight",
+                                    "type": 1,
+                                    "value": {
+                                      "hex": "01000000",
+                                      "ints": [
+                                        1
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "key": "location",
+                                    "type": 9,
+                                    "value": {
+                                      "hex": "0000000000000000",
+                                      "ints": [
+                                        0,
+                                        0
+                                      ]
+                                    }
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "key": "AddRequest_QzoneCtrl",
+                            "type": 11,
+                            "value": [
+                              {
+                                "key": "iid",
+                                "type": 8,
+                                "value": "0BFBD0C8-507B-46dc-BC8C-D68AF3BAF298"
+                              },
+                              {
+                                "key": "name",
+                                "type": 8,
+                                "value": "AddRequest_QzoneCtrl"
+                              },
+                              {
+                                "key": "properties",
+                                "type": 11,
+                                "value": [
+                                  {
+                                    "key": "name",
+                                    "type": 8,
+                                    "value": "AddRequest_QzoneCtrl"
+                                  },
+                                  {
+                                    "key": "autoHeight",
+                                    "type": 1,
+                                    "value": {
+                                      "hex": "01000000",
+                                      "ints": [
+                                        1
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "key": "autoWidth",
+                                    "type": 1,
+                                    "value": {
+                                      "hex": "01000000",
+                                      "ints": [
+                                        1
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "key": "margin",
+                                    "type": 9,
+                                    "value": {
+                                      "hex": "03000000000000000000000000000000",
+                                      "ints": [
+                                        3,
+                                        0,
+                                        0,
+                                        0
+                                      ]
+                                    }
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "key": "AddRequest_BasicInfo",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "iid",
+                        "type": 8,
+                        "value": "FCAA4CE1-0CCE-4D72-BC81-E95F3CCB86D9"
+                      },
+                      {
+                        "key": "name",
+                        "type": 8,
+                        "value": "AddRequest_BasicInfo"
+                      },
+                      {
+                        "key": "properties",
+                        "type": 11,
+                        "value": [
+                          {
+                            "key": "name",
+                            "type": 8,
+                            "value": "AddRequest_BasicInfo"
+                          },
+                          {
+                            "key": "margin",
+                            "type": 9,
+                            "value": {
+                              "hex": "58000000000000000700000005000000",
+                              "ints": [
+                                88,
+                                0,
+                                7,
+                                5
+                              ]
+                            }
+                          },
+                          {
+                            "key": "applyAnchor",
+                            "type": 1,
+                            "value": {
+                              "hex": "01000000",
+                              "ints": [
+                                1
+                              ]
+                            }
+                          },
+                          {
+                            "key": "anchor",
+                            "type": 8,
+                            "value": "TOPLEFT,RIGHT"
+                          },
+                          {
+                            "key": "fillItem",
+                            "type": 7,
+                            "value": {
+                              "hex": "02000000",
+                              "ints": [
+                                2
+                              ]
+                            }
+                          },
+                          {
+                            "key": "autoHeight",
+                            "type": 1,
+                            "value": {
+                              "hex": "01000000",
+                              "ints": [
+                                1
+                              ]
+                            }
+                          },
+                          {
+                            "key": "orientation",
+                            "type": 7,
+                            "value": {
+                              "hex": "01000000",
+                              "ints": [
+                                1
+                              ]
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "key": "children",
+                        "type": 11,
+                        "value": [
+                          {
+                            "key": "AddRequest_Gender",
+                            "type": 11,
+                            "value": [
+                              {
+                                "key": "iid",
+                                "type": 8,
+                                "value": "CEE5ADED-CDE8-4977-AB89-F83DD988F4B2"
+                              },
+                              {
+                                "key": "name",
+                                "type": 8,
+                                "value": "AddRequest_Gender"
+                              },
+                              {
+                                "key": "properties",
+                                "type": 11,
+                                "value": [
+                                  {
+                                    "key": "name",
+                                    "type": 8,
+                                    "value": "AddRequest_Gender"
+                                  },
+                                  {
+                                    "key": "autoHeight",
+                                    "type": 1,
+                                    "value": {
+                                      "hex": "01000000",
+                                      "ints": [
+                                        1
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "key": "autoWidth",
+                                    "type": 1,
+                                    "value": {
+                                      "hex": "01000000",
+                                      "ints": [
+                                        1
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "key": "margin",
+                                    "type": 9,
+                                    "value": {
+                                      "hex": "00000000000000000d00000000000000",
+                                      "ints": [
+                                        0,
+                                        0,
+                                        13,
+                                        0
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "key": "applyAnchor",
+                                    "type": 1,
+                                    "value": {
+                                      "hex": "01000000",
+                                      "ints": [
+                                        1
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "key": "anchor",
+                                    "type": 8,
+                                    "value": "TOPLEFT"
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "key": "AddRequest_Age",
+                            "type": 11,
+                            "value": [
+                              {
+                                "key": "iid",
+                                "type": 8,
+                                "value": "CEE5ADED-CDE8-4977-AB89-F83DD988F4B2"
+                              },
+                              {
+                                "key": "name",
+                                "type": 8,
+                                "value": "AddRequest_Age"
+                              },
+                              {
+                                "key": "properties",
+                                "type": 11,
+                                "value": [
+                                  {
+                                    "key": "name",
+                                    "type": 8,
+                                    "value": "AddRequest_Age"
+                                  },
+                                  {
+                                    "key": "autoHeight",
+                                    "type": 1,
+                                    "value": {
+                                      "hex": "01000000",
+                                      "ints": [
+                                        1
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "key": "autoWidth",
+                                    "type": 1,
+                                    "value": {
+                                      "hex": "01000000",
+                                      "ints": [
+                                        1
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "key": "margin",
+                                    "type": 9,
+                                    "value": {
+                                      "hex": "00000000000000000d00000000000000",
+                                      "ints": [
+                                        0,
+                                        0,
+                                        13,
+                                        0
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "key": "applyAnchor",
+                                    "type": 1,
+                                    "value": {
+                                      "hex": "01000000",
+                                      "ints": [
+                                        1
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "key": "anchor",
+                                    "type": 8,
+                                    "value": "TOPLEFT"
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "key": "AddRequest_Location",
+                            "type": 11,
+                            "value": [
+                              {
+                                "key": "iid",
+                                "type": 8,
+                                "value": "CEE5ADED-CDE8-4977-AB89-F83DD988F4B2"
+                              },
+                              {
+                                "key": "name",
+                                "type": 8,
+                                "value": "AddRequest_Location"
+                              },
+                              {
+                                "key": "properties",
+                                "type": 11,
+                                "value": [
+                                  {
+                                    "key": "name",
+                                    "type": 8,
+                                    "value": "AddRequest_Location"
+                                  },
+                                  {
+                                    "key": "autoHeight",
+                                    "type": 1,
+                                    "value": {
+                                      "hex": "01000000",
+                                      "ints": [
+                                        1
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "key": "anchor",
+                                    "type": 8,
+                                    "value": "TOPLEFT,RIGHT"
+                                  },
+                                  {
+                                    "key": "margin",
+                                    "type": 9,
+                                    "value": {
+                                      "hex": "00000000000000000000000000000000",
+                                      "ints": [
+                                        0,
+                                        0,
+                                        0,
+                                        0
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "key": "maxRow",
+                                    "type": 7,
+                                    "value": {
+                                      "hex": "01000000",
+                                      "ints": [
+                                        1
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "key": "format",
+                                    "type": 6,
+                                    "value": {
+                                      "hex": "00800000",
+                                      "ints": [
+                                        32768
+                                      ]
+                                    }
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "key": "AddRequest_PromprInfo_Rs_Tail",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "iid",
+                        "type": 8,
+                        "value": "CEE5ADED-CDE8-4977-AB89-F83DD988F4B2"
+                      },
+                      {
+                        "key": "name",
+                        "type": 8,
+                        "value": "AddRequest_PromprInfo_Rs_Tail"
+                      },
+                      {
+                        "key": "properties",
+                        "type": 11,
+                        "value": [
+                          {
+                            "key": "name",
+                            "type": 8,
+                            "value": "AddRequest_PromprInfo_Rs_Tail"
+                          },
+                          {
+                            "key": "margin",
+                            "type": 9,
+                            "value": {
+                              "hex": "58000000000000000000000006000000",
+                              "ints": [
+                                88,
+                                0,
+                                0,
+                                6
+                              ]
+                            }
+                          },
+                          {
+                            "key": "applyAnchor",
+                            "type": 1,
+                            "value": {
+                              "hex": "01000000",
+                              "ints": [
+                                1
+                              ]
+                            }
+                          },
+                          {
+                            "key": "anchor",
+                            "type": 8,
+                            "value": "TOPLEFT,RIGHT"
+                          },
+                          {
+                            "key": "autoHeight",
+                            "type": 1,
+                            "value": {
+                              "hex": "01000000",
+                              "ints": [
+                                1
+                              ]
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "key": "AddRequest_Response_Sp",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "iid",
+                        "type": 8,
+                        "value": "FCAA4CE1-0CCE-4D72-BC81-E95F3CCB86D9"
+                      },
+                      {
+                        "key": "name",
+                        "type": 8,
+                        "value": "AddRequest_Response_Sp"
+                      },
+                      {
+                        "key": "properties",
+                        "type": 11,
+                        "value": [
+                          {
+                            "key": "name",
+                            "type": 8,
+                            "value": "AddRequest_Response_Sp"
+                          },
+                          {
+                            "key": "margin",
+                            "type": 9,
+                            "value": {
+                              "hex": "1c000000000000000000000000000000",
+                              "ints": [
+                                28,
+                                0,
+                                0,
+                                0
+                              ]
+                            }
+                          },
+                          {
+                            "key": "applyAnchor",
+                            "type": 1,
+                            "value": {
+                              "hex": "01000000",
+                              "ints": [
+                                1
+                              ]
+                            }
+                          },
+                          {
+                            "key": "anchor",
+                            "type": 8,
+                            "value": "TOPLEFT,RIGHT"
+                          },
+                          {
+                            "key": "size",
+                            "type": 9,
+                            "value": {
+                              "hex": "2c01000073000000",
+                              "ints": [
+                                300,
+                                115
+                              ]
+                            }
+                          },
+                          {
+                            "key": "autoHeight",
+                            "type": 1,
+                            "value": {
+                              "hex": "01000000",
+                              "ints": [
+                                1
+                              ]
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "key": "children",
+                        "type": 11,
+                        "value": [
+                          {
+                            "key": "1",
+                            "type": 11,
+                            "value": [
+                              {
+                                "key": "iid",
+                                "type": 8,
+                                "value": "FCAA4CE1-0CCE-4D72-BC81-E95F3CCB86D9"
+                              },
+                              {
+                                "key": "properties",
+                                "type": 11,
+                                "value": [
+                                  {
+                                    "key": "margin",
+                                    "type": 9,
+                                    "value": {
+                                      "hex": "3a000000000000000000000000000000",
+                                      "ints": [
+                                        58,
+                                        0,
+                                        0,
+                                        0
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "key": "autoHeight",
+                                    "type": 1,
+                                    "value": {
+                                      "hex": "01000000",
+                                      "ints": [
+                                        1
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "key": "autoWidth",
+                                    "type": 1,
+                                    "value": {
+                                      "hex": "01000000",
+                                      "ints": [
+                                        1
+                                      ]
+                                    }
+                                  }
+                                ]
+                              },
+                              {
+                                "key": "children",
+                                "type": 11,
+                                "value": [
+                                  {
+                                    "key": "AddRequest_AddtionalInfo_Rs",
+                                    "type": 11,
+                                    "value": [
+                                      {
+                                        "key": "iid",
+                                        "type": 8,
+                                        "value": "8453C5F2-8565-4d1f-A237-B66F8BAFEFAB"
+                                      },
+                                      {
+                                        "key": "name",
+                                        "type": 8,
+                                        "value": "AddRequest_AddtionalInfo_Rs"
+                                      },
+                                      {
+                                        "key": "properties",
+                                        "type": 11,
+                                        "value": [
+                                          {
+                                            "key": "padding",
+                                            "type": 9,
+                                            "value": {
+                                              "hex": "01000000010000000100000001000000",
+                                              "ints": [
+                                                1,
+                                                1,
+                                                1,
+                                                1
+                                              ]
+                                            }
+                                          },
+                                          {
+                                            "key": "name",
+                                            "type": 8,
+                                            "value": "AddRequest_AddtionalInfo_Rs"
+                                          },
+                                          {
+                                            "key": "staticBkColor",
+                                            "type": 6,
+                                            "value": {
+                                              "hex": "fff4e8ff",
+                                              "ints": [
+                                                -1510145
+                                              ]
+                                            }
+                                          },
+                                          {
+                                            "key": "editTextColor",
+                                            "type": 6,
+                                            "value": {
+                                              "hex": "301c00ff",
+                                              "ints": [
+                                                -16770000
+                                              ]
+                                            }
+                                          },
+                                          {
+                                            "key": "margin",
+                                            "type": 9,
+                                            "value": {
+                                              "hex": "04000000010000000000000002000000",
+                                              "ints": [
+                                                4,
+                                                1,
+                                                0,
+                                                2
+                                              ]
+                                            }
+                                          },
+                                          {
+                                            "key": "editMargin",
+                                            "type": 9,
+                                            "value": {
+                                              "hex": "01000000020000000100000002000000",
+                                              "ints": [
+                                                1,
+                                                2,
+                                                1,
+                                                2
+                                              ]
+                                            }
+                                          },
+                                          {
+                                            "key": "font",
+                                            "type": 11,
+                                            "value": [
+                                              {
+                                                "key": "iid",
+                                                "type": 8,
+                                                "value": "208308FE-CD22-4420-BF71-80396E326181"
+                                              },
+                                              {
+                                                "key": "properties",
+                                                "type": 11,
+                                                "value": [
+                                                  {
+                                                    "key": "height",
+                                                    "type": 15,
+                                                    "value": {
+                                                      "hex": "0000000000002240",
+                                                      "ints": [
+                                                        0,
+                                                        1075970048
+                                                      ]
+                                                    }
+                                                  },
+                                                  {
+                                                    "key": "weight",
+                                                    "type": 7,
+                                                    "value": {
+                                                      "hex": "58020000",
+                                                      "ints": [
+                                                        600
+                                                      ]
+                                                    }
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "key": "size",
+                                            "type": 9,
+                                            "value": {
+                                              "hex": "e00000002d000000",
+                                              "ints": [
+                                                224,
+                                                45
+                                              ]
+                                            }
+                                          },
+                                          {
+                                            "key": "multiline",
+                                            "type": 1,
+                                            "value": {
+                                              "hex": "01000000",
+                                              "ints": [
+                                                1
+                                              ]
+                                            }
+                                          },
+                                          {
+                                            "key": "readOnly",
+                                            "type": 1,
+                                            "value": {
+                                              "hex": "01000000",
+                                              "ints": [
+                                                1
+                                              ]
+                                            }
+                                          },
+                                          {
+                                            "key": "paddingDraw",
+                                            "type": 11,
+                                            "value": [
+                                              {
+                                                "key": "iid",
+                                                "type": 8,
+                                                "value": "E80B5869-91D5-40e0-A777-E0DC242B8306"
+                                              },
+                                              {
+                                                "key": "properties",
+                                                "type": 11,
+                                                "value": [
+                                                  {
+                                                    "key": "clrBorder",
+                                                    "type": 6,
+                                                    "value": {
+                                                      "hex": "e6dda9ff",
+                                                      "ints": [
+                                                        -5644826
+                                                      ]
+                                                    }
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "key": "AddRequest_AcAndAdd_Cbtn",
+                            "type": 11,
+                            "value": [
+                              {
+                                "key": "iid",
+                                "type": 8,
+                                "value": "A51E769A-A00A-4164-93C4-E4042A97B3ED"
+                              },
+                              {
+                                "key": "name",
+                                "type": 8,
+                                "value": "AddRequest_AcAndAdd_Cbtn"
+                              },
+                              {
+                                "key": "properties",
+                                "type": 11,
+                                "value": [
+                                  {
+                                    "key": "name",
+                                    "type": 8,
+                                    "value": "AddRequest_AcAndAdd_Cbtn"
+                                  },
+                                  {
+                                    "key": "size",
+                                    "type": 9,
+                                    "value": {
+                                      "hex": "5000000016000000",
+                                      "ints": [
+                                        80,
+                                        22
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "key": "config",
+                                    "type": 8,
+                                    "value": "radiobutton"
+                                  },
+                                  {
+                                    "key": "anchor",
+                                    "type": 8,
+                                    "value": "TOPLEFT"
+                                  },
+                                  {
+                                    "key": "margin",
+                                    "type": 9,
+                                    "value": {
+                                      "hex": "00000000100000000000000000000000",
+                                      "ints": [
+                                        0,
+                                        16,
+                                        0,
+                                        0
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "key": "text",
+                                    "type": 8,
+                                    "value": "$platform:AddBuddy_AgreeAndAdd"
+                                  },
+                                  {
+                                    "key": "autoHeight",
+                                    "type": 1,
+                                    "value": {
+                                      "hex": "01000000",
+                                      "ints": [
+                                        1
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "key": "autoWidth",
+                                    "type": 1,
+                                    "value": {
+                                      "hex": "01000000",
+                                      "ints": [
+                                        1
+                                      ]
+                                    }
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "key": "AddRequest_Accept_Cbtn",
+                            "type": 11,
+                            "value": [
+                              {
+                                "key": "iid",
+                                "type": 8,
+                                "value": "A51E769A-A00A-4164-93C4-E4042A97B3ED"
+                              },
+                              {
+                                "key": "name",
+                                "type": 8,
+                                "value": "AddRequest_Accept_Cbtn"
+                              },
+                              {
+                                "key": "properties",
+                                "type": 11,
+                                "value": [
+                                  {
+                                    "key": "name",
+                                    "type": 8,
+                                    "value": "AddRequest_Accept_Cbtn"
+                                  },
+                                  {
+                                    "key": "size",
+                                    "type": 9,
+                                    "value": {
+                                      "hex": "5000000016000000",
+                                      "ints": [
+                                        80,
+                                        22
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "key": "config",
+                                    "type": 8,
+                                    "value": "radiobutton"
+                                  },
+                                  {
+                                    "key": "anchor",
+                                    "type": 8,
+                                    "value": "TOPLEFT"
+                                  },
+                                  {
+                                    "key": "margin",
+                                    "type": 9,
+                                    "value": {
+                                      "hex": "00000000000000000000000000000000",
+                                      "ints": [
+                                        0,
+                                        0,
+                                        0,
+                                        0
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "key": "text",
+                                    "type": 8,
+                                    "value": "$platform:AddBuddy_Agree"
+                                  },
+                                  {
+                                    "key": "autoWidth",
+                                    "type": 1,
+                                    "value": {
+                                      "hex": "01000000",
+                                      "ints": [
+                                        1
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "key": "autoHeight",
+                                    "type": 1,
+                                    "value": {
+                                      "hex": "01000000",
+                                      "ints": [
+                                        1
+                                      ]
+                                    }
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "key": "AddRequest_Refuse_Cbtn",
+                            "type": 11,
+                            "value": [
+                              {
+                                "key": "iid",
+                                "type": 8,
+                                "value": "A51E769A-A00A-4164-93C4-E4042A97B3ED"
+                              },
+                              {
+                                "key": "name",
+                                "type": 8,
+                                "value": "AddRequest_Refuse_Cbtn"
+                              },
+                              {
+                                "key": "properties",
+                                "type": 11,
+                                "value": [
+                                  {
+                                    "key": "name",
+                                    "type": 8,
+                                    "value": "AddRequest_Refuse_Cbtn"
+                                  },
+                                  {
+                                    "key": "size",
+                                    "type": 9,
+                                    "value": {
+                                      "hex": "5000000016000000",
+                                      "ints": [
+                                        80,
+                                        22
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "key": "config",
+                                    "type": 8,
+                                    "value": "radiobutton"
+                                  },
+                                  {
+                                    "key": "anchor",
+                                    "type": 8,
+                                    "value": "TOPLEFT"
+                                  },
+                                  {
+                                    "key": "margin",
+                                    "type": 9,
+                                    "value": {
+                                      "hex": "00000000000000000000000000000000",
+                                      "ints": [
+                                        0,
+                                        0,
+                                        0,
+                                        0
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "key": "text",
+                                    "type": 8,
+                                    "value": "$platform:AddBuddy_Reject"
+                                  },
+                                  {
+                                    "key": "autoWidth",
+                                    "type": 1,
+                                    "value": {
+                                      "hex": "01000000",
+                                      "ints": [
+                                        1
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "key": "autoHeight",
+                                    "type": 1,
+                                    "value": {
+                                      "hex": "01000000",
+                                      "ints": [
+                                        1
+                                      ]
+                                    }
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "key": "AddRequest_Refuse_Edit",
+                            "type": 11,
+                            "value": [
+                              {
+                                "key": "iid",
+                                "type": 8,
+                                "value": "8453C5F2-8565-4d1f-A237-B66F8BAFEFAB"
+                              },
+                              {
+                                "key": "name",
+                                "type": 8,
+                                "value": "AddRequest_Refuse_Edit"
+                              },
+                              {
+                                "key": "properties",
+                                "type": 11,
+                                "value": [
+                                  {
+                                    "key": "name",
+                                    "type": 8,
+                                    "value": "AddRequest_Refuse_Edit"
+                                  },
+                                  {
+                                    "key": "location",
+                                    "type": 9,
+                                    "value": {
+                                      "hex": "0900000043000000",
+                                      "ints": [
+                                        9,
+                                        67
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "key": "size",
+                                    "type": 9,
+                                    "value": {
+                                      "hex": "0f01000016000000",
+                                      "ints": [
+                                        271,
+                                        22
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "key": "config",
+                                    "type": 8,
+                                    "value": "edit"
+                                  },
+                                  {
+                                    "key": "margin",
+                                    "type": 9,
+                                    "value": {
+                                      "hex": "11000000010000000000000000000000",
+                                      "ints": [
+                                        17,
+                                        1,
+                                        0,
+                                        0
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "key": "hidden",
+                                    "type": 1,
+                                    "value": {
+                                      "hex": "00000000",
+                                      "ints": [
+                                        0
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "key": "defaultText",
+                                    "type": 8,
+                                    "value": "$platform:AddBuddy_RejectReason"
+                                  },
+                                  {
+                                    "key": "limitLength",
+                                    "type": 7,
+                                    "value": {
+                                      "hex": "4b000000",
+                                      "ints": [
+                                        75
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "key": "limitType",
+                                    "type": 8,
+                                    "value": "UTF8"
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "key": "AddRequest_ToBlackList_Cbtn",
+                            "type": 11,
+                            "value": [
+                              {
+                                "key": "iid",
+                                "type": 8,
+                                "value": "A51E769A-A00A-4164-93C4-E4042A97B3ED"
+                              },
+                              {
+                                "key": "name",
+                                "type": 8,
+                                "value": "AddRequest_ToBlackList_Cbtn"
+                              },
+                              {
+                                "key": "properties",
+                                "type": 11,
+                                "value": [
+                                  {
+                                    "key": "name",
+                                    "type": 8,
+                                    "value": "AddRequest_ToBlackList_Cbtn"
+                                  },
+                                  {
+                                    "key": "margin",
+                                    "type": 9,
+                                    "value": {
+                                      "hex": "0e000000020000000000000000000000",
+                                      "ints": [
+                                        14,
+                                        2,
+                                        0,
+                                        0
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "key": "location",
+                                    "type": 9,
+                                    "value": {
+                                      "hex": "070000005c000000",
+                                      "ints": [
+                                        7,
+                                        92
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "key": "size",
+                                    "type": 9,
+                                    "value": {
+                                      "hex": "8400000015000000",
+                                      "ints": [
+                                        132,
+                                        21
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "key": "text",
+                                    "type": 8,
+                                    "value": "$platform:AddBuddy_ToBlackList"
+                                  },
+                                  {
+                                    "key": "config",
+                                    "type": 8,
+                                    "value": "checkbutton"
+                                  },
+                                  {
+                                    "key": "autoHeight",
+                                    "type": 1,
+                                    "value": {
+                                      "hex": "01000000",
+                                      "ints": [
+                                        1
+                                      ]
+                                    }
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "key": "stImpeachUser",
+                            "type": 11,
+                            "value": [
+                              {
+                                "key": "iid",
+                                "type": 8,
+                                "value": "CEE5ADED-CDE8-4977-AB89-F83DD988F4B2"
+                              },
+                              {
+                                "key": "name",
+                                "type": 8,
+                                "value": "stImpeachUser"
+                              },
+                              {
+                                "key": "properties",
+                                "type": 11,
+                                "value": [
+                                  {
+                                    "key": "name",
+                                    "type": 8,
+                                    "value": "stImpeachUser"
+                                  },
+                                  {
+                                    "key": "cursor",
+                                    "type": 8,
+                                    "value": "hand"
+                                  },
+                                  {
+                                    "key": "config",
+                                    "type": 8,
+                                    "value": "LinkStatic"
+                                  },
+                                  {
+                                    "key": "location",
+                                    "type": 9,
+                                    "value": {
+                                      "hex": "f8000000e8000000",
+                                      "ints": [
+                                        248,
+                                        232
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "key": "size",
+                                    "type": 9,
+                                    "value": {
+                                      "hex": "5000000016000000",
+                                      "ints": [
+                                        80,
+                                        22
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "key": "zOrder",
+                                    "type": 7,
+                                    "value": {
+                                      "hex": "09000000",
+                                      "ints": [
+                                        9
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "key": "reportId",
+                                    "type": 8,
+                                    "value": "7883D216-55C9-43E9-8927-584965EFB3A9"
+                                  },
+                                  {
+                                    "key": "text",
+                                    "type": 8,
+                                    "value": "$platform:Link_AddFrend_Impeach_User"
+                                  },
+                                  {
+                                    "key": "anchor",
+                                    "type": 8,
+                                    "value": "BOTTOMRIGHT"
+                                  },
+                                  {
+                                    "key": "applyAnchor",
+                                    "type": 1,
+                                    "value": {
+                                      "hex": "01000000",
+                                      "ints": [
+                                        1
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "key": "autoHeight",
+                                    "type": 1,
+                                    "value": {
+                                      "hex": "01000000",
+                                      "ints": [
+                                        1
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "key": "autoWidth",
+                                    "type": 1,
+                                    "value": {
+                                      "hex": "01000000",
+                                      "ints": [
+                                        1
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "key": "margin",
+                                    "type": 9,
+                                    "value": {
+                                      "hex": "00000000020000000f0000000c000000",
+                                      "ints": [
+                                        0,
+                                        2,
+                                        15,
+                                        12
+                                      ]
+                                    }
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

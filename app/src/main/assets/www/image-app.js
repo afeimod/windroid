@@ -21,11 +21,12 @@
     const box=E('div','app-image-viewer xp-app'),toolbar=E('div','app-toolbar'),stage=E('div','app-image-stage'),bar=E('div','app-status',text('正在打开图片…','Opening picture…'));
     const media=E('img','app-image-content');media.alt=args.name||'';
     stage.append(media);box.append(toolbar,stage,bar);
-    let assetToken=null,objectUrl=null,closed=false;
-    const dispose=()=>{closed=true;if(objectUrl)URL.revokeObjectURL(objectUrl);release(assetToken);states.delete(key);};
+    let assetToken=null,objectUrl=null,closed=false,editor=null,discardConfirmed=false;
+    const dispose=()=>{if(!discardConfirmed&&editor?.confirmClose(()=>{discardConfirmed=true;win.close();})===false)return false;closed=true;editor?.dispose();if(objectUrl)URL.revokeObjectURL(objectUrl);release(assetToken);states.delete(key);};
     const win=XP.openWindow({id:key,title:args.name||text('图片查看器','Picture Viewer'),icon:'pictures',width:720,height:500,minWidth:330,minHeight:250,content:box,onClose:dispose});
     states.set(key,{win,dispose});
     const closeBtn=button(text('关闭','Close'),()=>win.close());toolbar.append(closeBtn);
+    editor=XP.imageEditor?.attach({root:box,stage,media,toolbar,status:bar,args,win});
     if(args.source==='storage'){
       request('open',{session:args.session,id:args.entryId}).then(result=>{
         if(closed){release(result?.assetToken);return;}if(!result?.url)throw new Error(text('原生媒体服务没有返回可播放资源。','The native media service did not return a playable asset.'));

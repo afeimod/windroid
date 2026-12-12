@@ -164,10 +164,8 @@ private fun GamepadFloatingBallContent(onPersistConfig: (() -> Unit)?) {
     val baseX by rememberUpdatedState(GamepadController.ballPosX)
     val baseY by rememberUpdatedState(GamepadController.ballPosY)
 
-    // v6.2（用户：“悬浮球以及调出的菜单也太大了，全都降低50%”）：
-    // 球体 54→28dp；菜单宽 232→190dp + 全部改紧凑多排网格芯片
-    //（v1.2.0：宽度随横屏双箱盒布局自适应，移入 BoxWithConstraints 计算）
-    val ballSize = 28.dp
+    // Enlarged for clearer reach/tap targets on large desktop displays.
+    val ballSize = 42.dp
     // 按压反馈
     val pressScale by animateFloatAsState(
         targetValue = if (pressed) 0.86f else 1f,
@@ -202,7 +200,7 @@ private fun GamepadFloatingBallContent(onPersistConfig: (() -> Unit)?) {
         )
         // Leave each three-column group enough width for circular buttons and
         // short captions; the viewport cap still governs narrow embedded windows.
-        val menuWidth = (if (splitPanels) 360.dp else 180.dp).coerceAtMost((maxWidth - 12.dp).coerceAtLeast(1.dp))
+        val menuWidth = (if (splitPanels) 420.dp else 220.dp).coerceAtMost((maxWidth - 12.dp).coerceAtLeast(1.dp))
         val menuWpx = with(density) { menuWidth.toPx() }
         val ballPx = with(density) { ballSize.toPx() }
 
@@ -616,7 +614,7 @@ private fun GamepadFloatingBallContent(onPersistConfig: (() -> Unit)?) {
                             Text(
                                 "浏览器快捷",
                                 color = Color(0xFF555555),
-                                fontSize = 9.sp,
+                                fontSize = 11.sp,
                                 maxLines = 1,
                                 overflow = TextOverflow.Ellipsis,
                                 modifier = Modifier.padding(horizontal = 12.dp, vertical = 2.dp)
@@ -628,7 +626,7 @@ private fun GamepadFloatingBallContent(onPersistConfig: (() -> Unit)?) {
             }
         }
 
-        // ===== 悬浮球本体（v6.2：28dp，矢量手柄图标替代 emoji） =====
+        // ===== 悬浮球本体（42dp，矢量手柄图标替代 emoji） =====
         Box(
             modifier = Modifier
                 .offset { IntOffset(pos.x.roundToInt(), pos.y.roundToInt()) }
@@ -878,7 +876,7 @@ private fun X11QuickChip(
                     active && !pressed -> Color.White
                     else -> tint
                 },
-                iconSize = if (compact) 16.dp else 18.dp
+                iconSize = if (compact) 20.dp else 22.dp
             )
         }
         Spacer(Modifier.height(2.dp))
@@ -889,8 +887,8 @@ private fun X11QuickChip(
                 danger -> Color(0xFF990000)
                 else -> Color(0xFF101010)
             },
-            fontSize = if (compact) 8.5.sp else 9.sp,
-            lineHeight = if (compact) 11.sp else 12.sp,
+            fontSize = if (compact) 10.sp else 10.5.sp,
+            lineHeight = if (compact) 12.sp else 13.sp,
             maxLines = 1,
             overflow = TextOverflow.Ellipsis,
             textAlign = TextAlign.Center,

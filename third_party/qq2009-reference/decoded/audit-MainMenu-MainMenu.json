@@ -1,0 +1,2996 @@
+[
+  {
+    "key": "MainMenu",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "99191728-BEDC-4D94-ADB2-B530E6CA691B"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "MainMenu"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "MainMenu"
+          },
+          {
+            "key": "border",
+            "type": 9,
+            "value": {
+              "hex": "030000000b0000000300000028000000",
+              "ints": [
+                3,
+                11,
+                3,
+                40
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "key": "children",
+        "type": 11,
+        "value": [
+          {
+            "key": "Frame_Bottom",
+            "type": 11,
+            "value": [
+              {
+                "key": "iid",
+                "type": 8,
+                "value": "A5DFF81A-B003-4967-A286-87EB38041C7C"
+              },
+              {
+                "key": "name",
+                "type": 8,
+                "value": "Frame_Bottom"
+              },
+              {
+                "key": "properties",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "size",
+                    "type": 9,
+                    "value": {
+                      "hex": "0000000028000000",
+                      "ints": [
+                        0,
+                        40
+                      ]
+                    }
+                  },
+                  {
+                    "key": "name",
+                    "type": 8,
+                    "value": "Frame_Bottom"
+                  },
+                  {
+                    "key": "autoWidth",
+                    "type": 1,
+                    "value": {
+                      "hex": "01000000",
+                      "ints": [
+                        1
+                      ]
+                    }
+                  },
+                  {
+                    "key": "anchor",
+                    "type": 8,
+                    "value": "BOTTOMLEFT,RIGHT"
+                  },
+                  {
+                    "key": "applyAnchor",
+                    "type": 1,
+                    "value": {
+                      "hex": "01000000",
+                      "ints": [
+                        1
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "key": "children",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "MenuButton",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "iid",
+                        "type": 8,
+                        "value": "A280366E-B916-4930-9027-24D7F60134F3"
+                      },
+                      {
+                        "key": "name",
+                        "type": 8,
+                        "value": "MenuButton"
+                      },
+                      {
+                        "key": "properties",
+                        "type": 11,
+                        "value": [
+                          {
+                            "key": "name",
+                            "type": 8,
+                            "value": "MenuButton"
+                          },
+                          {
+                            "key": "autoHeight",
+                            "type": 1,
+                            "value": {
+                              "hex": "01000000",
+                              "ints": [
+                                1
+                              ]
+                            }
+                          },
+                          {
+                            "key": "autoWidth",
+                            "type": 1,
+                            "value": {
+                              "hex": "01000000",
+                              "ints": [
+                                1
+                              ]
+                            }
+                          },
+                          {
+                            "key": "file",
+                            "type": 8,
+                            "value": "platformtheme:MainPanel\\\\MainMenuButton\\\\MainPanel_MainMenuButton_Background_background.png"
+                          },
+                          {
+                            "key": "colorize",
+                            "type": 1,
+                            "value": {
+                              "hex": "01000000",
+                              "ints": [
+                                1
+                              ]
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "key": "children",
+                        "type": 11,
+                        "value": [
+                          {
+                            "key": "MenuButtonImage",
+                            "type": 11,
+                            "value": [
+                              {
+                                "key": "iid",
+                                "type": 8,
+                                "value": "A280366E-B916-4930-9027-24D7F60134F3"
+                              },
+                              {
+                                "key": "name",
+                                "type": 8,
+                                "value": "MenuButtonImage"
+                              },
+                              {
+                                "key": "properties",
+                                "type": 11,
+                                "value": [
+                                  {
+                                    "key": "name",
+                                    "type": 8,
+                                    "value": "MenuButtonImage"
+                                  },
+                                  {
+                                    "key": "location",
+                                    "type": 9,
+                                    "value": {
+                                      "hex": "0a00000009000000",
+                                      "ints": [
+                                        10,
+                                        9
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "key": "autoHeight",
+                                    "type": 1,
+                                    "value": {
+                                      "hex": "01000000",
+                                      "ints": [
+                                        1
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "key": "autoWidth",
+                                    "type": 1,
+                                    "value": {
+                                      "hex": "01000000",
+                                      "ints": [
+                                        1
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "key": "file",
+                                    "type": 8,
+                                    "value": "platformtheme:MainPanel\\\\MainMenuButton\\\\All_MainPanel_MainMenuButton_highlight_on.png"
+                                  },
+                                  {
+                                    "key": "colorize",
+                                    "type": 1,
+                                    "value": {
+                                      "hex": "00000000",
+                                      "ints": [
+                                        0
+                                      ]
+                                    }
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "key": "staticMainMenuBtnCenter",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "iid",
+                        "type": 8,
+                        "value": "CEE5ADED-CDE8-4977-AB89-F83DD988F4B2"
+                      },
+                      {
+                        "key": "name",
+                        "type": 8,
+                        "value": "staticMainMenuBtnCenter"
+                      },
+                      {
+                        "key": "properties",
+                        "type": 11,
+                        "value": [
+                          {
+                            "key": "size",
+                            "type": 9,
+                            "value": {
+                              "hex": "0100000001000000",
+                              "ints": [
+                                1,
+                                1
+                              ]
+                            }
+                          },
+                          {
+                            "key": "name",
+                            "type": 8,
+                            "value": "staticMainMenuBtnCenter"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "Menu_ALLServices",
+            "type": 11,
+            "value": [
+              {
+                "key": "iid",
+                "type": 8,
+                "value": "5928D9B1-18F4-417B-B688-64058662E768"
+              },
+              {
+                "key": "name",
+                "type": 8,
+                "value": "Menu_ALLServices"
+              },
+              {
+                "key": "properties",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "name",
+                    "type": 8,
+                    "value": "Menu_ALLServices"
+                  },
+                  {
+                    "key": "reportId",
+                    "type": 8,
+                    "value": "5411963E-2109-4DDC-8D0D-235F3008A990"
+                  },
+                  {
+                    "key": "config",
+                    "type": 8,
+                    "value": "MainMenuSmallItem"
+                  },
+                  {
+                    "key": "text",
+                    "type": 8,
+                    "value": "$platform:MainMenu_AllServices"
+                  },
+                  {
+                    "key": "texture",
+                    "type": 8,
+                    "value": "platformres:MainPanel\\\\MainMenuFrame\\\\mainmenu_allservices.png"
+                  },
+                  {
+                    "key": "subMenu",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "iid",
+                        "type": 8,
+                        "value": "99191728-BEDC-4D94-ADB2-B530E6CA691B"
+                      },
+                      {
+                        "key": "name",
+                        "type": 8,
+                        "value": "SubMenu"
+                      },
+                      {
+                        "key": "properties",
+                        "type": 11,
+                        "value": [
+                          {
+                            "key": "name",
+                            "type": 8,
+                            "value": "SubMenu"
+                          }
+                        ]
+                      },
+                      {
+                        "key": "children",
+                        "type": 11,
+                        "value": [
+                          {
+                            "key": "Menu_ALLServices_TencentNet",
+                            "type": 11,
+                            "value": [
+                              {
+                                "key": "iid",
+                                "type": 8,
+                                "value": "5928D9B1-18F4-417B-B688-64058662E768"
+                              },
+                              {
+                                "key": "name",
+                                "type": 8,
+                                "value": "Menu_ALLServices_TencentNet"
+                              },
+                              {
+                                "key": "properties",
+                                "type": 11,
+                                "value": [
+                                  {
+                                    "key": "name",
+                                    "type": 8,
+                                    "value": "Menu_ALLServices_TencentNet"
+                                  },
+                                  {
+                                    "key": "reportId",
+                                    "type": 8,
+                                    "value": "5825063E-FB5F-42A3-98CF-0D59C3F9925D"
+                                  },
+                                  {
+                                    "key": "text",
+                                    "type": 8,
+                                    "value": "$platform:MainMenu_TencentNet"
+                                  },
+                                  {
+                                    "key": "texture",
+                                    "type": 8,
+                                    "value": "platformres:MainPanel\\\\MainMenuFrame\\\\TencentNet.png"
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "key": "Menu_ALLServices_QQZone",
+                            "type": 11,
+                            "value": [
+                              {
+                                "key": "iid",
+                                "type": 8,
+                                "value": "5928D9B1-18F4-417B-B688-64058662E768"
+                              },
+                              {
+                                "key": "name",
+                                "type": 8,
+                                "value": "Menu_ALLServices_QQZone"
+                              },
+                              {
+                                "key": "properties",
+                                "type": 11,
+                                "value": [
+                                  {
+                                    "key": "name",
+                                    "type": 8,
+                                    "value": "Menu_ALLServices_QQZone"
+                                  },
+                                  {
+                                    "key": "reportId",
+                                    "type": 8,
+                                    "value": "084EB7F6-0982-4E75-9513-E588205EEEA1"
+                                  },
+                                  {
+                                    "key": "text",
+                                    "type": 8,
+                                    "value": "$platform:MainMenu_QQZone"
+                                  },
+                                  {
+                                    "key": "texture",
+                                    "type": 8,
+                                    "value": "platformres:MainPanel\\\\MainMenuFrame\\\\QQZone.png"
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "key": "Menu_ALLServices_PaiPaiShopping",
+                            "type": 11,
+                            "value": [
+                              {
+                                "key": "iid",
+                                "type": 8,
+                                "value": "5928D9B1-18F4-417B-B688-64058662E768"
+                              },
+                              {
+                                "key": "name",
+                                "type": 8,
+                                "value": "Menu_ALLServices_PaiPaiShopping"
+                              },
+                              {
+                                "key": "properties",
+                                "type": 11,
+                                "value": [
+                                  {
+                                    "key": "name",
+                                    "type": 8,
+                                    "value": "Menu_ALLServices_PaiPaiShopping"
+                                  },
+                                  {
+                                    "key": "reportId",
+                                    "type": 8,
+                                    "value": "B4D60E29-36A9-415B-A3DE-293572147AB6"
+                                  },
+                                  {
+                                    "key": "text",
+                                    "type": 8,
+                                    "value": "$platform:MainMenu_PaiPaiShopping"
+                                  },
+                                  {
+                                    "key": "texture",
+                                    "type": 8,
+                                    "value": "platformres:MainPanel\\\\MainMenuFrame\\\\PaiPai.png"
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "key": "Menu_ALLServices_SoSoSearch",
+                            "type": 11,
+                            "value": [
+                              {
+                                "key": "iid",
+                                "type": 8,
+                                "value": "5928D9B1-18F4-417B-B688-64058662E768"
+                              },
+                              {
+                                "key": "name",
+                                "type": 8,
+                                "value": "Menu_ALLServices_SoSoSearch"
+                              },
+                              {
+                                "key": "properties",
+                                "type": 11,
+                                "value": [
+                                  {
+                                    "key": "name",
+                                    "type": 8,
+                                    "value": "Menu_ALLServices_SoSoSearch"
+                                  },
+                                  {
+                                    "key": "reportId",
+                                    "type": 8,
+                                    "value": "7AB91FB9-33A2-486E-B707-9F38AC34253F"
+                                  },
+                                  {
+                                    "key": "text",
+                                    "type": 8,
+                                    "value": "$platform:MainMenu_SOSOSearch"
+                                  },
+                                  {
+                                    "key": "texture",
+                                    "type": 8,
+                                    "value": "platformres:MainPanel\\\\MainMenuFrame\\\\SoSo.png"
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "key": "Menu_ALLServices_Sep",
+                            "type": 11,
+                            "value": [
+                              {
+                                "key": "iid",
+                                "type": 8,
+                                "value": "5928D9B1-18F4-417B-B688-64058662E768"
+                              },
+                              {
+                                "key": "name",
+                                "type": 8,
+                                "value": "Menu_ALLServices_Sep"
+                              },
+                              {
+                                "key": "properties",
+                                "type": 11,
+                                "value": [
+                                  {
+                                    "key": "name",
+                                    "type": 8,
+                                    "value": "Menu_ALLServices_Sep"
+                                  },
+                                  {
+                                    "key": "seperator",
+                                    "type": 1,
+                                    "value": {
+                                      "hex": "01000000",
+                                      "ints": [
+                                        1
+                                      ]
+                                    }
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "key": "Menu_NetGames",
+                            "type": 11,
+                            "value": [
+                              {
+                                "key": "iid",
+                                "type": 8,
+                                "value": "5928D9B1-18F4-417B-B688-64058662E768"
+                              },
+                              {
+                                "key": "name",
+                                "type": 8,
+                                "value": "Menu_NetGames"
+                              },
+                              {
+                                "key": "properties",
+                                "type": 11,
+                                "value": [
+                                  {
+                                    "key": "name",
+                                    "type": 8,
+                                    "value": "Menu_NetGames"
+                                  },
+                                  {
+                                    "key": "reportId",
+                                    "type": 8,
+                                    "value": "3E3CEE9B-0CD8-468b-853F-7D152367BD26"
+                                  },
+                                  {
+                                    "key": "text",
+                                    "type": 8,
+                                    "value": "$platform:MainMenu_NetGames"
+                                  },
+                                  {
+                                    "key": "texture",
+                                    "type": 8,
+                                    "value": "platformres:MainPanel\\\\MainMenuFrame\\\\mainmenu_NetGame.png"
+                                  },
+                                  {
+                                    "key": "subMenu",
+                                    "type": 11,
+                                    "value": [
+                                      {
+                                        "key": "iid",
+                                        "type": 8,
+                                        "value": "99191728-BEDC-4D94-ADB2-B530E6CA691B"
+                                      },
+                                      {
+                                        "key": "name",
+                                        "type": 8,
+                                        "value": "SubMenu"
+                                      },
+                                      {
+                                        "key": "properties",
+                                        "type": 11,
+                                        "value": [
+                                          {
+                                            "key": "name",
+                                            "type": 8,
+                                            "value": "SubMenu"
+                                          },
+                                          {
+                                            "key": "config",
+                                            "type": 8,
+                                            "value": "menuEx"
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "key": "Menu_QQMobile",
+                            "type": 11,
+                            "value": [
+                              {
+                                "key": "iid",
+                                "type": 8,
+                                "value": "5928D9B1-18F4-417B-B688-64058662E768"
+                              },
+                              {
+                                "key": "name",
+                                "type": 8,
+                                "value": "Menu_QQMobile"
+                              },
+                              {
+                                "key": "properties",
+                                "type": 11,
+                                "value": [
+                                  {
+                                    "key": "name",
+                                    "type": 8,
+                                    "value": "Menu_QQMobile"
+                                  },
+                                  {
+                                    "key": "reportId",
+                                    "type": 8,
+                                    "value": "EED163C7-549E-48c6-9855-16B330A2A9E9"
+                                  },
+                                  {
+                                    "key": "text",
+                                    "type": 8,
+                                    "value": "$platform:MainMenu_QQMobile"
+                                  },
+                                  {
+                                    "key": "texture",
+                                    "type": 8,
+                                    "value": "platformres:MainPanel\\\\MainMenuFrame\\\\mainmenu_mobilebtn20_mobile.png"
+                                  },
+                                  {
+                                    "key": "subMenu",
+                                    "type": 11,
+                                    "value": [
+                                      {
+                                        "key": "iid",
+                                        "type": 8,
+                                        "value": "99191728-BEDC-4D94-ADB2-B530E6CA691B"
+                                      },
+                                      {
+                                        "key": "name",
+                                        "type": 8,
+                                        "value": "SubMenu"
+                                      },
+                                      {
+                                        "key": "properties",
+                                        "type": 11,
+                                        "value": [
+                                          {
+                                            "key": "name",
+                                            "type": 8,
+                                            "value": "SubMenu"
+                                          },
+                                          {
+                                            "key": "config",
+                                            "type": 8,
+                                            "value": "menuEx"
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "key": "children",
+                                        "type": 11,
+                                        "value": [
+                                          {
+                                            "key": "MainMenu_QQMobile_SuperQQ",
+                                            "type": 11,
+                                            "value": [
+                                              {
+                                                "key": "iid",
+                                                "type": 8,
+                                                "value": "5928D9B1-18F4-417B-B688-64058662E768"
+                                              },
+                                              {
+                                                "key": "name",
+                                                "type": 8,
+                                                "value": "MainMenu_QQMobile_SuperQQ"
+                                              },
+                                              {
+                                                "key": "properties",
+                                                "type": 11,
+                                                "value": [
+                                                  {
+                                                    "key": "name",
+                                                    "type": 8,
+                                                    "value": "MainMenu_QQMobile_SuperQQ"
+                                                  },
+                                                  {
+                                                    "key": "reportId",
+                                                    "type": 8,
+                                                    "value": "2D6BD8D5-E6D9-4486-B72B-4A9CF72B210F"
+                                                  },
+                                                  {
+                                                    "key": "text",
+                                                    "type": 8,
+                                                    "value": "$platform:MainMenu_QQMobile_SuperQQ"
+                                                  },
+                                                  {
+                                                    "key": "texture",
+                                                    "type": 8,
+                                                    "value": "platformres:MainPanel\\\\MainMenuFrame\\\\mainmenu_mobilebtn20_superqq.png"
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "key": "MainMenu_QQMobile_sep1",
+                                            "type": 11,
+                                            "value": [
+                                              {
+                                                "key": "iid",
+                                                "type": 8,
+                                                "value": "5928D9B1-18F4-417B-B688-64058662E768"
+                                              },
+                                              {
+                                                "key": "name",
+                                                "type": 8,
+                                                "value": "MainMenu_QQMobile_sep1"
+                                              },
+                                              {
+                                                "key": "properties",
+                                                "type": 11,
+                                                "value": [
+                                                  {
+                                                    "key": "name",
+                                                    "type": 8,
+                                                    "value": "MainMenu_QQMobile_sep1"
+                                                  },
+                                                  {
+                                                    "key": "seperator",
+                                                    "type": 1,
+                                                    "value": {
+                                                      "hex": "01000000",
+                                                      "ints": [
+                                                        1
+                                                      ]
+                                                    }
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "key": "MainMenu_QQMobile_MobileQQ",
+                                            "type": 11,
+                                            "value": [
+                                              {
+                                                "key": "iid",
+                                                "type": 8,
+                                                "value": "5928D9B1-18F4-417B-B688-64058662E768"
+                                              },
+                                              {
+                                                "key": "name",
+                                                "type": 8,
+                                                "value": "MainMenu_QQMobile_MobileQQ"
+                                              },
+                                              {
+                                                "key": "properties",
+                                                "type": 11,
+                                                "value": [
+                                                  {
+                                                    "key": "name",
+                                                    "type": 8,
+                                                    "value": "MainMenu_QQMobile_MobileQQ"
+                                                  },
+                                                  {
+                                                    "key": "reportId",
+                                                    "type": 8,
+                                                    "value": "B9AF1BFC-8BD5-44da-8116-1893B40CD80F"
+                                                  },
+                                                  {
+                                                    "key": "text",
+                                                    "type": 8,
+                                                    "value": "$platform:MainMenu_QQMobile_MobileQQ"
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "key": "MainMenu_QQMobile_3GQQ",
+                                            "type": 11,
+                                            "value": [
+                                              {
+                                                "key": "iid",
+                                                "type": 8,
+                                                "value": "5928D9B1-18F4-417B-B688-64058662E768"
+                                              },
+                                              {
+                                                "key": "name",
+                                                "type": 8,
+                                                "value": "MainMenu_QQMobile_3GQQ"
+                                              },
+                                              {
+                                                "key": "properties",
+                                                "type": 11,
+                                                "value": [
+                                                  {
+                                                    "key": "name",
+                                                    "type": 8,
+                                                    "value": "MainMenu_QQMobile_3GQQ"
+                                                  },
+                                                  {
+                                                    "key": "reportId",
+                                                    "type": 8,
+                                                    "value": "FFE3575D-554F-4403-AE39-BBE495A27F02"
+                                                  },
+                                                  {
+                                                    "key": "text",
+                                                    "type": 8,
+                                                    "value": "$platform:MainMenu_QQMobile_3GQQ"
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "key": "MainMenu_QQMobile_WAPQQ",
+                                            "type": 11,
+                                            "value": [
+                                              {
+                                                "key": "iid",
+                                                "type": 8,
+                                                "value": "5928D9B1-18F4-417B-B688-64058662E768"
+                                              },
+                                              {
+                                                "key": "name",
+                                                "type": 8,
+                                                "value": "MainMenu_QQMobile_WAPQQ"
+                                              },
+                                              {
+                                                "key": "properties",
+                                                "type": 11,
+                                                "value": [
+                                                  {
+                                                    "key": "name",
+                                                    "type": 8,
+                                                    "value": "MainMenu_QQMobile_WAPQQ"
+                                                  },
+                                                  {
+                                                    "key": "reportId",
+                                                    "type": 8,
+                                                    "value": "5CF20710-0012-49B6-B60C-324DC9CB6646"
+                                                  },
+                                                  {
+                                                    "key": "text",
+                                                    "type": 8,
+                                                    "value": "$platform:MainMenu_QQMobile_WAPQQ"
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "key": "MainMenu_QQMobile_sep2",
+                                            "type": 11,
+                                            "value": [
+                                              {
+                                                "key": "iid",
+                                                "type": 8,
+                                                "value": "5928D9B1-18F4-417B-B688-64058662E768"
+                                              },
+                                              {
+                                                "key": "name",
+                                                "type": 8,
+                                                "value": "MainMenu_QQMobile_sep2"
+                                              },
+                                              {
+                                                "key": "properties",
+                                                "type": 11,
+                                                "value": [
+                                                  {
+                                                    "key": "name",
+                                                    "type": 8,
+                                                    "value": "MainMenu_QQMobile_sep2"
+                                                  },
+                                                  {
+                                                    "key": "seperator",
+                                                    "type": 1,
+                                                    "value": {
+                                                      "hex": "01000000",
+                                                      "ints": [
+                                                        1
+                                                      ]
+                                                    }
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "key": "MainMenu_QQMobile_Game",
+                                            "type": 11,
+                                            "value": [
+                                              {
+                                                "key": "iid",
+                                                "type": 8,
+                                                "value": "5928D9B1-18F4-417B-B688-64058662E768"
+                                              },
+                                              {
+                                                "key": "name",
+                                                "type": 8,
+                                                "value": "MainMenu_QQMobile_Game"
+                                              },
+                                              {
+                                                "key": "properties",
+                                                "type": 11,
+                                                "value": [
+                                                  {
+                                                    "key": "name",
+                                                    "type": 8,
+                                                    "value": "MainMenu_QQMobile_Game"
+                                                  },
+                                                  {
+                                                    "key": "reportId",
+                                                    "type": 8,
+                                                    "value": "53F930BD-81A1-48c3-9633-B1A9EBD357AF"
+                                                  },
+                                                  {
+                                                    "key": "text",
+                                                    "type": 8,
+                                                    "value": "$platform:MainMenu_QQMobile_Game"
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "key": "MainMenu_QQMobile_Music",
+                                            "type": 11,
+                                            "value": [
+                                              {
+                                                "key": "iid",
+                                                "type": 8,
+                                                "value": "5928D9B1-18F4-417B-B688-64058662E768"
+                                              },
+                                              {
+                                                "key": "name",
+                                                "type": 8,
+                                                "value": "MainMenu_QQMobile_Music"
+                                              },
+                                              {
+                                                "key": "properties",
+                                                "type": 11,
+                                                "value": [
+                                                  {
+                                                    "key": "name",
+                                                    "type": 8,
+                                                    "value": "MainMenu_QQMobile_Music"
+                                                  },
+                                                  {
+                                                    "key": "reportId",
+                                                    "type": 8,
+                                                    "value": "6A595345-5490-4DBC-82A7-BEC8FC472501"
+                                                  },
+                                                  {
+                                                    "key": "text",
+                                                    "type": 8,
+                                                    "value": "$platform:MainMenu_QQMobile_Music"
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "key": "MainMenu_QQMobile_Theme",
+                                            "type": 11,
+                                            "value": [
+                                              {
+                                                "key": "iid",
+                                                "type": 8,
+                                                "value": "5928D9B1-18F4-417B-B688-64058662E768"
+                                              },
+                                              {
+                                                "key": "name",
+                                                "type": 8,
+                                                "value": "MainMenu_QQMobile_Theme"
+                                              },
+                                              {
+                                                "key": "properties",
+                                                "type": 11,
+                                                "value": [
+                                                  {
+                                                    "key": "name",
+                                                    "type": 8,
+                                                    "value": "MainMenu_QQMobile_Theme"
+                                                  },
+                                                  {
+                                                    "key": "reportId",
+                                                    "type": 8,
+                                                    "value": "E061A4CA-C514-4CED-8518-9A3BAFEFD957"
+                                                  },
+                                                  {
+                                                    "key": "text",
+                                                    "type": 8,
+                                                    "value": "$platform:MainMenu_QQMobile_Theme"
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "key": "MainMenu_QQMobile_sep3",
+                                            "type": 11,
+                                            "value": [
+                                              {
+                                                "key": "iid",
+                                                "type": 8,
+                                                "value": "5928D9B1-18F4-417B-B688-64058662E768"
+                                              },
+                                              {
+                                                "key": "name",
+                                                "type": 8,
+                                                "value": "MainMenu_QQMobile_sep3"
+                                              },
+                                              {
+                                                "key": "properties",
+                                                "type": 11,
+                                                "value": [
+                                                  {
+                                                    "key": "name",
+                                                    "type": 8,
+                                                    "value": "MainMenu_QQMobile_sep3"
+                                                  },
+                                                  {
+                                                    "key": "seperator",
+                                                    "type": 1,
+                                                    "value": {
+                                                      "hex": "01000000",
+                                                      "ints": [
+                                                        1
+                                                      ]
+                                                    }
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "key": "MainMenu_QQMobile_MPortal",
+                                            "type": 11,
+                                            "value": [
+                                              {
+                                                "key": "iid",
+                                                "type": 8,
+                                                "value": "5928D9B1-18F4-417B-B688-64058662E768"
+                                              },
+                                              {
+                                                "key": "name",
+                                                "type": 8,
+                                                "value": "MainMenu_QQMobile_MPortal"
+                                              },
+                                              {
+                                                "key": "properties",
+                                                "type": 11,
+                                                "value": [
+                                                  {
+                                                    "key": "name",
+                                                    "type": 8,
+                                                    "value": "MainMenu_QQMobile_MPortal"
+                                                  },
+                                                  {
+                                                    "key": "reportId",
+                                                    "type": 8,
+                                                    "value": "6E5EF939-E121-4DCA-A005-B0465FDCC4A4"
+                                                  },
+                                                  {
+                                                    "key": "text",
+                                                    "type": 8,
+                                                    "value": "$platform:MainMenu_QQMobile_MPortal"
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "key": "Menu_News",
+                            "type": 11,
+                            "value": [
+                              {
+                                "key": "iid",
+                                "type": 8,
+                                "value": "5928D9B1-18F4-417B-B688-64058662E768"
+                              },
+                              {
+                                "key": "name",
+                                "type": 8,
+                                "value": "Menu_News"
+                              },
+                              {
+                                "key": "properties",
+                                "type": 11,
+                                "value": [
+                                  {
+                                    "key": "name",
+                                    "type": 8,
+                                    "value": "Menu_News"
+                                  },
+                                  {
+                                    "key": "reportId",
+                                    "type": 8,
+                                    "value": "672A4B4D-C5C7-4dba-A9C8-637793B4341B"
+                                  },
+                                  {
+                                    "key": "text",
+                                    "type": 8,
+                                    "value": "$platform:MainMenu_News"
+                                  },
+                                  {
+                                    "key": "texture",
+                                    "type": 8,
+                                    "value": "platformres:MainPanel\\\\MainMenuFrame\\\\mainmenu_QQbtn20_QQ.png"
+                                  },
+                                  {
+                                    "key": "subMenu",
+                                    "type": 11,
+                                    "value": [
+                                      {
+                                        "key": "iid",
+                                        "type": 8,
+                                        "value": "99191728-BEDC-4D94-ADB2-B530E6CA691B"
+                                      },
+                                      {
+                                        "key": "name",
+                                        "type": 8,
+                                        "value": "SubMenu"
+                                      },
+                                      {
+                                        "key": "properties",
+                                        "type": 11,
+                                        "value": [
+                                          {
+                                            "key": "name",
+                                            "type": 8,
+                                            "value": "SubMenu"
+                                          },
+                                          {
+                                            "key": "config",
+                                            "type": 8,
+                                            "value": "menuEx"
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "key": "children",
+                                        "type": 11,
+                                        "value": [
+                                          {
+                                            "key": "Menu_News_Order",
+                                            "type": 11,
+                                            "value": [
+                                              {
+                                                "key": "iid",
+                                                "type": 8,
+                                                "value": "5928D9B1-18F4-417B-B688-64058662E768"
+                                              },
+                                              {
+                                                "key": "name",
+                                                "type": 8,
+                                                "value": "Menu_News_Order"
+                                              },
+                                              {
+                                                "key": "properties",
+                                                "type": 11,
+                                                "value": [
+                                                  {
+                                                    "key": "name",
+                                                    "type": 8,
+                                                    "value": "Menu_News_Order"
+                                                  },
+                                                  {
+                                                    "key": "reportId",
+                                                    "type": 8,
+                                                    "value": "69DED4DC-4858-43f4-8CAA-1FEBC964AB29"
+                                                  },
+                                                  {
+                                                    "key": "text",
+                                                    "type": 8,
+                                                    "value": "$platform:MainMenu_News_Order"
+                                                  },
+                                                  {
+                                                    "key": "texture",
+                                                    "type": 8,
+                                                    "value": "platformres:MainPanel\\\\MainMenuFrame\\\\mainmenu_NewsOrder.png"
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "key": "Menu_News_sep1",
+                                            "type": 11,
+                                            "value": [
+                                              {
+                                                "key": "iid",
+                                                "type": 8,
+                                                "value": "5928D9B1-18F4-417B-B688-64058662E768"
+                                              },
+                                              {
+                                                "key": "name",
+                                                "type": 8,
+                                                "value": "Menu_News_sep1"
+                                              },
+                                              {
+                                                "key": "properties",
+                                                "type": 11,
+                                                "value": [
+                                                  {
+                                                    "key": "name",
+                                                    "type": 8,
+                                                    "value": "Menu_News_sep1"
+                                                  },
+                                                  {
+                                                    "key": "seperator",
+                                                    "type": 1,
+                                                    "value": {
+                                                      "hex": "01000000",
+                                                      "ints": [
+                                                        1
+                                                      ]
+                                                    }
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "key": "MainMenu_NewsChannel",
+                                            "type": 11,
+                                            "value": [
+                                              {
+                                                "key": "iid",
+                                                "type": 8,
+                                                "value": "5928D9B1-18F4-417B-B688-64058662E768"
+                                              },
+                                              {
+                                                "key": "name",
+                                                "type": 8,
+                                                "value": "MainMenu_NewsChannel"
+                                              },
+                                              {
+                                                "key": "properties",
+                                                "type": 11,
+                                                "value": [
+                                                  {
+                                                    "key": "name",
+                                                    "type": 8,
+                                                    "value": "MainMenu_NewsChannel"
+                                                  },
+                                                  {
+                                                    "key": "reportId",
+                                                    "type": 8,
+                                                    "value": "0D76E648-04C9-4DFB-98A1-B04CD01665F9"
+                                                  },
+                                                  {
+                                                    "key": "text",
+                                                    "type": 8,
+                                                    "value": "$platform:Menu_News_NewsChannel"
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "key": "MainMenu_EntertainmentChannel",
+                                            "type": 11,
+                                            "value": [
+                                              {
+                                                "key": "iid",
+                                                "type": 8,
+                                                "value": "5928D9B1-18F4-417B-B688-64058662E768"
+                                              },
+                                              {
+                                                "key": "name",
+                                                "type": 8,
+                                                "value": "MainMenu_EntertainmentChannel"
+                                              },
+                                              {
+                                                "key": "properties",
+                                                "type": 11,
+                                                "value": [
+                                                  {
+                                                    "key": "name",
+                                                    "type": 8,
+                                                    "value": "MainMenu_EntertainmentChannel"
+                                                  },
+                                                  {
+                                                    "key": "reportId",
+                                                    "type": 8,
+                                                    "value": "C091395C-3E26-4E2A-BF65-31717D7083E6"
+                                                  },
+                                                  {
+                                                    "key": "text",
+                                                    "type": 8,
+                                                    "value": "$platform:Menu_News_EntertainChannel"
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "key": "MainMenu_SportsChannel",
+                                            "type": 11,
+                                            "value": [
+                                              {
+                                                "key": "iid",
+                                                "type": 8,
+                                                "value": "5928D9B1-18F4-417B-B688-64058662E768"
+                                              },
+                                              {
+                                                "key": "name",
+                                                "type": 8,
+                                                "value": "MainMenu_SportsChannel"
+                                              },
+                                              {
+                                                "key": "properties",
+                                                "type": 11,
+                                                "value": [
+                                                  {
+                                                    "key": "name",
+                                                    "type": 8,
+                                                    "value": "MainMenu_SportsChannel"
+                                                  },
+                                                  {
+                                                    "key": "reportId",
+                                                    "type": 8,
+                                                    "value": "8A883952-72FA-4002-86A5-3C95CE8C83B6"
+                                                  },
+                                                  {
+                                                    "key": "text",
+                                                    "type": 8,
+                                                    "value": "$platform:Menu_News_SportsChannel"
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "key": "MainMenu_CarChannel",
+                                            "type": 11,
+                                            "value": [
+                                              {
+                                                "key": "iid",
+                                                "type": 8,
+                                                "value": "5928D9B1-18F4-417B-B688-64058662E768"
+                                              },
+                                              {
+                                                "key": "name",
+                                                "type": 8,
+                                                "value": "MainMenu_CarChannel"
+                                              },
+                                              {
+                                                "key": "properties",
+                                                "type": 11,
+                                                "value": [
+                                                  {
+                                                    "key": "name",
+                                                    "type": 8,
+                                                    "value": "MainMenu_CarChannel"
+                                                  },
+                                                  {
+                                                    "key": "reportId",
+                                                    "type": 8,
+                                                    "value": "884ACF88-290F-40BF-A174-3ADC5161D798"
+                                                  },
+                                                  {
+                                                    "key": "text",
+                                                    "type": 8,
+                                                    "value": "$platform:Menu_News_CarChannel"
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "key": "MainMenu_FinanceChannel",
+                                            "type": 11,
+                                            "value": [
+                                              {
+                                                "key": "iid",
+                                                "type": 8,
+                                                "value": "5928D9B1-18F4-417B-B688-64058662E768"
+                                              },
+                                              {
+                                                "key": "name",
+                                                "type": 8,
+                                                "value": "MainMenu_FinanceChannel"
+                                              },
+                                              {
+                                                "key": "properties",
+                                                "type": 11,
+                                                "value": [
+                                                  {
+                                                    "key": "name",
+                                                    "type": 8,
+                                                    "value": "MainMenu_FinanceChannel"
+                                                  },
+                                                  {
+                                                    "key": "reportId",
+                                                    "type": 8,
+                                                    "value": "C35C54D0-FF6C-468C-A9B7-78B7A15B07DA"
+                                                  },
+                                                  {
+                                                    "key": "text",
+                                                    "type": 8,
+                                                    "value": "$platform:Menu_News_FinanceChannel"
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "key": "MainMenu_FemaleChannel",
+                                            "type": 11,
+                                            "value": [
+                                              {
+                                                "key": "iid",
+                                                "type": 8,
+                                                "value": "5928D9B1-18F4-417B-B688-64058662E768"
+                                              },
+                                              {
+                                                "key": "name",
+                                                "type": 8,
+                                                "value": "MainMenu_FemaleChannel"
+                                              },
+                                              {
+                                                "key": "properties",
+                                                "type": 11,
+                                                "value": [
+                                                  {
+                                                    "key": "name",
+                                                    "type": 8,
+                                                    "value": "MainMenu_FemaleChannel"
+                                                  },
+                                                  {
+                                                    "key": "reportId",
+                                                    "type": 8,
+                                                    "value": "E1356173-291E-487E-866B-A45B75556CD2"
+                                                  },
+                                                  {
+                                                    "key": "text",
+                                                    "type": 8,
+                                                    "value": "$platform:Menu_News_FemaleChannel"
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "key": "Menu_News_sep2",
+                                            "type": 11,
+                                            "value": [
+                                              {
+                                                "key": "iid",
+                                                "type": 8,
+                                                "value": "5928D9B1-18F4-417B-B688-64058662E768"
+                                              },
+                                              {
+                                                "key": "name",
+                                                "type": 8,
+                                                "value": "Menu_News_sep2"
+                                              },
+                                              {
+                                                "key": "properties",
+                                                "type": 11,
+                                                "value": [
+                                                  {
+                                                    "key": "name",
+                                                    "type": 8,
+                                                    "value": "Menu_News_sep2"
+                                                  },
+                                                  {
+                                                    "key": "seperator",
+                                                    "type": 1,
+                                                    "value": {
+                                                      "hex": "01000000",
+                                                      "ints": [
+                                                        1
+                                                      ]
+                                                    }
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "key": "MainMenu_GameChannel",
+                                            "type": 11,
+                                            "value": [
+                                              {
+                                                "key": "iid",
+                                                "type": 8,
+                                                "value": "5928D9B1-18F4-417B-B688-64058662E768"
+                                              },
+                                              {
+                                                "key": "name",
+                                                "type": 8,
+                                                "value": "MainMenu_GameChannel"
+                                              },
+                                              {
+                                                "key": "properties",
+                                                "type": 11,
+                                                "value": [
+                                                  {
+                                                    "key": "name",
+                                                    "type": 8,
+                                                    "value": "MainMenu_GameChannel"
+                                                  },
+                                                  {
+                                                    "key": "reportId",
+                                                    "type": 8,
+                                                    "value": "9B237E96-2947-4B12-80C2-7D45DAFAB816"
+                                                  },
+                                                  {
+                                                    "key": "text",
+                                                    "type": 8,
+                                                    "value": "$platform:Menu_News_GameChannel"
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "key": "MainMenu_DigitalChannel",
+                                            "type": 11,
+                                            "value": [
+                                              {
+                                                "key": "iid",
+                                                "type": 8,
+                                                "value": "5928D9B1-18F4-417B-B688-64058662E768"
+                                              },
+                                              {
+                                                "key": "name",
+                                                "type": 8,
+                                                "value": "MainMenu_DigitalChannel"
+                                              },
+                                              {
+                                                "key": "properties",
+                                                "type": 11,
+                                                "value": [
+                                                  {
+                                                    "key": "name",
+                                                    "type": 8,
+                                                    "value": "MainMenu_DigitalChannel"
+                                                  },
+                                                  {
+                                                    "key": "reportId",
+                                                    "type": 8,
+                                                    "value": "18A1B99F-DD51-4B2A-99DF-0F041D4CA8C9"
+                                                  },
+                                                  {
+                                                    "key": "text",
+                                                    "type": 8,
+                                                    "value": "$platform:Menu_News_DigitChannel"
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "key": "Menu_News_sep3",
+                                            "type": 11,
+                                            "value": [
+                                              {
+                                                "key": "iid",
+                                                "type": 8,
+                                                "value": "5928D9B1-18F4-417B-B688-64058662E768"
+                                              },
+                                              {
+                                                "key": "name",
+                                                "type": 8,
+                                                "value": "Menu_News_sep3"
+                                              },
+                                              {
+                                                "key": "properties",
+                                                "type": 11,
+                                                "value": [
+                                                  {
+                                                    "key": "name",
+                                                    "type": 8,
+                                                    "value": "Menu_News_sep3"
+                                                  },
+                                                  {
+                                                    "key": "seperator",
+                                                    "type": 1,
+                                                    "value": {
+                                                      "hex": "01000000",
+                                                      "ints": [
+                                                        1
+                                                      ]
+                                                    }
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "key": "MainMenu_CelebrityBlog",
+                                            "type": 11,
+                                            "value": [
+                                              {
+                                                "key": "iid",
+                                                "type": 8,
+                                                "value": "5928D9B1-18F4-417B-B688-64058662E768"
+                                              },
+                                              {
+                                                "key": "name",
+                                                "type": 8,
+                                                "value": "MainMenu_CelebrityBlog"
+                                              },
+                                              {
+                                                "key": "properties",
+                                                "type": 11,
+                                                "value": [
+                                                  {
+                                                    "key": "name",
+                                                    "type": 8,
+                                                    "value": "MainMenu_CelebrityBlog"
+                                                  },
+                                                  {
+                                                    "key": "reportId",
+                                                    "type": 8,
+                                                    "value": "C715F7C8-9630-4CBD-B8E8-97ED77A97AC5"
+                                                  },
+                                                  {
+                                                    "key": "text",
+                                                    "type": 8,
+                                                    "value": "$platform:Menu_News_CelebrityBlog"
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "key": "MainMenu_QQForum",
+                                            "type": 11,
+                                            "value": [
+                                              {
+                                                "key": "iid",
+                                                "type": 8,
+                                                "value": "5928D9B1-18F4-417B-B688-64058662E768"
+                                              },
+                                              {
+                                                "key": "name",
+                                                "type": 8,
+                                                "value": "MainMenu_QQForum"
+                                              },
+                                              {
+                                                "key": "properties",
+                                                "type": 11,
+                                                "value": [
+                                                  {
+                                                    "key": "name",
+                                                    "type": 8,
+                                                    "value": "MainMenu_QQForum"
+                                                  },
+                                                  {
+                                                    "key": "reportId",
+                                                    "type": 8,
+                                                    "value": "FBBEE72D-0319-4195-B72F-6604F4C98897"
+                                                  },
+                                                  {
+                                                    "key": "text",
+                                                    "type": 8,
+                                                    "value": "$platform:Menu_News_QQForum"
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "key": "Menu_Ecommerce",
+                            "type": 11,
+                            "value": [
+                              {
+                                "key": "iid",
+                                "type": 8,
+                                "value": "5928D9B1-18F4-417B-B688-64058662E768"
+                              },
+                              {
+                                "key": "name",
+                                "type": 8,
+                                "value": "Menu_Ecommerce"
+                              },
+                              {
+                                "key": "properties",
+                                "type": 11,
+                                "value": [
+                                  {
+                                    "key": "name",
+                                    "type": 8,
+                                    "value": "Menu_Ecommerce"
+                                  },
+                                  {
+                                    "key": "reportId",
+                                    "type": 8,
+                                    "value": "C5393A6E-9B3D-4175-9448-CDBABFEEAA82"
+                                  },
+                                  {
+                                    "key": "text",
+                                    "type": 8,
+                                    "value": "$platform:MainMenu_Ecommerce"
+                                  },
+                                  {
+                                    "key": "texture",
+                                    "type": 8,
+                                    "value": "platformres:MainPanel\\\\MainMenuFrame\\\\tenpay20.png"
+                                  },
+                                  {
+                                    "key": "subMenu",
+                                    "type": 11,
+                                    "value": [
+                                      {
+                                        "key": "iid",
+                                        "type": 8,
+                                        "value": "99191728-BEDC-4D94-ADB2-B530E6CA691B"
+                                      },
+                                      {
+                                        "key": "name",
+                                        "type": 8,
+                                        "value": "SubMenu"
+                                      },
+                                      {
+                                        "key": "properties",
+                                        "type": 11,
+                                        "value": [
+                                          {
+                                            "key": "name",
+                                            "type": 8,
+                                            "value": "SubMenu"
+                                          },
+                                          {
+                                            "key": "config",
+                                            "type": 8,
+                                            "value": "menuEx"
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "key": "children",
+                                        "type": 11,
+                                        "value": [
+                                          {
+                                            "key": "Menu_Ecommerce_QQCharge",
+                                            "type": 11,
+                                            "value": [
+                                              {
+                                                "key": "iid",
+                                                "type": 8,
+                                                "value": "5928D9B1-18F4-417B-B688-64058662E768"
+                                              },
+                                              {
+                                                "key": "name",
+                                                "type": 8,
+                                                "value": "Menu_Ecommerce_QQCharge"
+                                              },
+                                              {
+                                                "key": "properties",
+                                                "type": 11,
+                                                "value": [
+                                                  {
+                                                    "key": "name",
+                                                    "type": 8,
+                                                    "value": "Menu_Ecommerce_QQCharge"
+                                                  },
+                                                  {
+                                                    "key": "reportId",
+                                                    "type": 8,
+                                                    "value": "F5E26B26-75A5-4443-9ED6-440F9EE60741"
+                                                  },
+                                                  {
+                                                    "key": "text",
+                                                    "type": 8,
+                                                    "value": "$platform:Menu_Ecommerce_QQCharge"
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "key": "Menu_Ecommerce_MobileCharge",
+                                            "type": 11,
+                                            "value": [
+                                              {
+                                                "key": "iid",
+                                                "type": 8,
+                                                "value": "5928D9B1-18F4-417B-B688-64058662E768"
+                                              },
+                                              {
+                                                "key": "name",
+                                                "type": 8,
+                                                "value": "Menu_Ecommerce_MobileCharge"
+                                              },
+                                              {
+                                                "key": "properties",
+                                                "type": 11,
+                                                "value": [
+                                                  {
+                                                    "key": "name",
+                                                    "type": 8,
+                                                    "value": "Menu_Ecommerce_MobileCharge"
+                                                  },
+                                                  {
+                                                    "key": "reportId",
+                                                    "type": 8,
+                                                    "value": "80CA7FE1-7294-4DD6-9B60-5877CD8BDBAF"
+                                                  },
+                                                  {
+                                                    "key": "text",
+                                                    "type": 8,
+                                                    "value": "$platform:Menu_Ecommerce_MobileCharge"
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "SmallSep1",
+            "type": 11,
+            "value": [
+              {
+                "key": "iid",
+                "type": 8,
+                "value": "5928D9B1-18F4-417B-B688-64058662E768"
+              },
+              {
+                "key": "name",
+                "type": 8,
+                "value": "SmallSep1"
+              },
+              {
+                "key": "properties",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "name",
+                    "type": 8,
+                    "value": "SmallSep1"
+                  },
+                  {
+                    "key": "config",
+                    "type": 8,
+                    "value": "MainMenuBigSeperator"
+                  },
+                  {
+                    "key": "seperator",
+                    "type": 1,
+                    "value": {
+                      "hex": "01000000",
+                      "ints": [
+                        1
+                      ]
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "Menu_Tools",
+            "type": 11,
+            "value": [
+              {
+                "key": "iid",
+                "type": 8,
+                "value": "5928D9B1-18F4-417B-B688-64058662E768"
+              },
+              {
+                "key": "name",
+                "type": 8,
+                "value": "Menu_Tools"
+              },
+              {
+                "key": "properties",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "name",
+                    "type": 8,
+                    "value": "Menu_Tools"
+                  },
+                  {
+                    "key": "reportId",
+                    "type": 8,
+                    "value": "272CA279-EAC6-43e0-852F-57FEC35B6CEE"
+                  },
+                  {
+                    "key": "config",
+                    "type": 8,
+                    "value": "MainMenuSmallItem"
+                  },
+                  {
+                    "key": "text",
+                    "type": 8,
+                    "value": "$platform:MAINMENU_TOOL"
+                  },
+                  {
+                    "key": "texture",
+                    "type": 8,
+                    "value": "platformres:MainPanel\\\\MainMenuFrame\\\\Tools.png"
+                  },
+                  {
+                    "key": "subMenu",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "iid",
+                        "type": 8,
+                        "value": "99191728-BEDC-4D94-ADB2-B530E6CA691B"
+                      },
+                      {
+                        "key": "name",
+                        "type": 8,
+                        "value": "SubMenu"
+                      },
+                      {
+                        "key": "properties",
+                        "type": 11,
+                        "value": [
+                          {
+                            "key": "name",
+                            "type": 8,
+                            "value": "SubMenu"
+                          },
+                          {
+                            "key": "config",
+                            "type": 8,
+                            "value": "menuEx"
+                          }
+                        ]
+                      },
+                      {
+                        "key": "children",
+                        "type": 11,
+                        "value": [
+                          {
+                            "key": "Menu_Contact_MsgMgr",
+                            "type": 11,
+                            "value": [
+                              {
+                                "key": "iid",
+                                "type": 8,
+                                "value": "5928D9B1-18F4-417B-B688-64058662E768"
+                              },
+                              {
+                                "key": "name",
+                                "type": 8,
+                                "value": "Menu_Contact_MsgMgr"
+                              },
+                              {
+                                "key": "properties",
+                                "type": 11,
+                                "value": [
+                                  {
+                                    "key": "name",
+                                    "type": 8,
+                                    "value": "Menu_Contact_MsgMgr"
+                                  },
+                                  {
+                                    "key": "reportId",
+                                    "type": 8,
+                                    "value": "11EF5C2F-8D93-45c4-8A18-071632583D58"
+                                  },
+                                  {
+                                    "key": "text",
+                                    "type": 8,
+                                    "value": "$platform:MainMenu_Contact_MsgMgr"
+                                  },
+                                  {
+                                    "key": "texture",
+                                    "type": 8,
+                                    "value": "platformres:MainPanel\\\\MainMenuFrame\\\\msgmgr.png"
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "key": "Meun_MsgImportWizard",
+                            "type": 11,
+                            "value": [
+                              {
+                                "key": "iid",
+                                "type": 8,
+                                "value": "5928D9B1-18F4-417B-B688-64058662E768"
+                              },
+                              {
+                                "key": "name",
+                                "type": 8,
+                                "value": "Meun_MsgImportWizard"
+                              },
+                              {
+                                "key": "properties",
+                                "type": 11,
+                                "value": [
+                                  {
+                                    "key": "name",
+                                    "type": 8,
+                                    "value": "Meun_MsgImportWizard"
+                                  },
+                                  {
+                                    "key": "reportId",
+                                    "type": 8,
+                                    "value": "C19FA0A8-936F-4e86-8ADB-90562C116A61"
+                                  },
+                                  {
+                                    "key": "text",
+                                    "type": 8,
+                                    "value": "$platform:MSG_IMPORT_WAZARD"
+                                  },
+                                  {
+                                    "key": "texture",
+                                    "type": 8,
+                                    "value": "platformres:MainPanel\\\\MainMenuFrame\\\\Import.png"
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "key": "Menu_Contact_ResumeData",
+                            "type": 11,
+                            "value": [
+                              {
+                                "key": "iid",
+                                "type": 8,
+                                "value": "5928D9B1-18F4-417B-B688-64058662E768"
+                              },
+                              {
+                                "key": "name",
+                                "type": 8,
+                                "value": "Menu_Contact_ResumeData"
+                              },
+                              {
+                                "key": "properties",
+                                "type": 11,
+                                "value": [
+                                  {
+                                    "key": "name",
+                                    "type": 8,
+                                    "value": "Menu_Contact_ResumeData"
+                                  },
+                                  {
+                                    "key": "reportId",
+                                    "type": 8,
+                                    "value": "32D4AE6E-6C8F-4B7F-8401-0BCB162355E7"
+                                  },
+                                  {
+                                    "key": "text",
+                                    "type": 8,
+                                    "value": "$platform:Resume_Data"
+                                  },
+                                  {
+                                    "key": "texture",
+                                    "type": 8,
+                                    "value": "platformres:MainPanel\\\\MainMenuFrame\\\\recover.png"
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "key": "Menu_Contact_FindContact",
+                            "type": 11,
+                            "value": [
+                              {
+                                "key": "iid",
+                                "type": 8,
+                                "value": "5928D9B1-18F4-417B-B688-64058662E768"
+                              },
+                              {
+                                "key": "name",
+                                "type": 8,
+                                "value": "Menu_Contact_FindContact"
+                              },
+                              {
+                                "key": "properties",
+                                "type": 11,
+                                "value": [
+                                  {
+                                    "key": "name",
+                                    "type": 8,
+                                    "value": "Menu_Contact_FindContact"
+                                  },
+                                  {
+                                    "key": "reportId",
+                                    "type": 8,
+                                    "value": "66A87EE1-47DB-45b8-B0C3-058F54492DF8"
+                                  },
+                                  {
+                                    "key": "text",
+                                    "type": 8,
+                                    "value": "$platform:MainMenu_Contact_FindContact"
+                                  },
+                                  {
+                                    "key": "texture",
+                                    "type": 8,
+                                    "value": "platformres:MainPanel\\\\MainMenuFrame\\\\find.png"
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "Menu_Setting",
+            "type": 11,
+            "value": [
+              {
+                "key": "iid",
+                "type": 8,
+                "value": "5928D9B1-18F4-417B-B688-64058662E768"
+              },
+              {
+                "key": "name",
+                "type": 8,
+                "value": "Menu_Setting"
+              },
+              {
+                "key": "properties",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "name",
+                    "type": 8,
+                    "value": "Menu_Setting"
+                  },
+                  {
+                    "key": "reportId",
+                    "type": 8,
+                    "value": "417716AA-E205-4bbe-8750-0DBD794E175A"
+                  },
+                  {
+                    "key": "text",
+                    "type": 8,
+                    "value": "$platform:MAINMENU_SETTING"
+                  },
+                  {
+                    "key": "config",
+                    "type": 8,
+                    "value": "MainMenuSmallItem"
+                  },
+                  {
+                    "key": "texture",
+                    "type": 8,
+                    "value": "platformres:MainPanel\\\\MainMenuFrame\\\\Setting.png"
+                  },
+                  {
+                    "key": "subMenu",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "iid",
+                        "type": 8,
+                        "value": "99191728-BEDC-4D94-ADB2-B530E6CA691B"
+                      },
+                      {
+                        "key": "name",
+                        "type": 8,
+                        "value": "SubMenu"
+                      },
+                      {
+                        "key": "properties",
+                        "type": 11,
+                        "value": [
+                          {
+                            "key": "name",
+                            "type": 8,
+                            "value": "SubMenu"
+                          }
+                        ]
+                      },
+                      {
+                        "key": "children",
+                        "type": 11,
+                        "value": [
+                          {
+                            "key": "Menu_Setting_SelfInfo",
+                            "type": 11,
+                            "value": [
+                              {
+                                "key": "iid",
+                                "type": 8,
+                                "value": "5928D9B1-18F4-417B-B688-64058662E768"
+                              },
+                              {
+                                "key": "name",
+                                "type": 8,
+                                "value": "Menu_Setting_SelfInfo"
+                              },
+                              {
+                                "key": "properties",
+                                "type": 11,
+                                "value": [
+                                  {
+                                    "key": "name",
+                                    "type": 8,
+                                    "value": "Menu_Setting_SelfInfo"
+                                  },
+                                  {
+                                    "key": "reportId",
+                                    "type": 8,
+                                    "value": "2D1BE227-18F5-43C9-B132-CAA443397913"
+                                  },
+                                  {
+                                    "key": "text",
+                                    "type": 8,
+                                    "value": "$platform:MainMenu_Setting_SelfInfo"
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "key": "Menu_Setting_sep1",
+                            "type": 11,
+                            "value": [
+                              {
+                                "key": "iid",
+                                "type": 8,
+                                "value": "5928D9B1-18F4-417B-B688-64058662E768"
+                              },
+                              {
+                                "key": "name",
+                                "type": 8,
+                                "value": "Menu_Setting_sep1"
+                              },
+                              {
+                                "key": "properties",
+                                "type": 11,
+                                "value": [
+                                  {
+                                    "key": "name",
+                                    "type": 8,
+                                    "value": "Menu_Setting_sep1"
+                                  },
+                                  {
+                                    "key": "seperator",
+                                    "type": 1,
+                                    "value": {
+                                      "hex": "01000000",
+                                      "ints": [
+                                        1
+                                      ]
+                                    }
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "key": "Menu_Setting_General",
+                            "type": 11,
+                            "value": [
+                              {
+                                "key": "iid",
+                                "type": 8,
+                                "value": "5928D9B1-18F4-417B-B688-64058662E768"
+                              },
+                              {
+                                "key": "name",
+                                "type": 8,
+                                "value": "Menu_Setting_General"
+                              },
+                              {
+                                "key": "properties",
+                                "type": 11,
+                                "value": [
+                                  {
+                                    "key": "name",
+                                    "type": 8,
+                                    "value": "Menu_Setting_General"
+                                  },
+                                  {
+                                    "key": "reportId",
+                                    "type": 8,
+                                    "value": "A59ECA61-CCC4-499c-B3F0-2B120DEEA200"
+                                  },
+                                  {
+                                    "key": "text",
+                                    "type": 8,
+                                    "value": "$platform:MainMenu_Setting_General"
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "key": "Menu_Setting_Status",
+                            "type": 11,
+                            "value": [
+                              {
+                                "key": "iid",
+                                "type": 8,
+                                "value": "5928D9B1-18F4-417B-B688-64058662E768"
+                              },
+                              {
+                                "key": "name",
+                                "type": 8,
+                                "value": "Menu_Setting_Status"
+                              },
+                              {
+                                "key": "properties",
+                                "type": 11,
+                                "value": [
+                                  {
+                                    "key": "name",
+                                    "type": 8,
+                                    "value": "Menu_Setting_Status"
+                                  },
+                                  {
+                                    "key": "reportId",
+                                    "type": 8,
+                                    "value": "4272CD24-DF9C-4f17-8E26-4E867E7B9F34"
+                                  },
+                                  {
+                                    "key": "text",
+                                    "type": 8,
+                                    "value": "$platform:MainMenu_Setting_Status"
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "key": "Menu_Setting_Favor",
+                            "type": 11,
+                            "value": [
+                              {
+                                "key": "iid",
+                                "type": 8,
+                                "value": "5928D9B1-18F4-417B-B688-64058662E768"
+                              },
+                              {
+                                "key": "name",
+                                "type": 8,
+                                "value": "Menu_Setting_Favor"
+                              },
+                              {
+                                "key": "properties",
+                                "type": 11,
+                                "value": [
+                                  {
+                                    "key": "name",
+                                    "type": 8,
+                                    "value": "Menu_Setting_Favor"
+                                  },
+                                  {
+                                    "key": "reportId",
+                                    "type": 8,
+                                    "value": "19E8EB7C-F92B-4bde-AE25-950BA107276E"
+                                  },
+                                  {
+                                    "key": "text",
+                                    "type": 8,
+                                    "value": "$platform:MainMenu_Setting_Favor"
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "key": "Menu_Setting_Safe",
+                            "type": 11,
+                            "value": [
+                              {
+                                "key": "iid",
+                                "type": 8,
+                                "value": "5928D9B1-18F4-417B-B688-64058662E768"
+                              },
+                              {
+                                "key": "name",
+                                "type": 8,
+                                "value": "Menu_Setting_Safe"
+                              },
+                              {
+                                "key": "properties",
+                                "type": 11,
+                                "value": [
+                                  {
+                                    "key": "name",
+                                    "type": 8,
+                                    "value": "Menu_Setting_Safe"
+                                  },
+                                  {
+                                    "key": "reportId",
+                                    "type": 8,
+                                    "value": "37543F9D-454E-44cf-901D-1754F044B8FE"
+                                  },
+                                  {
+                                    "key": "text",
+                                    "type": 8,
+                                    "value": "$platform:MainMenu_Setting_Safe"
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "SmallSep2",
+            "type": 11,
+            "value": [
+              {
+                "key": "iid",
+                "type": 8,
+                "value": "5928D9B1-18F4-417B-B688-64058662E768"
+              },
+              {
+                "key": "name",
+                "type": 8,
+                "value": "SmallSep2"
+              },
+              {
+                "key": "properties",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "name",
+                    "type": 8,
+                    "value": "SmallSep2"
+                  },
+                  {
+                    "key": "config",
+                    "type": 8,
+                    "value": "MainMenuBigSeperator"
+                  },
+                  {
+                    "key": "seperator",
+                    "type": 1,
+                    "value": {
+                      "hex": "01000000",
+                      "ints": [
+                        1
+                      ]
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "Menu_SecrityCenter",
+            "type": 11,
+            "value": [
+              {
+                "key": "iid",
+                "type": 8,
+                "value": "5928D9B1-18F4-417B-B688-64058662E768"
+              },
+              {
+                "key": "name",
+                "type": 8,
+                "value": "Menu_SecrityCenter"
+              },
+              {
+                "key": "properties",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "name",
+                    "type": 8,
+                    "value": "Menu_SecrityCenter"
+                  },
+                  {
+                    "key": "reportId",
+                    "type": 8,
+                    "value": "FFF35EAB-F212-4d35-8E86-96860F2F3E85"
+                  },
+                  {
+                    "key": "text",
+                    "type": 8,
+                    "value": "$platform:MAINMENU_SecrityCenter"
+                  },
+                  {
+                    "key": "config",
+                    "type": 8,
+                    "value": "MainMenuSmallItem"
+                  },
+                  {
+                    "key": "texture",
+                    "type": 8,
+                    "value": "platformres:MainPanel\\\\MainMenuFrame\\\\safe.png"
+                  },
+                  {
+                    "key": "subMenu",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "iid",
+                        "type": 8,
+                        "value": "99191728-BEDC-4D94-ADB2-B530E6CA691B"
+                      },
+                      {
+                        "key": "name",
+                        "type": 8,
+                        "value": "SubMenu"
+                      },
+                      {
+                        "key": "properties",
+                        "type": 11,
+                        "value": [
+                          {
+                            "key": "name",
+                            "type": 8,
+                            "value": "SubMenu"
+                          },
+                          {
+                            "key": "config",
+                            "type": 8,
+                            "value": "menuEx"
+                          }
+                        ]
+                      },
+                      {
+                        "key": "children",
+                        "type": 11,
+                        "value": [
+                          {
+                            "key": "Menu_SafeCenterHomePage",
+                            "type": 11,
+                            "value": [
+                              {
+                                "key": "iid",
+                                "type": 8,
+                                "value": "5928D9B1-18F4-417B-B688-64058662E768"
+                              },
+                              {
+                                "key": "name",
+                                "type": 8,
+                                "value": "Menu_SafeCenterHomePage"
+                              },
+                              {
+                                "key": "properties",
+                                "type": 11,
+                                "value": [
+                                  {
+                                    "key": "name",
+                                    "type": 8,
+                                    "value": "Menu_SafeCenterHomePage"
+                                  },
+                                  {
+                                    "key": "reportId",
+                                    "type": 8,
+                                    "value": "62490643-2817-4918-8E78-6C9A17B303A3"
+                                  },
+                                  {
+                                    "key": "text",
+                                    "type": 8,
+                                    "value": "$platform:MainMenu_SecrityCenter_SafeCenterHomepage"
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "key": "Menu_SecrityCenter_ChangePwd",
+                            "type": 11,
+                            "value": [
+                              {
+                                "key": "iid",
+                                "type": 8,
+                                "value": "5928D9B1-18F4-417B-B688-64058662E768"
+                              },
+                              {
+                                "key": "name",
+                                "type": 8,
+                                "value": "Menu_SecrityCenter_ChangePwd"
+                              },
+                              {
+                                "key": "properties",
+                                "type": 11,
+                                "value": [
+                                  {
+                                    "key": "name",
+                                    "type": 8,
+                                    "value": "Menu_SecrityCenter_ChangePwd"
+                                  },
+                                  {
+                                    "key": "reportId",
+                                    "type": 8,
+                                    "value": "8ADB1A14-9905-4dd2-83B8-E4536BFE7976"
+                                  },
+                                  {
+                                    "key": "text",
+                                    "type": 8,
+                                    "value": "$platform:MainMenu_SecrityCenter_ChangePwd"
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "key": "Menu_SecrityCenter_PwdPtotect",
+                            "type": 11,
+                            "value": [
+                              {
+                                "key": "iid",
+                                "type": 8,
+                                "value": "5928D9B1-18F4-417B-B688-64058662E768"
+                              },
+                              {
+                                "key": "name",
+                                "type": 8,
+                                "value": "Menu_SecrityCenter_PwdPtotect"
+                              },
+                              {
+                                "key": "properties",
+                                "type": 11,
+                                "value": [
+                                  {
+                                    "key": "name",
+                                    "type": 8,
+                                    "value": "Menu_SecrityCenter_PwdPtotect"
+                                  },
+                                  {
+                                    "key": "reportId",
+                                    "type": 8,
+                                    "value": "55310DF3-C4FE-4701-8AB7-746916F5F886"
+                                  },
+                                  {
+                                    "key": "text",
+                                    "type": 8,
+                                    "value": "$platform:MainMenu_SecrityCenter_PwdPtotect"
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "key": "Menu_SecrityCenter_ReportMalice",
+                            "type": 11,
+                            "value": [
+                              {
+                                "key": "iid",
+                                "type": 8,
+                                "value": "5928D9B1-18F4-417B-B688-64058662E768"
+                              },
+                              {
+                                "key": "name",
+                                "type": 8,
+                                "value": "Menu_SecrityCenter_ReportMalice"
+                              },
+                              {
+                                "key": "properties",
+                                "type": 11,
+                                "value": [
+                                  {
+                                    "key": "name",
+                                    "type": 8,
+                                    "value": "Menu_SecrityCenter_ReportMalice"
+                                  },
+                                  {
+                                    "key": "reportId",
+                                    "type": 8,
+                                    "value": "AF7B2D4C-4113-404a-B7DE-4DB060240277"
+                                  },
+                                  {
+                                    "key": "text",
+                                    "type": 8,
+                                    "value": "$platform:MainMenu_SecrityCenter_ReportMalice"
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "key": "Menu_SecrityCenter_OnlineHelp",
+                            "type": 11,
+                            "value": [
+                              {
+                                "key": "iid",
+                                "type": 8,
+                                "value": "5928D9B1-18F4-417B-B688-64058662E768"
+                              },
+                              {
+                                "key": "name",
+                                "type": 8,
+                                "value": "Menu_SecrityCenter_OnlineHelp"
+                              },
+                              {
+                                "key": "properties",
+                                "type": 11,
+                                "value": [
+                                  {
+                                    "key": "name",
+                                    "type": 8,
+                                    "value": "Menu_SecrityCenter_OnlineHelp"
+                                  },
+                                  {
+                                    "key": "reportId",
+                                    "type": 8,
+                                    "value": "841FD2D7-42F2-4b22-BA09-133C46F683ED"
+                                  },
+                                  {
+                                    "key": "text",
+                                    "type": 8,
+                                    "value": "$platform:MainMenu_SecrityCenter_OnlineHelp"
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "Menu_Help",
+            "type": 11,
+            "value": [
+              {
+                "key": "iid",
+                "type": 8,
+                "value": "5928D9B1-18F4-417B-B688-64058662E768"
+              },
+              {
+                "key": "name",
+                "type": 8,
+                "value": "Menu_Help"
+              },
+              {
+                "key": "properties",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "name",
+                    "type": 8,
+                    "value": "Menu_Help"
+                  },
+                  {
+                    "key": "reportId",
+                    "type": 8,
+                    "value": "84F3809E-C8A7-4D6E-B87A-302BBA2D3BFA"
+                  },
+                  {
+                    "key": "text",
+                    "type": 8,
+                    "value": "$platform:MAINMENU_HELPS"
+                  },
+                  {
+                    "key": "config",
+                    "type": 8,
+                    "value": "MainMenuSmallItem"
+                  },
+                  {
+                    "key": "texture",
+                    "type": 8,
+                    "value": "platformres:MainPanel\\\\MainMenuFrame\\\\Helps.png"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "SmallSep3",
+            "type": 11,
+            "value": [
+              {
+                "key": "iid",
+                "type": 8,
+                "value": "5928D9B1-18F4-417B-B688-64058662E768"
+              },
+              {
+                "key": "name",
+                "type": 8,
+                "value": "SmallSep3"
+              },
+              {
+                "key": "properties",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "name",
+                    "type": 8,
+                    "value": "SmallSep3"
+                  },
+                  {
+                    "key": "config",
+                    "type": 8,
+                    "value": "MainMenuBigSeperator"
+                  },
+                  {
+                    "key": "seperator",
+                    "type": 1,
+                    "value": {
+                      "hex": "01000000",
+                      "ints": [
+                        1
+                      ]
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "Menu_Switch",
+            "type": 11,
+            "value": [
+              {
+                "key": "iid",
+                "type": 8,
+                "value": "5928D9B1-18F4-417B-B688-64058662E768"
+              },
+              {
+                "key": "name",
+                "type": 8,
+                "value": "Menu_Switch"
+              },
+              {
+                "key": "properties",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "name",
+                    "type": 8,
+                    "value": "Menu_Switch"
+                  },
+                  {
+                    "key": "reportId",
+                    "type": 8,
+                    "value": "E7249C84-EEB6-40F2-9C32-C89CAD30C45A"
+                  },
+                  {
+                    "key": "text",
+                    "type": 8,
+                    "value": "$platform:MainMenu_ChangeAccount"
+                  },
+                  {
+                    "key": "config",
+                    "type": 8,
+                    "value": "MainMenuSmallItem"
+                  },
+                  {
+                    "key": "texture",
+                    "type": 8,
+                    "value": "platformres:MainPanel\\\\MainMenuFrame\\\\menu_switch.png"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "Menu_Exit",
+            "type": 11,
+            "value": [
+              {
+                "key": "iid",
+                "type": 8,
+                "value": "5928D9B1-18F4-417B-B688-64058662E768"
+              },
+              {
+                "key": "name",
+                "type": 8,
+                "value": "Menu_Exit"
+              },
+              {
+                "key": "properties",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "name",
+                    "type": 8,
+                    "value": "Menu_Exit"
+                  },
+                  {
+                    "key": "reportId",
+                    "type": 8,
+                    "value": "BF01BDD3-BAEF-4670-BD42-BF76CFD28BE7"
+                  },
+                  {
+                    "key": "text",
+                    "type": 8,
+                    "value": "$platform:MainMenu_Exit"
+                  },
+                  {
+                    "key": "config",
+                    "type": 8,
+                    "value": "MainMenuSmallItem"
+                  },
+                  {
+                    "key": "texture",
+                    "type": 8,
+                    "value": "platformres:MainPanel\\\\MainMenuFrame\\\\menu_exit.png"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

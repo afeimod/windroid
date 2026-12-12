@@ -15,8 +15,8 @@ android {
         minSdk = 26
         // Retain landscape behavior on Android 16 large screens.
         targetSdk = 35
-        versionCode = 30
-        versionName = "0.1.4"
+        versionCode = 36
+        versionName = "0.6"
         testInstrumentationRunner = "com.winoid.desktop.CameraPreviewInstrumentation"
         resConfigs("zh", "en")
     }
@@ -56,6 +56,13 @@ dependencies {
     implementation("androidx.core:core-ktx:1.13.1")
     implementation("androidx.webkit:webkit:1.14.0")
     implementation("androidx.media:media:1.7.0")
+    // Android ADB TLS/SPAKE2 pairing (Apache-2.0 option); custom TLS exporter provider.
+    implementation("com.github.MuntashirAkon:libadb-android:3.1.1")
+    implementation("org.conscrypt:conscrypt-android:2.5.3")
+    // Pure Java archive codecs; RAR is intentionally extraction-only.
+    implementation("org.apache.commons:commons-compress:1.27.1")
+    implementation("org.tukaani:xz:1.10")
+    implementation("com.github.junrar:junrar:7.5.5")
     implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.8.2")
     implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.8.2")
     implementation("androidx.activity:activity-compose:1.9.0")

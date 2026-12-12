@@ -1,0 +1,284 @@
+[
+  {
+    "key": "MsgBoxEx",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "MsgBoxEx"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "MsgBoxEx"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFMessageBoxEx"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "warningFile",
+                "type": 8,
+                "value": "platformtheme:MessageBox\\\\sysmessagebox_warningFile.png"
+              },
+              {
+                "key": "errorFile",
+                "type": 8,
+                "value": "platformtheme:MessageBox\\\\sysmessagebox_errorFile.png"
+              },
+              {
+                "key": "inforFile",
+                "type": 8,
+                "value": "platformtheme:MessageBox\\\\sysmessagebox_inforFile.png"
+              },
+              {
+                "key": "smallSize",
+                "type": 9,
+                "value": {
+                  "hex": "5401000096000000",
+                  "ints": [
+                    340,
+                    150
+                  ]
+                }
+              },
+              {
+                "key": "largeSize",
+                "type": 9,
+                "value": {
+                  "hex": "54010000e6000000",
+                  "ints": [
+                    340,
+                    230
+                  ]
+                }
+              },
+              {
+                "key": "rowOffset",
+                "type": 7,
+                "value": {
+                  "hex": "10000000",
+                  "ints": [
+                    16
+                  ]
+                }
+              },
+              {
+                "key": "maxRows",
+                "type": 7,
+                "value": {
+                  "hex": "08000000",
+                  "ints": [
+                    8
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "ImageTextLink",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "ImageTextLink"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "ImageTextLink"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFImageTextLink"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "normalColor",
+                "type": 6,
+                "value": {
+                  "hex": "1670eb00",
+                  "ints": [
+                    15429654
+                  ]
+                }
+              },
+              {
+                "key": "highlightColor",
+                "type": 6,
+                "value": {
+                  "hex": "1670eb00",
+                  "ints": [
+                    15429654
+                  ]
+                }
+              },
+              {
+                "key": "pushedColor",
+                "type": 6,
+                "value": {
+                  "hex": "1670eb00",
+                  "ints": [
+                    15429654
+                  ]
+                }
+              },
+              {
+                "key": "normalFont",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "208308FE-CD22-4420-BF71-80396E326181"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "height",
+                        "type": 15,
+                        "value": {
+                          "hex": "0000000000002240",
+                          "ints": [
+                            0,
+                            1075970048
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "key": "highlightFont",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "208308FE-CD22-4420-BF71-80396E326181"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "height",
+                        "type": 15,
+                        "value": {
+                          "hex": "0000000000002240",
+                          "ints": [
+                            0,
+                            1075970048
+                          ]
+                        }
+                      },
+                      {
+                        "key": "underline",
+                        "type": 1,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "key": "pushedFont",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "208308FE-CD22-4420-BF71-80396E326181"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "height",
+                        "type": 15,
+                        "value": {
+                          "hex": "0000000000002240",
+                          "ints": [
+                            0,
+                            1075970048
+                          ]
+                        }
+                      },
+                      {
+                        "key": "underline",
+                        "type": 1,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "key": "internalGap",
+                "type": 7,
+                "value": {
+                  "hex": "04000000",
+                  "ints": [
+                    4
+                  ]
+                }
+              },
+              {
+                "key": "cursor",
+                "type": 8,
+                "value": "hand"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

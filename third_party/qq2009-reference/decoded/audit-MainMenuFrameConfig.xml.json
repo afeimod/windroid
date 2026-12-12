@@ -1,0 +1,1037 @@
+[
+  {
+    "key": "MainMenu_TopRight",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "MainMenu_TopRight"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "MainMenu_TopRight"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFMenuEx"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "fastRgn",
+                "type": 1,
+                "value": {
+                  "hex": "00000000",
+                  "ints": [
+                    0
+                  ]
+                }
+              },
+              {
+                "key": "background",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "40C0A0B4-33E3-4091-AE36-918F9C09E350"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "file",
+                        "type": 8,
+                        "value": "platformres:mainmenu\\MainMenu_TopRight_Background.bmp"
+                      },
+                      {
+                        "key": "trans",
+                        "type": 1,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "drawMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "coordMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "internalMargins",
+                        "type": 9,
+                        "value": {
+                          "hex": "9a9999999999e93fcdccccccccccdc3fcdccccccccccec3f000000000000e83f",
+                          "ints": [
+                            -1717986918,
+                            1072273817,
+                            -858993459,
+                            1071434956,
+                            -858993459,
+                            1072483532,
+                            0,
+                            1072168960
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "MainMenu_TopLeft",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "MainMenu_TopLeft"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "MainMenu_TopLeft"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFMenuEx"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "fastRgn",
+                "type": 1,
+                "value": {
+                  "hex": "00000000",
+                  "ints": [
+                    0
+                  ]
+                }
+              },
+              {
+                "key": "background",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "40C0A0B4-33E3-4091-AE36-918F9C09E350"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "file",
+                        "type": 8,
+                        "value": "platformres:mainmenu\\MainMenu_TopLeft_Background.bmp"
+                      },
+                      {
+                        "key": "drawMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "coordMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "trans",
+                        "type": 1,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "mask",
+                        "type": 6,
+                        "value": {
+                          "hex": "ff00ffff",
+                          "ints": [
+                            -65281
+                          ]
+                        }
+                      },
+                      {
+                        "key": "internalMargins",
+                        "type": 9,
+                        "value": {
+                          "hex": "9a9999999999b93fcdccccccccccdc3f9a9999999999c93f000000000000e83f",
+                          "ints": [
+                            -1717986918,
+                            1069128089,
+                            -858993459,
+                            1071434956,
+                            -1717986918,
+                            1070176665,
+                            0,
+                            1072168960
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "MainMenuSmallItem",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "MainMenuSmallItem"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "MainMenuSmallItem"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFMenuItemEx"
+          },
+          {
+            "key": "comboConfig",
+            "type": 8,
+            "value": "menuItemEx"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "hightlightBackground",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "40C0A0B4-33E3-4091-AE36-918F9C09E350"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "drawMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "file",
+                        "type": 8,
+                        "value": "platformres:Mainmenu\\MainMenu_RightHighlight.bmp"
+                      },
+                      {
+                        "key": "trans",
+                        "type": 1,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "coordMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "colorize",
+                        "type": 1,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "internalMargins",
+                        "type": 9,
+                        "value": {
+                          "hex": "000000000000d03f000000000000d03f000000000000e83f000000000000e83f",
+                          "ints": [
+                            0,
+                            1070596096,
+                            0,
+                            1070596096,
+                            0,
+                            1072168960,
+                            0,
+                            1072168960
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "key": "imageScalingSize",
+                "type": 9,
+                "value": {
+                  "hex": "1b00000014000000",
+                  "ints": [
+                    27,
+                    20
+                  ]
+                }
+              },
+              {
+                "key": "image2TextSpace",
+                "type": 7,
+                "value": {
+                  "hex": "07000000",
+                  "ints": [
+                    7
+                  ]
+                }
+              },
+              {
+                "key": "text2RightSpace",
+                "type": 7,
+                "value": {
+                  "hex": "02000000",
+                  "ints": [
+                    2
+                  ]
+                }
+              },
+              {
+                "key": "textColor",
+                "type": 6,
+                "value": {
+                  "hex": "241500ff",
+                  "ints": [
+                    -16771804
+                  ]
+                }
+              },
+              {
+                "key": "size",
+                "type": 9,
+                "value": {
+                  "hex": "7e00000014000000",
+                  "ints": [
+                    126,
+                    20
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "MoreMenuSmallItem",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "MoreMenuSmallItem"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "MoreMenuSmallItem"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFMenuItemEx"
+          },
+          {
+            "key": "comboConfig",
+            "type": 8,
+            "value": "menuItemEx"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "hightlightBackground",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "40C0A0B4-33E3-4091-AE36-918F9C09E350"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "drawMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "file",
+                        "type": 8,
+                        "value": "platformres:Mainmenu\\MainMenu_RightHighlight.bmp"
+                      },
+                      {
+                        "key": "trans",
+                        "type": 1,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "coordMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "colorize",
+                        "type": 1,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "internalMargins",
+                        "type": 9,
+                        "value": {
+                          "hex": "000000000000d03f000000000000d03f000000000000e83f000000000000e83f",
+                          "ints": [
+                            0,
+                            1070596096,
+                            0,
+                            1070596096,
+                            0,
+                            1072168960,
+                            0,
+                            1072168960
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "key": "imageScalingSize",
+                "type": 9,
+                "value": {
+                  "hex": "1b00000014000000",
+                  "ints": [
+                    27,
+                    20
+                  ]
+                }
+              },
+              {
+                "key": "image2TextSpace",
+                "type": 7,
+                "value": {
+                  "hex": "07000000",
+                  "ints": [
+                    7
+                  ]
+                }
+              },
+              {
+                "key": "text2RightSpace",
+                "type": 7,
+                "value": {
+                  "hex": "02000000",
+                  "ints": [
+                    2
+                  ]
+                }
+              },
+              {
+                "key": "textColor",
+                "type": 6,
+                "value": {
+                  "hex": "241500ff",
+                  "ints": [
+                    -16771804
+                  ]
+                }
+              },
+              {
+                "key": "size",
+                "type": 9,
+                "value": {
+                  "hex": "7e00000014000000",
+                  "ints": [
+                    126,
+                    20
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "MainMenuBigSeperator",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "MainMenuBigSeperator"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "MainMenuBigSeperator"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFMenuItemEx"
+          },
+          {
+            "key": "comboConfig",
+            "type": 8,
+            "value": "menuItemEx"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "seperatorDraw",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "40C0A0B4-33E3-4091-AE36-918F9C09E350"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "file",
+                        "type": 8,
+                        "value": "platformres:MainMenu\\\\menu_cutline.png"
+                      },
+                      {
+                        "key": "colorize",
+                        "type": 1,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "key": "imageScalingSize",
+                "type": 9,
+                "value": {
+                  "hex": "0000000014000000",
+                  "ints": [
+                    0,
+                    20
+                  ]
+                }
+              },
+              {
+                "key": "image2TextSpace",
+                "type": 7,
+                "value": {
+                  "hex": "00000000",
+                  "ints": [
+                    0
+                  ]
+                }
+              },
+              {
+                "key": "text2RightSpace",
+                "type": 7,
+                "value": {
+                  "hex": "02000000",
+                  "ints": [
+                    2
+                  ]
+                }
+              },
+              {
+                "key": "size",
+                "type": 9,
+                "value": {
+                  "hex": "7e00000017000000",
+                  "ints": [
+                    126,
+                    23
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "menuItemMore",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "menuItemMore"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "menuItemMore"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFMenuItemEx"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "normalBackground",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "40C0A0B4-33E3-4091-AE36-918F9C09E350"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "file",
+                        "type": 8,
+                        "value": "platformres:mainmenu\\more_normal.bmp"
+                      },
+                      {
+                        "key": "trans",
+                        "type": 1,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "drawMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "00000000",
+                          "ints": [
+                            0
+                          ]
+                        }
+                      },
+                      {
+                        "key": "coordMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "00000000",
+                          "ints": [
+                            0
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "key": "highlightBackground",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "40C0A0B4-33E3-4091-AE36-918F9C09E350"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "file",
+                        "type": 8,
+                        "value": "platformres:mainmenu\\more_hover.bmp"
+                      },
+                      {
+                        "key": "trans",
+                        "type": 1,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "drawMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "00000000",
+                          "ints": [
+                            0
+                          ]
+                        }
+                      },
+                      {
+                        "key": "coordMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "00000000",
+                          "ints": [
+                            0
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "key": "pushedBackground",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "40C0A0B4-33E3-4091-AE36-918F9C09E350"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "file",
+                        "type": 8,
+                        "value": "platformres:mainmenu\\more_down.bmp"
+                      },
+                      {
+                        "key": "trans",
+                        "type": 1,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "drawMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "00000000",
+                          "ints": [
+                            0
+                          ]
+                        }
+                      },
+                      {
+                        "key": "coordMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "00000000",
+                          "ints": [
+                            0
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "MainMenuBtnCenter_TopRight",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "MainMenuBtnCenter_TopRight"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "MainMenuBtnCenter_TopRight"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFStatic"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "anchor",
+                "type": 8,
+                "value": "BOTTOMLEFT"
+              },
+              {
+                "key": "applyAnchor",
+                "type": 1,
+                "value": {
+                  "hex": "01000000",
+                  "ints": [
+                    1
+                  ]
+                }
+              },
+              {
+                "key": "margin",
+                "type": 9,
+                "value": {
+                  "hex": "11000000000000000000000011000000",
+                  "ints": [
+                    17,
+                    0,
+                    0,
+                    17
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "MainMenuBtnCenter_TopLeft",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "MainMenuBtnCenter_TopLeft"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "MainMenuBtnCenter_TopLeft"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFStatic"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "anchor",
+                "type": 8,
+                "value": "BOTTOMRIGHT"
+              },
+              {
+                "key": "applyAnchor",
+                "type": 1,
+                "value": {
+                  "hex": "01000000",
+                  "ints": [
+                    1
+                  ]
+                }
+              },
+              {
+                "key": "margin",
+                "type": 9,
+                "value": {
+                  "hex": "00000000000000001200000012000000",
+                  "ints": [
+                    0,
+                    0,
+                    18,
+                    18
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -2,6 +2,8 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <!-- Networking is for embedded remote WebViews; the desktop remains network-blocked. -->
     <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Hold only during bounded wireless ADB mDNS discovery; never changes the debug switch. -->
+    <uses-permission android:name="android.permission.CHANGE_WIFI_MULTICAST_STATE" />
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
     <uses-permission android:name="android.permission.USE_FULL_SCREEN_INTENT" />
     <uses-permission android:name="android.permission.CAMERA" />
@@ -27,6 +29,9 @@
     <uses-feature android:name="android.hardware.camera" android:required="false" />
     <uses-feature android:name="android.hardware.microphone" android:required="false" />
     <uses-feature android:name="android.hardware.location" android:required="false" />
+    <queries>
+        <intent><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent>
+    </queries>
     <application
         android:name="com.linbox.LinBoxApp"
         android:appCategory="game"
@@ -54,6 +59,11 @@
             android:grantUriPermissions="true">
             <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/system_file_paths" />
         </provider>
+        <!-- The handshake provider accepts only uid=2000 and an active one-time nonce. -->
+        <provider
+            android:name="com.winoid.desktop.AppWindowProvider"
+            android:authorities="${applicationId}.appwindows"
+            android:exported="true" />
         <service android:name="com.anwindmusic.music.PlaybackService" android:exported="false" />
         <receiver android:name="com.winoid.desktop.SmsResultReceiver" android:exported="false" />
         <receiver android:name="com.winoid.desktop.CallActionReceiver" android:exported="false" />

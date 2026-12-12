@@ -78,7 +78,7 @@ Playwright 回归测试覆盖桌面及菜单资源、鼠标标题栏拖动与八
 - 内部源码目录及 namespace 统一为 `com.winoid.desktop`，桌面桥为 `WinoidNative`，项目名为 `winoid`；工作区根路径保持 `/root/windroid`。覆盖更新时，启动前兼容脚本将旧前缀桌面设置和虚拟 C: 盘复制到新前缀，不覆盖已有新值，并保留旧数据备份。Android applicationId 继续使用 `com.winoid`，原生偏好名称保持兼容。
 - 桌面 JS ↔ Android bridge 只接受有界、明确列出的请求，包括浏览窗口的几何/导航/输入、用户选择的 SAF 文档操作、设备信息和列出的 Android 系统入口；不接受任意 Intent 或文件路径。
 - 桌面默认横屏，支持显式切换方向；在适配视口的基础上应用用户选择的 UI 缩放，字体可独立调节。原生 Compose 窗口按桌面物理/逻辑宽度换算密度；缩放不等同于每款 Android 设备的逐像素 Windows 2001/XP 原生渲染。
-- 源码版本配置为 winoid 0.1.4（versionCode 30，applicationId `com.winoid`，minSdk 26）。桌面歌词拖动时以独立的轻量位移消息同步原生歌词绘制层，避免拖动期间逐帧重发整个播放器窗口布局。Debug APK 使用 Android Debug 签名；Release APK 默认未签名。最新自动化验证、APK 构建与真机验证边界见 [最新 APK 验证记录](docs/LATEST_APK_VALIDATION.md)。与 1.0.16 及更早的旧包 `com.windroid.desktop` 独立安装，不自动继承旧包私有文件、C: 设置、网页数据或权限。
+- 源码版本配置为 winoid 0.3（versionCode 33，applicationId `com.winoid`，minSdk 26）。Android 应用窗口保持独立显示的画面比例，拖动缩放、最大化和旋转均按比例适配；返回、旋转、重试和键盘等操作集中在最小化按钮旁的菜单，移除内部工具栏和 Display 状态条。触控 MOVE 合并保留抬手、取消和按键顺序，旋转使用输入屏障；键盘出现时仅调整本 Activity 的 IME/导航栏避让，不修改手机全局显示大小或密度。配对成功或重新打开已配对但未连接的无线调试窗口时，自动发现连接端口并重连。保留 ZIP/7z 创建与 ZIP/RAR4/7z 解压、PE 内嵌 EXE/DLL 图标读取、Canvas 图片编辑、Android 11+ TLS 无线 ADB 配对控制台和桌面快捷方式管理。RAR5、分卷及加密归档不支持；无线调试需要用户在 Android 设置中开启并配对。本机 Android 应用窗口对照 OpalDesk 源码实现，使用 shell 窗口服务、每应用独立 VirtualDisplay 和原生 TextureView；默认应用画布保持 720×1280、240 dpi，窗口缩放只改变画面呈现，显式旋转才互换该虚拟显示的长短边。详见 [手机应用窗口架构与设备验收](docs/ANDROID_APP_WINDOWS.md)。桌面歌词拖动时以独立的轻量位移消息同步原生歌词绘制层。Debug APK 使用 Android Debug 签名；Release APK 默认未签名。最新自动化验证、APK 构建与真机验证边界见 [最新 APK 验证记录](docs/LATEST_APK_VALIDATION.md)。与 1.0.16 及更早的旧包 `com.windroid.desktop` 独立安装，不自动继承旧包私有文件、C: 设置、网页数据或权限。
 
 ## 资源版权与来源
 

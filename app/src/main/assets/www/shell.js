@@ -16,7 +16,7 @@
   const saveSetting = (key, value) => { const ok = safeStorage.set(settingPrefix + key, JSON.stringify(value)); if (!ok) XP.notify(t('保存失败', 'Could not save'), t('存储空间不足或存储被禁用。', 'Storage is full or unavailable.')); return ok; };
   const lang = getSetting('language', 'zh-CN') === 'en' ? 'en' : 'zh-CN';
   const t = (zh, en) => lang === 'en' ? (en || zh) : zh;
-  const icon = name => { if (['minesweeper', 'solitaire', 'freecell', 'hearts', 'spider', 'pinball'].includes(name)) return `assets/sysgame/${name}/app-icon.png`; const asset = name === 'ie' ? 'linbrowser' : name; return `assets/icons/${/^[a-z0-9-]+$/i.test(asset || '') ? asset : 'file'}.png`; };
+  const icon = name => { if (/^data:image\/svg\+xml,[A-Za-z0-9%#.,;:+()\-/=_]+$/i.test(name || '') && name.length <= 12000) return name; if (/^data:image\/(png|jpeg|webp|x-icon);base64,[A-Za-z0-9+/=]+$/.test(name || '') && name.length <= 400000) return name; if (/^assets\/qq2009\/[A-Za-z0-9_./-]+$/.test(name || '') && !name.split('/').includes('..')) return name; if (/^assets\/qq-game-hall\/[A-Za-z0-9_./-]+$/.test(name || '') && !name.split('/').includes('..')) return name; if (['minesweeper', 'solitaire', 'freecell', 'hearts', 'spider', 'pinball'].includes(name)) return `assets/sysgame/${name}/app-icon.png`; const asset = name === 'ie' ? 'linbrowser' : name; return `assets/icons/${/^[a-z0-9-]+$/i.test(asset || '') ? asset : 'file'}.png`; };
   const image = (name, className = '') => { const img = document.createElement('img'); img.src = icon(name); img.alt = ''; img.draggable = false; img.className = className; img.addEventListener('error', () => { if (!img.dataset.fallback) { img.dataset.fallback = '1'; img.src = icon('file'); } }); return img; };
   const element = (tag, className, text) => { const node = document.createElement(tag); if (className) node.className = className; if (text !== undefined) node.textContent = text; return node; };
   const localPoint = event => ({ x: event.clientX / desktopScale, y: event.clientY / desktopScale });
@@ -45,6 +45,37 @@
     Object.assign(win.box, box);
     Object.assign(win.el.style, { left: `${win.box.x}px`, top: `${win.box.y}px`, width: `${win.box.width}px`, height: `${win.box.height}px` });
     win.options.onResize?.(win.body.clientWidth, win.body.clientHeight);
+  }
+  function contentFrame(win) {
+    // Hidden/minimized windows have no layout metrics. Reuse the last measured chrome.
+    if (!win.desktopFullscreen && win.body.offsetWidth > 0 && win.body.offsetHeight > 0) {
+      win.contentFrame = { width: win.el.offsetWidth - win.body.offsetWidth, height: win.el.offsetHeight - win.body.offsetHeight };
+    }
+    return win.contentFrame || { width: 6, height: 33 };
+  }
+  function aspectBox(win, candidate, base, side = '', dx = 0, dy = 0, area = bounds()) {
+    const ratio = Number(win.options.contentAspect);
+    if (!Number.isFinite(ratio) || ratio <= 0) return candidate;
+    const { width: frameWidth, height: frameHeight } = contentFrame(win);
+    const horizontal = side.includes('e') || side.includes('w'), vertical = side.includes('n') || side.includes('s');
+    const useWidth = horizontal && (!vertical || Math.abs(dx) >= Math.abs(dy * ratio));
+    const right = base.x + base.width, bottom = base.y + base.height;
+    const maxWidth = Math.max(1, Math.min(side.includes('w') ? right : area.width - base.x, area.width) - frameWidth);
+    const maxHeight = Math.max(1, Math.min(side.includes('n') ? bottom : area.height - base.y, area.height) - frameHeight);
+    const minWidth = Math.max(1, win.options.minWidth || 180), minHeight = Math.max(1, win.options.minHeight || 150);
+    const maxContentWidth = Math.max(1, Math.min(maxWidth, maxHeight * ratio));
+    const minContentWidth = Math.min(maxContentWidth, Math.max(1, minWidth - frameWidth, (minHeight - frameHeight) * ratio));
+    const desiredWidth = !side ? Math.min(candidate.width - frameWidth, (candidate.height - frameHeight) * ratio)
+      : useWidth ? candidate.width - frameWidth : (candidate.height - frameHeight) * ratio;
+    const contentWidth = clamp(desiredWidth, minContentWidth, maxContentWidth);
+    const width = contentWidth + frameWidth, height = contentWidth / ratio + frameHeight;
+    return { x: clamp(side.includes('w') ? right - width : base.x, 0, Math.max(0, area.width - width)),
+      y: clamp(side.includes('n') ? bottom - height : base.y, 0, Math.max(0, area.height - height)), width, height };
+  }
+  function maximizedBox(win, area = bounds()) {
+    const full = { x: 0, y: 0, width: area.width, height: area.height };
+    const box = aspectBox(win, full, full, '', 0, 0, area);
+    return { ...box, x: (area.width - box.width) / 2, y: 0 };
   }
   function setDesktopFullscreen(win, enabled, options = {}) {
     if (!win || !windows.has(win.id)) return false;
@@ -78,12 +109,13 @@
       win.maximized = saved?.maximized === true;
       win.el.classList.toggle('maximized', win.maximized);
       const area = bounds();
-      if (win.maximized) setGeometry(win, { x: 0, y: 0, width: area.width, height: area.height });
+      if (win.maximized) setGeometry(win, maximizedBox(win, area));
       else {
         const box = saved?.box || win.box;
         const width = Math.min(box.width, area.width), height = Math.min(box.height, area.height);
-        setGeometry(win, { x: clamp(box.x, 0, Math.max(0, area.width - width)),
-          y: clamp(box.y, 0, Math.max(0, area.height - height)), width, height });
+        const candidate = { x: clamp(box.x, 0, Math.max(0, area.width - width)),
+          y: clamp(box.y, 0, Math.max(0, area.height - height)), width, height };
+        setGeometry(win, aspectBox(win, candidate, candidate));
       }
       if (options.focus !== false) focusWindow(win);
     }
@@ -98,11 +130,15 @@
     const area = bounds(), offset = (cascade++ % 8) * 23;
     const width = Math.min(options.width || 600, area.width - 28), height = Math.min(options.height || 430, area.height - 28);
     const box = { x:clamp(options.x ?? Math.round((area.width-width)/2) - 40 + offset,0,area.width-width),y:clamp(options.y ?? 48 + offset,0,area.height-height),width,height };
-    const el = element('section', 'xp-window inactive'); el.dataset.windowId = id; el.setAttribute('role', options.modal ? 'dialog' : 'region'); el.setAttribute('aria-label',options.title || '');
+    const el = element('section', `xp-window inactive${typeof options.windowClass==='string'&&/^[a-z0-9_-]+$/i.test(options.windowClass)?' '+options.windowClass:''}`); el.dataset.windowId = id; el.setAttribute('role', options.modal ? 'dialog' : 'region'); el.setAttribute('aria-label',options.title || '');
     if (options.modal) el.setAttribute('aria-modal','true');
     const bar = element('header','xp-titlebar'); bar.append(image(options.icon || 'file'));
     const title = element('span','xp-title',options.title || ''); bar.append(title);
     const controls = element('div','window-controls');
+    if (typeof options.windowMenuItems === 'function') {
+      const menu = element('button','win-menu','☰'); menu.type = 'button';
+      menu.title = t('应用窗口菜单','App window menu'); menu.setAttribute('aria-label',menu.title); controls.append(menu);
+    }
     for (const kind of ['min','max','close']) {
       if ((options.modal || options.resizable === false) && kind === 'max') continue;
       if (options.modal && kind === 'min') continue;
@@ -118,12 +154,29 @@
     const win = {id,el,body,task,title,box,options,minimized:false,maximized:false,desktopFullscreen:false,fullscreenRestore:null,
       focus(){focusWindow(win);},
       setTitle(value){title.textContent=value;task.lastElementChild.textContent=value;task.title=value;el.setAttribute('aria-label',value);},
+      setContentAspect(value){
+        const ratio=Number(value),previous=Number(options.contentAspect);
+        if(!Number.isFinite(ratio)||ratio<=0)return options.contentAspect;
+        const candidate={...win.box};
+        if(!win.maximized&&!win.desktopFullscreen&&Number.isFinite(previous)&&previous>0&&ratio!==previous){
+          const frame=contentFrame(win),area=bounds();
+          const pixels=Math.max(1,(candidate.width-frame.width)*(candidate.height-frame.height));
+          const width=Math.sqrt(pixels*ratio)+frame.width,height=Math.sqrt(pixels/ratio)+frame.height;
+          candidate.x=clamp(candidate.x+(candidate.width-width)/2,0,Math.max(0,area.width-width));
+          candidate.y=clamp(candidate.y+(candidate.height-height)/2,0,Math.max(0,area.height-height));
+          candidate.width=width;candidate.height=height;
+        }
+        options.contentAspect=ratio;el.classList.add('content-aspect');
+        if(!win.desktopFullscreen)setGeometry(win,win.maximized?maximizedBox(win):aspectBox(win,candidate,candidate));
+        return ratio;
+      },
       minimize(){if(options.modal)return;if(win.desktopFullscreen)setDesktopFullscreen(win,false);win.minimized=true;el.hidden=true;task.classList.remove('active');if(activeId===id){activeId=null;pickNextWindow();}},
       setDesktopFullscreen(value, options){return setDesktopFullscreen(win,value,options);},
-      maximize(){if(options.resizable===false||options.modal||win.desktopFullscreen)return;win.maximized=!win.maximized;el.classList.toggle('maximized',win.maximized);if(win.maximized){win.restoreBox={...win.box};const a=bounds();setGeometry(win,{x:0,y:0,width:a.width,height:a.height});}else setGeometry(win,win.restoreBox);focusWindow(win);},
+      maximize(){if(options.resizable===false||options.modal||win.desktopFullscreen)return;win.maximized=!win.maximized;el.classList.toggle('maximized',win.maximized);if(win.maximized){win.restoreBox={...win.box};setGeometry(win,maximizedBox(win));}else setGeometry(win,aspectBox(win,win.restoreBox,win.restoreBox));focusWindow(win);},
       close(force=false){if(!windows.has(id))return true;if(!force&&options.onClose?.()===false)return false;if(win.desktopFullscreen)setDesktopFullscreen(win,false);el.remove();task.remove();windows.delete(id);modalStack=modalStack.filter(v=>v!==id);if(activeId===id){activeId=null;pickNextWindow();}document.dispatchEvent(new CustomEvent('xp:windowclosed',{detail:{id}}));return true;}
     };
     windows.set(id,win);windowLayer.append(el);setGeometry(win,box);
+    if(Number(options.contentAspect)>0)win.setContentAspect(options.contentAspect);
     if (options.modal) modalStack.push(id);
     el.addEventListener('pointerdown',()=>focusWindow(win),true);
     // A window's painted three-pixel border belongs to the frame itself, outside
@@ -135,7 +188,7 @@
       if(!side)return;event.preventDefault();event.stopPropagation();capturePointer(event);drag={type:'resize',win,side,start:localPoint(event),box:{...win.box},pointerId:event.pointerId};
     },true);
     controls.addEventListener('pointerdown',event=>event.stopPropagation());
-    controls.addEventListener('click',event=>{ const button=event.target.closest('button');if(!button)return; if(button.classList.contains('win-min'))win.minimize();else if(button.classList.contains('win-max'))win.maximize();else win.close(); });
+    controls.addEventListener('click',event=>{const button=event.target.closest('button');if(!button)return;if(button.classList.contains('win-menu'))showWindowMenu(win,event.clientX,event.clientY);else if(button.classList.contains('win-min'))win.minimize();else if(button.classList.contains('win-max'))win.maximize();else if(button.classList.contains('win-close'))win.close();});
     bar.addEventListener('dblclick',event=>{if(!event.target.closest('button'))win.maximize();});
     bar.addEventListener('pointerdown',event=>{
       if(event.button!==0||event.target.closest('button'))return;
@@ -150,7 +203,7 @@
     if(options.resizable!==false&&!options.modal){for(const side of ['n','s','e','w','nw','ne','sw','se']){const handle=element('div',`resize-handle resize-${side}`);el.append(handle);handle.addEventListener('pointerdown',event=>{if(event.button!==0||win.maximized)return;event.preventDefault();event.stopPropagation();capturePointer(event);focusWindow(win);drag={type:'resize',win,side,start:localPoint(event),box:{...win.box},pointerId:event.pointerId};});}el.append(element('div','resize-grip'));}
     if(options.activate===false&&!options.modal){el.style.zIndex=++zIndex;task.setAttribute('aria-selected','false');}else{closeStartMenu();hideContextMenu();focusWindow(win);}return win;
   }
-  function showWindowMenu(win,x,y){showContextMenu(x,y,[{label:win.desktopFullscreen?t('退出全屏','Exit Full Screen'):t('还原','Restore'),disabled:!win.desktopFullscreen&&!win.maximized&&!win.minimized,action:()=>win.desktopFullscreen?win.setDesktopFullscreen(false):win.minimized?focusWindow(win):win.maximize()},{label:t('改变大小','Size'),disabled:win.desktopFullscreen||win.maximized||win.minimized||win.options.resizable===false||!!win.options.modal,action:event=>startWindowSizing(win,event)},{label:t('最小化','Minimize'),disabled:win.minimized||!!win.options.modal,action:()=>win.minimize()},{label:t('最大化','Maximize'),disabled:win.desktopFullscreen||win.maximized||win.options.resizable===false||!!win.options.modal,action:()=>win.maximize()},{separator:true},{label:t('关闭','Close')+'     Alt+F4',action:()=>win.close()}]);}
+  function showWindowMenu(win,x,y){const items=[];if(typeof win.options.windowMenuItems==='function'){const custom=win.options.windowMenuItems(win);if(Array.isArray(custom)&&custom.length)items.push(...custom,{separator:true});}items.push({label:win.desktopFullscreen?t('退出全屏','Exit Full Screen'):t('还原','Restore'),disabled:!win.desktopFullscreen&&!win.maximized&&!win.minimized,action:()=>win.desktopFullscreen?win.setDesktopFullscreen(false):win.minimized?focusWindow(win):win.maximize()},{label:t('改变大小','Size'),disabled:win.desktopFullscreen||win.maximized||win.minimized||win.options.resizable===false||!!win.options.modal,action:event=>startWindowSizing(win,event)},{label:t('最小化','Minimize'),disabled:win.minimized||!!win.options.modal,action:()=>win.minimize()},{label:t('最大化','Maximize'),disabled:win.desktopFullscreen||win.maximized||win.options.resizable===false||!!win.options.modal,action:()=>win.maximize()},{separator:true},{label:t('关闭','Close')+'     Alt+F4',action:()=>win.close()});showContextMenu(x,y,items);}
   function startWindowSizing(win,event){
     if(!windows.has(win.id)||win.maximized||win.minimized||win.options.resizable===false||win.options.modal)return;
     finishDesktopDrag(true);clearTrackpad();overlayPointer=null;focusWindow(win);
@@ -171,7 +224,7 @@
     if(!drag?.menuSizing)return;const w=drag.win,a=bounds(),b={...w.box};
     b.width=clamp(b.width+dx,Math.min(w.options.minWidth||240,a.width-b.x),a.width-b.x);
     b.height=clamp(b.height+dy,Math.min(w.options.minHeight||150,a.height-b.y),a.height-b.y);
-    setGeometry(w,b);cursor.x=b.x+b.width-2;cursor.y=b.y+b.height-2;drag.lastVirtual={...cursor};renderCursor();syncDesktopInput();
+    const sized=aspectBox(w,b,w.box,'se',dx,dy,a);setGeometry(w,sized);cursor.x=w.box.x+w.box.width-2;cursor.y=w.box.y+w.box.height-2;drag.lastVirtual={...cursor};renderCursor();syncDesktopInput();
   }
   document.addEventListener('keydown',event=>{
     if(!drag?.menuSizing)return;
@@ -197,7 +250,7 @@
       if(s.includes('s'))b.height=clamp(drag.box.height+dy,minH,a.height-b.y);
       if(s.includes('w')){const right=b.x+b.width;b.x=clamp(b.x+dx,0,right-minW);b.width=right-b.x;}
       if(s.includes('n')){const bottom=b.y+b.height;b.y=clamp(b.y+dy,0,bottom-minH);b.height=bottom-b.y;}
-      setGeometry(w,b);
+      setGeometry(w,aspectBox(w,b,drag.box,s,dx,dy,a));
     }else if(drag.type==='icon'){
       if(Math.abs(dx)+Math.abs(dy)>5)drag.moved=true;
       if(drag.moved){drag.el.classList.add('dragging');drag.el.style.left=`${clamp(drag.x+dx,0,a.width-82)}px`;drag.el.style.top=`${clamp(drag.y+dy,0,a.height-72)}px`;}
@@ -245,15 +298,17 @@
     {id:'recycle',icon:'recycle',label:()=>t('回收站','Recycle Bin'),app:'explorer',args:'recycle'},
     {id:'ie',icon:'ie',label:()=> 'LinBrowser',app:'iexplore'},
     {id:'media',icon:'media',label:()=>t('视频播放器','Video Player'),app:'video'},
-    {id:'anwindmusic',icon:'anwindmusic',label:()=>t('AnWind 音乐','AnWind Music'),app:'music'}
+    {id:'anwindmusic',icon:'anwindmusic',label:()=>t('AnWind 音乐','AnWind Music'),app:'music'},
+    {id:'qq2009',icon:'assets/qq2009/mainpanel-icons/SideBar/QQBtn.png',label:()=>t('QQ2009 本地 AI','QQ2009 Local AI'),app:'qq2009'},
+    {id:'qq-game-hall',icon:'assets/qq-game-hall/qq-games-logo.png',label:()=>t('QQ游戏大厅','QQ Game Hall'),app:'qq-game-hall'}
   ];
-  function getDesktopEntries(){const files=XP.fs?.list('desktop')||[];return desktopEntries.concat(files.map(node=>({id:node.id,icon:XP.fileIcon?.(node)||(node.type==='folder'?'folder':(node.mime||'').startsWith('image/')?'pictures':'txt'),label:()=>XP.fs.displayName(node),file:node})));}
+  function getDesktopEntries(){const files=XP.fs?.list('desktop')||[];const entries=desktopEntries.concat(files.map(node=>({id:node.id,icon:XP.fileIcon?.(node)||(node.type==='folder'?'folder':(node.mime||'').startsWith('image/')?'pictures':'txt'),label:()=>XP.fs.displayName(node),file:node})));return XP.shortcuts?.decorateEntries?.(entries)||entries;}
   function activateDesktop(entry){if(entry.file)XP.openFile?.(XP.fs.get(entry.id));else XP.launch(entry.app,entry.args);}
   function emptyRecycle(){if(!XP.fs?.trash().length){notify(t('回收站','Recycle Bin'),t('回收站是空的。','The Recycle Bin is empty.'));return;}dialog({title:t('清空回收站','Empty Recycle Bin'),message:t('永久删除回收站中的所有文件？此操作无法撤销。','Permanently delete all files in the Recycle Bin? This cannot be undone.'),icon:'warning',buttons:[{label:t('是','Yes'),onClick:()=>XP.fs.purge()},{label:t('否','No')}]});}
   function renameDesktop(entry){dialog({title:t('重命名','Rename'),message:t('请输入新名称：','Enter a new name:'),input:entry.file.name,buttons:[{label:t('确定','OK'),onClick:value=>{try{XP.fs.rename(entry.id,value);}catch(error){dialog({message:error.message,icon:'error'});}}},{label:t('取消','Cancel')}]});}
   function removeDesktop(entry){dialog({title:t('确认删除','Confirm Delete'),message:t('将所选项目放入回收站吗？','Move this item to the Recycle Bin?'),icon:'warning',buttons:[{label:t('是','Yes'),onClick:()=>{try{XP.fs.remove(entry.id);}catch(error){dialog({message:error.message,icon:'error'});}}},{label:t('否','No')}]});}
   function deselectAll(){selected.clear();desktop.querySelectorAll('.selected').forEach(el=>el.classList.remove('selected'));}
-  function desktopMenu(event){event.preventDefault();const p=localPoint(event);showContextMenu(event.clientX,event.clientY,[{label:t('排列图标','Arrange Icons'),action:()=>{saveSetting('iconPositions',{});renderDesktop();}},{label:t('刷新','Refresh'),action:renderDesktop},{separator:true},{label:t('新建文件夹','New Folder'),icon:'folder',action:()=>XP.newFolder?.('desktop')},{label:t('新建文本文档','New Text Document'),icon:'notepad',action:()=>XP.newTextFile?.('desktop')},{label:t('粘贴','Paste'),disabled:!XP.fileClipboard?.ids?.length,action:()=>XP.pasteFiles?.('desktop')},{label:t('导入设备文件…','Import Device Files…'),icon:'folder',action:()=>XP.importFiles?.('desktop')},{separator:true},{label:t('显示桌面','Show Desktop'),action:toggleDesktop},{label:t('属性','Properties'),icon:'display',action:()=>XP.launch('display')}]);}
+  function desktopMenu(event){event.preventDefault();const p=localPoint(event);showContextMenu(event.clientX,event.clientY,[{label:t('排列图标','Arrange Icons'),action:()=>{saveSetting('iconPositions',{});renderDesktop();}},{label:t('刷新','Refresh'),action:renderDesktop},{separator:true},{label:t('创建快捷方式…','Create Shortcut…'),icon:'file',action:()=>XP.shortcuts?.createDialog({x:p.x,y:p.y})},{label:t('新建文件夹','New Folder'),icon:'folder',action:()=>XP.newFolder?.('desktop')},{label:t('新建文本文档','New Text Document'),icon:'notepad',action:()=>XP.newTextFile?.('desktop')},{label:t('粘贴','Paste'),disabled:!XP.fileClipboard?.ids?.length,action:()=>XP.pasteFiles?.('desktop')},{label:t('导入设备文件…','Import Device Files…'),icon:'folder',action:()=>XP.importFiles?.('desktop')},{separator:true},{label:t('显示桌面','Show Desktop'),action:toggleDesktop},{label:t('属性','Properties'),icon:'display',action:()=>XP.launch('display')}]);}
   function renderDesktop(){
     desktop.replaceChildren();const positions=getSetting('iconPositions',{}),area=bounds();
     getDesktopEntries().forEach((entry,index)=>{const button=element('button','desktop-icon');button.dataset.id=entry.id;button.type='button';button.title=entry.label();button.setAttribute('aria-label',entry.label());button.append(image(entry.icon),element('span','icon-label',entry.label()));const pos=positions[entry.id]||{x:9+Math.floor(index/Math.max(1,Math.floor((area.height-10)/86)))*88,y:8+(index%Math.max(1,Math.floor((area.height-10)/86)))*86};button.style.left=clamp(pos.x,0,area.width-82)+'px';button.style.top=clamp(pos.y,0,area.height-72)+'px';
@@ -262,14 +317,14 @@
       button.addEventListener('dblclick',event=>{if(event.pointerType!=='touch')activateDesktop(entry);});
       button.addEventListener('keydown',event=>{if(event.key==='Enter'){event.preventDefault();activateDesktop(entry);}if(event.key==='F2'){event.preventDefault();if(entry.file)renameDesktop(entry);else notify(t('系统图标','System icon'),t('系统图标名称随显示语言切换。','System icon labels follow the display language.'));}if(event.key==='Delete'&&entry.file){event.preventDefault();removeDesktop(entry);}if(event.ctrlKey&&['c','x'].includes(event.key.toLowerCase())&&entry.file){event.preventDefault();XP.copyFiles?.([...selected].filter(id=>XP.fs.get(id)),event.key.toLowerCase()==='x');}});
       button.addEventListener('pointerdown',event=>{if(event.button!==0)return;const p=localPoint(event);drag={type:'icon',el:button,x:parseFloat(button.style.left),y:parseFloat(button.style.top),start:p,pointerId:event.pointerId,moved:false};});
-      button.addEventListener('contextmenu',event=>{event.preventDefault();event.stopPropagation();deselectAll();selected.add(entry.id);button.classList.add('selected');const items=[{label:t('打开','Open'),icon:entry.icon,action:()=>activateDesktop(entry)},{separator:true}];if(entry.id==='recycle')items.push({label:t('清空回收站','Empty Recycle Bin'),action:emptyRecycle});if(entry.file)items.push({label:t('剪切','Cut'),action:()=>XP.copyFiles?.([entry.id],true)},{label:t('复制','Copy'),action:()=>XP.copyFiles?.([entry.id],false)},{label:t('重命名','Rename'),action:()=>renameDesktop(entry)},{label:t('删除','Delete'),action:()=>removeDesktop(entry)});items.push({label:t('属性','Properties'),action:()=>entry.file?dialog({title:t('属性','Properties'),message:XP.fs.displayName(entry.id)+'\n'+XP.fs.path(entry.id)+'\n'+t('修改时间：','Modified: ')+new Date(XP.fs.get(entry.id).modified).toLocaleString(lang)}):XP.launch(entry.id==='computer'?'winver':entry.id==='recycle'?'explorer':'display',entry.args)});showContextMenu(event.clientX,event.clientY,items);});desktop.append(button);
+      button.addEventListener('contextmenu',event=>{event.preventDefault();event.stopPropagation();deselectAll();selected.add(entry.id);button.classList.add('selected');if(XP.shortcuts?.context){XP.shortcuts.context(entry,event);return;}const items=[{label:t('打开','Open'),icon:entry.icon,action:()=>activateDesktop(entry)},{separator:true}];if(entry.id==='recycle')items.push({label:t('清空回收站','Empty Recycle Bin'),action:emptyRecycle});if(entry.file)items.push({label:t('剪切','Cut'),action:()=>XP.copyFiles?.([entry.id],true)},{label:t('复制','Copy'),action:()=>XP.copyFiles?.([entry.id],false)},{label:t('重命名','Rename'),action:()=>renameDesktop(entry)},{label:t('删除','Delete'),action:()=>removeDesktop(entry)});items.push({label:t('属性','Properties'),action:()=>entry.file?dialog({title:t('属性','Properties'),message:XP.fs.displayName(entry.id)+'\n'+XP.fs.path(entry.id)+'\n'+t('修改时间：','Modified: ')+new Date(XP.fs.get(entry.id).modified).toLocaleString(lang)}):XP.launch(entry.id==='computer'?'winver':entry.id==='recycle'?'explorer':'display',entry.args)});showContextMenu(event.clientX,event.clientY,items);});desktop.append(button);
     });
   }
   desktop.addEventListener('pointerdown',event=>{if(event.target!==desktop||event.button!==0)return;deselectAll();closeStartMenu();hideContextMenu();trayPopup.hidden=true;activeId=null;windows.forEach(w=>{w.el.classList.add('inactive');w.task.classList.remove('active');});desktop.focus();drag={type:'selection',start:localPoint(event),pointerId:event.pointerId};});
   desktop.addEventListener('contextmenu',desktopMenu);
   desktop.addEventListener('keydown',event=>{const icons=[...desktop.querySelectorAll('.desktop-icon')];if(!['ArrowDown','ArrowUp','ArrowLeft','ArrowRight','Enter'].includes(event.key))return;event.preventDefault();let index=icons.findIndex(el=>selected.has(el.dataset.id));if(event.key==='Enter'){if(index>=0){const e=getDesktopEntries()[index];activateDesktop(e);}return;}index=clamp((index<0?0:index)+(event.key==='ArrowDown'||event.key==='ArrowRight'?1:-1),0,icons.length-1);deselectAll();selected.add(icons[index].dataset.id);icons[index].classList.add('selected');icons[index].focus();});
 
-  function startItem(label,iconName,action,options={}){const button=element('button','start-item'+(options.major?' major':''));button.append(image(iconName));const copy=element('span','item-copy');copy.append(element(options.bold?'strong':'span','',label));if(options.subtitle)copy.append(element('small','',options.subtitle));button.append(copy);if(options.arrow)button.append(element('span','arrow-right'));button.addEventListener('click',()=>{if(!options.keep)closeStartMenu();action?.(button);});return button;}
+  function startItem(label,iconName,action,options={}){const button=element('button','start-item'+(options.major?' major':''));button.append(image(iconName));const copy=element('span','item-copy');copy.append(element(options.bold?'strong':'span','',label));if(options.subtitle)copy.append(element('small','',options.subtitle));button.append(copy);if(options.arrow)button.append(element('span','arrow-right'));XP.shortcuts?.bindStartItem?.(button,{label,icon:iconName,...options.shortcut});button.addEventListener('click',event=>{if(XP.shortcuts?.consumeStartClick?.(button,event))return;if(!options.keep)closeStartMenu();action?.(button);});return button;}
   function renderStartMenu(){
     startMenu.replaceChildren();const header=element('div','start-header');header.append(image('user','start-avatar'),element('span','',t('用户','User')));startMenu.append(header);
     const cols=element('div','start-columns'),left=element('div','start-left'),right=element('div','start-right');cols.append(left,right);startMenu.append(cols);
@@ -288,7 +343,7 @@
     programsMenu.replaceChildren();
     const programs=[['ie','LinBrowser','iexplore'],['media',t('视频播放器','Video Player'),'video'],['documents',t('资源管理器','Windows Explorer'),'explorer'],['notepad',t('记事本','Notepad'),'notepad'],['paint',t('画图','Paint'),'paint'],['calculator',t('计算器','Calculator'),'calculator'],['minesweeper',t('扫雷','Minesweeper'),'minesweeper'],['cmd',t('命令提示符','Command Prompt'),'cmd'],['control',t('控制面板','Control Panel'),'control'],['help',t('使用说明','User Guide'),'help'],['info',t('关于 Windows','About Windows'),'winver']];
     for(const item of XP.extraPrograms||[])programs.push([item.icon||'file',typeof item.label==='function'?item.label():item.label,item.app]);
-    for(const [ico,label,app]of programs){const button=element('button','context-item program-entry');button.append(image(ico),document.createTextNode(label));button.onclick=()=>{closeStartMenu();XP.launch(app);};programsMenu.append(button);}
+    for(const [ico,label,app]of programs){const button=element('button','context-item program-entry');button.append(image(ico),document.createTextNode(label));XP.shortcuts?.bindStartItem(button,{label,icon:ico,app});button.onclick=event=>{if(XP.shortcuts?.consumeStartClick(button,event))return;closeStartMenu();XP.launch(app);};programsMenu.append(button);}
     const area=bounds(),maxLeft=Math.max(0,area.width-programsMenu.offsetWidth),maxTop=Math.max(0,area.height-programsMenu.offsetHeight);programsMenu.style.left=clamp(startMenu.offsetLeft+startMenu.offsetWidth-3,0,maxLeft)+'px';programsMenu.style.top=clamp(startMenu.offsetTop+startMenu.offsetHeight-programsMenu.offsetHeight-44,0,maxTop)+'px';
   }
   $('#start-button').addEventListener('click',toggleStartMenu);
@@ -303,6 +358,7 @@
     if(!trayPopup.hidden&&trayPopup.dataset.kind==='clock'){trayPopup.hidden=true;return;}trayPopup.dataset.kind='clock';const now=new Date(),root=element('div','calendar-panel');root.append(element('div','calendar-title',now.toLocaleDateString(lang==='en'?'en-US':'zh-CN',{year:'numeric',month:'long'})));const grid=element('div','calendar-grid');(lang==='en'?['Su','Mo','Tu','We','Th','Fr','Sa']:['日','一','二','三','四','五','六']).forEach(v=>grid.append(element('span','weekday',v)));const first=new Date(now.getFullYear(),now.getMonth(),1).getDay(),days=new Date(now.getFullYear(),now.getMonth()+1,0).getDate();for(let i=0;i<first;i++)grid.append(element('span',''));for(let d=1;d<=days;d++)grid.append(element('span',d===now.getDate()?'today':'',String(d)));root.append(grid,element('div','calendar-time',now.toLocaleTimeString(lang==='en'?'en-US':'zh-CN')));showTrayPopup(root);
   };
   $('#volume-button').onclick=()=>{trayPopup.dataset.kind='volume';const root=element('div','volume-panel');root.append(element('strong','',t('主音量','Master Volume')));const slider=element('input','');slider.type='range';slider.min='0';slider.max='100';slider.value=getSetting('volume',70);slider.setAttribute('aria-label',t('音量','Volume'));const label=element('span','',slider.value+'%');slider.oninput=()=>{saveSetting('volume',+slider.value);label.textContent=slider.value+'%';document.querySelectorAll('audio,video').forEach(a=>a.volume=+slider.value/100);};const mute=element('label','');const checkbox=element('input','');checkbox.type='checkbox';checkbox.checked=getSetting('muted',false);checkbox.onchange=()=>{saveSetting('muted',checkbox.checked);document.querySelectorAll('audio,video').forEach(a=>a.muted=checkbox.checked);};mute.append(checkbox,document.createTextNode(t('静音','Mute')));root.append(slider,label,mute);showTrayPopup(root);};
+  $('#qq2009-tray')?.addEventListener('click',()=>XP.launch('qq2009'));
   $('#language-button').onclick=()=>showContextMenu((bounds().width-175)*desktopScale,(bounds().height-65)*desktopScale,[{label:'简体中文',checked:lang==='zh-CN',action:()=>setLanguage('zh-CN')},{label:'English',checked:lang==='en',action:()=>setLanguage('en')}]);
   $('#input-mode').onclick=()=>showContextMenu((bounds().width-225)*desktopScale,(bounds().height-140)*desktopScale,[{label:t('直接触控','Direct touch'),checked:getSetting('inputMode','direct')==='direct',action:()=>{saveSetting('inputMode','direct');applySettings();}},{label:t('触控板模式','Trackpad mode'),checked:getSetting('inputMode','direct')==='trackpad',action:()=>{saveSetting('inputMode','trackpad');applySettings();notify(t('触控板模式','Trackpad Mode'),t('滑动移动指针，轻点单击，双点打开，双指轻点右键，双指上下滚动；单次按住后拖动。','Slide to move, tap to click, double-tap to open, two-finger tap to right-click, two fingers to scroll; hold once, then drag.'));}},{separator:true},{label:t('鼠标属性','Mouse Properties'),icon:'mouse',action:()=>XP.launch('mouse')}]);
   function setLanguage(value){if(value===lang)return;const change=()=>{saveSetting('language',value);location.reload();};if(windows.size)dialog({title:t('更改显示语言','Change Display Language'),message:t('更改语言将重新载入桌面。请先保存正在编辑的文件。','Changing the language reloads the desktop. Save your work first.'),buttons:[{label:t('立即切换','Switch now'),onClick:change},{label:t('取消','Cancel')}]});else change();}
@@ -320,7 +376,7 @@
     desktopScale=fit*displayPercent('uiScale',100,75,150)/100;
     document.documentElement.style.setProperty('--xp-font-scale',String(displayPercent('desktopTextScale',100,85,140)/100));
     screen.style.width=Math.ceil(innerWidth/desktopScale)+'px';screen.style.height=Math.ceil(innerHeight/desktopScale)+'px';screen.style.transform=`scale(${desktopScale})`;screen.style.setProperty('--desktop-scale',String(desktopScale));
-    const a=bounds(),f=fullscreenBounds();windows.forEach(w=>{if(w.desktopFullscreen)setGeometry(w,{x:0,y:0,width:f.width,height:f.height});else if(w.maximized)setGeometry(w,{x:0,y:0,width:a.width,height:a.height});else{const width=Math.min(w.box.width,a.width),height=Math.min(w.box.height,a.height);setGeometry(w,{x:clamp(w.box.x,0,Math.max(0,a.width-width)),y:clamp(w.box.y,0,Math.max(0,a.height-height)),width,height});}});
+    const a=bounds(),f=fullscreenBounds();windows.forEach(w=>{if(w.desktopFullscreen)setGeometry(w,{x:0,y:0,width:f.width,height:f.height});else if(w.maximized)setGeometry(w,maximizedBox(w,a));else{const width=Math.min(w.box.width,a.width),height=Math.min(w.box.height,a.height),box={x:clamp(w.box.x,0,Math.max(0,a.width-width)),y:clamp(w.box.y,0,Math.max(0,a.height-height)),width,height};setGeometry(w,aspectBox(w,box,box));}});
     cursor.x=clamp(cursor.x,0,a.width);cursor.y=clamp(cursor.y,0,a.height);renderCursor();renderDesktop();
     hideContextMenu();closeStartMenu();trayPopup.hidden=true;syncAppearance();
     window.dispatchEvent(new CustomEvent('xp:displaychange',{detail:{scale:desktopScale,width:a.width,height:a.height}}));
@@ -516,7 +572,7 @@
   },true);
   window.addEventListener('blur',()=>{resetDirectTouch();clearTrackpad();lastTap=null;});
 
-  const XP=window.XP={lang,t,icon,image,element,windows,openWindow,getWindow:id=>windows.get(id),dialog,notify,showContextMenu,hideContextMenu,closeStartMenu,getSetting,saveSetting,applySettings,setLanguage,openExternal,openBrowser,browserRequest:requestNative,browserPost,openSystemApp,exportFile,storage,shutdown,handleBack,toggleDesktop,openTaskManager,nativeAvailable:!!window.WinoidNative?.postMessage,get scale(){return desktopScale;},get activeWindow(){return windows.get(activeId);}};
+  const XP=window.XP={lang,t,icon,image,element,windows,openWindow,renderDesktop,renderStartMenu,getDesktopEntries,activateDesktop,getWindow:id=>windows.get(id),dialog,notify,showContextMenu,hideContextMenu,closeStartMenu,getSetting,saveSetting,applySettings,setLanguage,openExternal,openBrowser,browserRequest:requestNative,browserPost,openSystemApp,exportFile,storage,shutdown,handleBack,toggleDesktop,openTaskManager,nativeAvailable:!!window.WinoidNative?.postMessage,get scale(){return desktopScale;},get activeWindow(){return windows.get(activeId);}};
   XP.cursorState=function(){const kind=$('#virtual-cursor').dataset.kind||'default',shape=cursorShapes[kind]||cursorShapes.default;return {x:cursor.x*desktopScale,y:cursor.y*desktopScale,visible:!!getSetting('mouseCursorEnabled',true)&&(getSetting('inputMode','direct')==='trackpad'||!!XP.overlayCursorActive),kind,hotspotX:shape[1],hotspotY:shape[2],scale:desktopScale,width:kind==='default'?24:32,height:kind==='default'?24:32};};
   XP.desktopInput=function(payload){
     if(!payload||typeof payload!=='object')return false;
@@ -589,11 +645,13 @@
     }
     return false;
   };
-  if(window.WinoidNative){window.WinoidNative.onmessage=event=>{try{const response=JSON.parse(event.data);if(nativeRequests.has(response.requestId)){const pending=nativeRequests.get(response.requestId);nativeRequests.delete(response.requestId);clearTimeout(pending.timer);if(response.ok)pending.resolve(response.data??response);else pending.reject(Object.assign(new Error(response.error||response.message||'Android action failed'),{code:response.error||'native_error',response}));}if(response.type==='getDeviceInfo'&&response.ok)XP.deviceInfo=response.data;if(response.ok&&response.type==='exportFile')notify(t('文件已导出','File Exported'),response.data?.name||'');if(!response.ok&&response.error!=='cancelled')notify(t('Android 系统','Android System'),response.error||t('无法执行操作','Action unavailable'));}catch{}};nativeMessage({type:'getDeviceInfo',requestId:'startup'});}
+  if(window.WinoidNative){window.WinoidNative.onmessage=event=>{try{const response=JSON.parse(event.data);if(nativeRequests.has(response.requestId)){const pending=nativeRequests.get(response.requestId);nativeRequests.delete(response.requestId);clearTimeout(pending.timer);if(response.ok)pending.resolve(response.data??response);else pending.reject(Object.assign(new Error(response.error||response.message||'Android action failed'),{code:response.error||'native_error',response}));}if(response.type==='getDeviceInfo'&&response.ok)XP.deviceInfo=response.data;if(response.ok&&response.type==='exportFile')notify(t('文件已导出','File Exported'),response.data?.name||'');if(!response.ok&&response.error!=='cancelled'&&!['wirelessDebug','appWindow','appWindowInput','appWindowLayout'].includes(response.type))notify(t('Android 系统','Android System'),response.error||t('无法执行操作','Action unavailable'));}catch{}};nativeMessage({type:'getDeviceInfo',requestId:'startup'});}
   let lastInputState='';
   function syncDesktopInput(){
-    const active=XP.activeWindow,target=!drag?.menuSizing&&active&&!active.minimized&&active.body.querySelector('.app-ie-reference')?'browser':'desktop';
-    const state={type:'desktopInput',action:'state',target,viewport:{width:innerWidth,height:innerHeight},cursor:XP.cursorState(),mouseControlMode:getSetting('inputMode','direct')==='trackpad'?'trackpad':'touch',mouseCursorEnabled:getSetting('mouseCursorEnabled',true)};
+    const active=XP.activeWindow,body=!drag?.menuSizing&&active&&!active.minimized?active.body:null;
+    const appSessionId=body?.querySelector('.android-window-app')?.dataset.appSessionId||'';
+    const target=appSessionId?'appWindow':body?.querySelector('.app-ie-reference')?'browser':'desktop';
+    const state={type:'desktopInput',action:'state',target,appSessionId,viewport:{width:innerWidth,height:innerHeight},cursor:XP.cursorState(),mouseControlMode:getSetting('inputMode','direct')==='trackpad'?'trackpad':'touch',mouseCursorEnabled:getSetting('mouseCursorEnabled',true)};
     const signature=JSON.stringify(state);if(signature!==lastInputState){lastInputState=signature;if(XP.nativeAvailable)nativeMessage(state);}
   }
   window.addEventListener('xp:input-settings',event=>{const d=event.detail||{};if(['touch','trackpad'].includes(d.mouseControlMode))saveSetting('inputMode',d.mouseControlMode==='trackpad'?'trackpad':'direct');if(typeof d.mouseCursorEnabled==='boolean')saveSetting('mouseCursorEnabled',d.mouseCursorEnabled);applySettings();});

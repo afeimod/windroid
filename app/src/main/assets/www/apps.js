@@ -250,6 +250,7 @@
     return mime === 'application/pdf' ? 'document' : 'file';
   }
   function fileIcon(n) {
+    const special = XP.fileTypeIcon?.(n); if (special) return special;
     const kind = fileKind(n);
     if (kind === 'directory') return n.id === 'pictures' ? 'pictures' : n.id === 'music' ? 'music' : n.id === 'documents' ? 'documents' : 'folder';
     return ({ image:'pictures',audio:'anwindmusic',video:'media',text:'notepad',document:'txt' })[kind] || 'file';
@@ -273,7 +274,7 @@
   function exportNode(node) { const content = fs.read(node.id); if (!/^text\//.test(node.mime || '') && /^data:[^,]*;base64,/i.test(content)) download(dataURLBlob(content), node.name, node.mime); else download(content, node.name, node.mime); }
   function openFile(node) {
     if (typeof node === 'string') node = fs.get(node);
-    if (!node) return; if (node.type === 'folder') return explorer(node.id);
+    if (!node) return; if (XP.shortcuts?.read(node)) return XP.openFile(node); if (node.type === 'folder') return explorer(node.id);
     node = Object.assign({},node,{mime:inferMime(node.name,node.mime)});
     if (/\.exe$/i.test(node.name)) { messageBox(tr('无法运行程序', 'Cannot Run Program'), tr('本环境是 Android XP 本地体验，不能运行 Windows 原版 EXE 程序。', 'This is the Android XP local experience and cannot run original Windows EXE programs.'), { icon: 'warning' }); return; }
     if(XP.wordpad&&(node.mime==='text/html'||/\.html?$/i.test(node.name)))return XP.launch('wordpad',{fileId:node.id});

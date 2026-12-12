@@ -1,0 +1,550 @@
+[
+  {
+    "key": "Add_Frame",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "5EF9D731-6286-480c-9084-7EED19371A70"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "Add_Frame"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "Add_Frame"
+          },
+          {
+            "key": "config",
+            "type": 8,
+            "value": "window"
+          },
+          {
+            "key": "location",
+            "type": 9,
+            "value": {
+              "hex": "3200000032000000",
+              "ints": [
+                50,
+                50
+              ]
+            }
+          },
+          {
+            "key": "hidden",
+            "type": 1,
+            "value": {
+              "hex": "01000000",
+              "ints": [
+                1
+              ]
+            }
+          },
+          {
+            "key": "size",
+            "type": 9,
+            "value": {
+              "hex": "54010000cb000000",
+              "ints": [
+                340,
+                203
+              ]
+            }
+          },
+          {
+            "key": "titleText",
+            "type": 8,
+            "value": "$platform:AddBuddy_Add"
+          },
+          {
+            "key": "showMaxButton",
+            "type": 1,
+            "value": {
+              "hex": "00000000",
+              "ints": [
+                0
+              ]
+            }
+          },
+          {
+            "key": "fixSize",
+            "type": 1,
+            "value": {
+              "hex": "01000000",
+              "ints": [
+                1
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "key": "children",
+        "type": 11,
+        "value": [
+          {
+            "key": "AnnoyRs_LI",
+            "type": 11,
+            "value": [
+              {
+                "key": "iid",
+                "type": 8,
+                "value": "6C75C0AE-217A-41AE-8BB0-05E0C300C84E"
+              },
+              {
+                "key": "name",
+                "type": 8,
+                "value": "AnnoyRs_LI"
+              },
+              {
+                "key": "properties",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "name",
+                    "type": 8,
+                    "value": "AnnoyRs_LI"
+                  },
+                  {
+                    "key": "text",
+                    "type": 8,
+                    "value": "$platform:AddBuddy_AnoySetting"
+                  },
+                  {
+                    "key": "config",
+                    "type": 8,
+                    "value": "Finger_RSLinkItem"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "Annoy_Rs",
+            "type": 11,
+            "value": [
+              {
+                "key": "iid",
+                "type": 8,
+                "value": "8120B592-654D-4F3D-82EF-0BF35DAA0943"
+              },
+              {
+                "key": "name",
+                "type": 8,
+                "value": "Annoy_Rs"
+              },
+              {
+                "key": "properties",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "name",
+                    "type": 8,
+                    "value": "Annoy_Rs"
+                  },
+                  {
+                    "key": "location",
+                    "type": 9,
+                    "value": {
+                      "hex": "08000000ac000000",
+                      "ints": [
+                        8,
+                        172
+                      ]
+                    }
+                  },
+                  {
+                    "key": "size",
+                    "type": 9,
+                    "value": {
+                      "hex": "7900000010000000",
+                      "ints": [
+                        121,
+                        16
+                      ]
+                    }
+                  },
+                  {
+                    "key": "config",
+                    "type": 8,
+                    "value": "richstatic"
+                  },
+                  {
+                    "key": "text",
+                    "type": 8,
+                    "value": "$platform:AddBuddy_AnoySetting"
+                  },
+                  {
+                    "key": "autoHeight",
+                    "type": 1,
+                    "value": {
+                      "hex": "01000000",
+                      "ints": [
+                        1
+                      ]
+                    }
+                  },
+                  {
+                    "key": "autoWidth",
+                    "type": 1,
+                    "value": {
+                      "hex": "01000000",
+                      "ints": [
+                        1
+                      ]
+                    }
+                  },
+                  {
+                    "key": "hidden",
+                    "type": 1,
+                    "value": {
+                      "hex": "01000000",
+                      "ints": [
+                        1
+                      ]
+                    }
+                  },
+                  {
+                    "key": "anchor",
+                    "type": 8,
+                    "value": "BOTTOMLEFT"
+                  },
+                  {
+                    "key": "margin",
+                    "type": 9,
+                    "value": {
+                      "hex": "08000000000000000000000008000000",
+                      "ints": [
+                        8,
+                        0,
+                        0,
+                        8
+                      ]
+                    }
+                  },
+                  {
+                    "key": "applyAnchor",
+                    "type": 1,
+                    "value": {
+                      "hex": "01000000",
+                      "ints": [
+                        1
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "key": "attachParam",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "client",
+                    "type": 7,
+                    "value": {
+                      "hex": "00000000",
+                      "ints": [
+                        0
+                      ]
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "3",
+            "type": 11,
+            "value": [
+              {
+                "key": "iid",
+                "type": 8,
+                "value": "FCAA4CE1-0CCE-4D72-BC81-E95F3CCB86D9"
+              },
+              {
+                "key": "properties",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "anchor",
+                    "type": 8,
+                    "value": "BOTTOMRIGHT"
+                  },
+                  {
+                    "key": "autoWidth",
+                    "type": 1,
+                    "value": {
+                      "hex": "01000000",
+                      "ints": [
+                        1
+                      ]
+                    }
+                  },
+                  {
+                    "key": "autoHeight",
+                    "type": 1,
+                    "value": {
+                      "hex": "01000000",
+                      "ints": [
+                        1
+                      ]
+                    }
+                  },
+                  {
+                    "key": "orientation",
+                    "type": 7,
+                    "value": {
+                      "hex": "01000000",
+                      "ints": [
+                        1
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "key": "children",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "OK_Btn",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "iid",
+                        "type": 8,
+                        "value": "70551436-19C4-4f25-BFC8-322D86AE1A9C"
+                      },
+                      {
+                        "key": "name",
+                        "type": 8,
+                        "value": "OK_Btn"
+                      },
+                      {
+                        "key": "properties",
+                        "type": 11,
+                        "value": [
+                          {
+                            "key": "reportId",
+                            "type": 8,
+                            "value": "e4643e3c-0d8e-4abc-9025-032dbe4a564b"
+                          },
+                          {
+                            "key": "name",
+                            "type": 8,
+                            "value": "OK_Btn"
+                          },
+                          {
+                            "key": "location",
+                            "type": 9,
+                            "value": {
+                              "hex": "b9000000ce000000",
+                              "ints": [
+                                185,
+                                206
+                              ]
+                            }
+                          },
+                          {
+                            "key": "tabOrder",
+                            "type": 6,
+                            "value": {
+                              "hex": "0a000000",
+                              "ints": [
+                                10
+                              ]
+                            }
+                          },
+                          {
+                            "key": "tabStop",
+                            "type": 1,
+                            "value": {
+                              "hex": "01000000",
+                              "ints": [
+                                1
+                              ]
+                            }
+                          },
+                          {
+                            "key": "size",
+                            "type": 9,
+                            "value": {
+                              "hex": "4500000015000000",
+                              "ints": [
+                                69,
+                                21
+                              ]
+                            }
+                          },
+                          {
+                            "key": "config",
+                            "type": 8,
+                            "value": "defaultbutton"
+                          },
+                          {
+                            "key": "margin",
+                            "type": 9,
+                            "value": {
+                              "hex": "00000000000000000700000006000000",
+                              "ints": [
+                                0,
+                                0,
+                                7,
+                                6
+                              ]
+                            }
+                          },
+                          {
+                            "key": "text",
+                            "type": 8,
+                            "value": "$platform:AddBuddy_Add"
+                          },
+                          {
+                            "key": "shortcut",
+                            "type": 8,
+                            "value": "RETURN"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "key": "Cancel_Btn",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "iid",
+                        "type": 8,
+                        "value": "70551436-19C4-4f25-BFC8-322D86AE1A9C"
+                      },
+                      {
+                        "key": "name",
+                        "type": 8,
+                        "value": "Cancel_Btn"
+                      },
+                      {
+                        "key": "properties",
+                        "type": 11,
+                        "value": [
+                          {
+                            "key": "reportId",
+                            "type": 8,
+                            "value": "839a3a18-9773-4487-9ba8-8d9b71c45b4f"
+                          },
+                          {
+                            "key": "name",
+                            "type": 8,
+                            "value": "Cancel_Btn"
+                          },
+                          {
+                            "key": "location",
+                            "type": 9,
+                            "value": {
+                              "hex": "04010000cc000000",
+                              "ints": [
+                                260,
+                                204
+                              ]
+                            }
+                          },
+                          {
+                            "key": "size",
+                            "type": 9,
+                            "value": {
+                              "hex": "4500000013000000",
+                              "ints": [
+                                69,
+                                19
+                              ]
+                            }
+                          },
+                          {
+                            "key": "tabOrder",
+                            "type": 6,
+                            "value": {
+                              "hex": "14000000",
+                              "ints": [
+                                20
+                              ]
+                            }
+                          },
+                          {
+                            "key": "tabStop",
+                            "type": 1,
+                            "value": {
+                              "hex": "01000000",
+                              "ints": [
+                                1
+                              ]
+                            }
+                          },
+                          {
+                            "key": "config",
+                            "type": 8,
+                            "value": "button"
+                          },
+                          {
+                            "key": "margin",
+                            "type": 9,
+                            "value": {
+                              "hex": "00000000000000000800000006000000",
+                              "ints": [
+                                0,
+                                0,
+                                8,
+                                6
+                              ]
+                            }
+                          },
+                          {
+                            "key": "text",
+                            "type": 8,
+                            "value": "$platform:AddBuddy_Cancel"
+                          },
+                          {
+                            "key": "autoWidth",
+                            "type": 1,
+                            "value": {
+                              "hex": "01000000",
+                              "ints": [
+                                1
+                              ]
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "key": "attachParam",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "client",
+                    "type": 7,
+                    "value": {
+                      "hex": "00000000",
+                      "ints": [
+                        0
+                      ]
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

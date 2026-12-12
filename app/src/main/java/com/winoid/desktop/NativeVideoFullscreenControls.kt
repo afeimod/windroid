@@ -2,7 +2,12 @@ package com.winoid.desktop
 
 import android.content.res.ColorStateList
 import android.graphics.Color
+import android.graphics.Canvas
+import android.graphics.Paint
+import android.graphics.Path
+import android.graphics.RectF
 import android.graphics.drawable.ColorDrawable
+import android.graphics.drawable.Drawable
 import android.graphics.drawable.GradientDrawable
 import android.os.Handler
 import android.os.Looper
@@ -143,7 +148,7 @@ internal class NativeVideoFullscreenControls(
         })
         view.addOnLayoutChangeListener(sizeListener)
         actionButton(top, text("退出全屏", "Exit fullscreen"), "exitFullscreen")
-        lock = button(top, text("锁定", "Lock")) {
+        lock = button(top, text("锁定", "Lock"), "lock") {
             dispatch("lock", JSONObject().put("locked", !snapshot.optBoolean("locked")))
         }
         enabledViews += lock to { true }
@@ -172,11 +177,11 @@ internal class NativeVideoFullscreenControls(
         transportScroll.addView(transport, FrameLayout.LayoutParams(-2, -2))
         bottom.addView(transportScroll, LinearLayout.LayoutParams(-1, -2))
         actionButton(transport, text("上一项", "Previous"), "previous") { it.optJSONArray("playlist")?.length()?.let { n -> n > 1 } == true }
-        play = button(transport, text("播放", "Play")) { dispatch(if (snapshot.optBoolean("playing")) "pause" else "play") }
+        play = button(transport, text("播放", "Play"), "play") { dispatch(if (snapshot.optBoolean("playing")) "pause" else "play") }
         enabledViews += play to { it.optBoolean("ready") || hasItem(it) && it.optString("status") in setOf("paused", "ended", "stopped", "error") }
         actionButton(transport, text("停止", "Stop"), "stop", ::hasItem)
         actionButton(transport, text("下一项", "Next"), "next") { it.optJSONArray("playlist")?.length()?.let { n -> n > 1 } == true }
-        val settings = button(transport, text("设置", "Settings")) { panel.visibility = if (panel.visibility == View.VISIBLE) View.GONE else View.VISIBLE }
+        val settings = button(transport, text("设置", "Settings"), "settings") { panel.visibility = if (panel.visibility == View.VISIBLE) View.GONE else View.VISIBLE }
         enabledViews += settings to { true }
 
         header(text("播放与画面", "Playback and display"))
@@ -219,20 +224,20 @@ internal class NativeVideoFullscreenControls(
         header(text("睡眠定时", "Sleep timer"))
         val sleepButtons = horizontalRow()
         for (minutes in listOf(15, 30, 0)) {
-            val b = button(sleepButtons, if (minutes == 0) text("关闭", "Off") else "$minutes " + text("分钟", "min")) {
+            val b = button(sleepButtons, if (minutes == 0) text("关闭", "Off") else "$minutes " + text("分钟", "min"), "timer") {
                 dispatch("setSleep", JSONObject().put("minutes", minutes))
             }
             enabledViews += b to { true }
         }
         header(text("A–B 循环", "A–B repeat"))
         val loopButtons = horizontalRow()
-        val a = button(loopButtons, text("设 A 点", "Set A")) {
+        val a = button(loopButtons, text("设 A 点", "Set A"), "markerA") {
             draftA = snapshot.optLong("positionMs", 0).coerceAtLeast(0)
             choosingB = true
             updateLoopInfo(); refreshEnabled()
         }
         enabledViews += a to { it.optBoolean("ready") }
-        loopB = button(loopButtons, text("设 B 点", "Set B")) {
+        loopB = button(loopButtons, text("设 B 点", "Set B"), "markerB") {
             val b = snapshot.optLong("positionMs", 0)
             if (draftA >= 0 && b > draftA) {
                 choosingB = false
@@ -240,7 +245,7 @@ internal class NativeVideoFullscreenControls(
             } else info.text = text("B 点必须晚于 A 点。", "Point B must be after A.")
         }
         enabledViews += loopB to { it.optBoolean("ready") && draftA >= 0 }
-        val clear = button(loopButtons, text("清除", "Clear")) {
+        val clear = button(loopButtons, text("清除", "Clear"), "clear") {
             draftA = -1
             choosingB = false
             dispatch("setLoop", JSONObject().put("aMs", -1).put("bMs", -1))
@@ -280,7 +285,9 @@ internal class NativeVideoFullscreenControls(
                 }
             }
             play.text = if (state.optBoolean("playing")) text("暂停", "Pause") else text("播放", "Play")
+            setButtonIcon(play, if (state.optBoolean("playing")) "pause" else "play")
             lock.text = if (state.optBoolean("locked")) text("解锁", "Unlock") else text("锁定", "Lock")
+            setButtonIcon(lock, if (state.optBoolean("locked")) "unlock" else "lock")
             lock.isSelected = state.optBoolean("locked")
             if (!scrubbing) {
                 val duration = duration()
@@ -372,6 +379,34 @@ internal class NativeVideoFullscreenControls(
         enabledViews.clear(); optionChecks.clear(); optionSliders.clear(); optionEditors.clear(); choices.clear(); trackChoices.clear()
     }
 
+    private fun setButtonIcon(button: Button, iconKey: String) {
+        button.setCompoundDrawablesRelativeWithIntrinsicBounds(VideoOptionIcon(activity, iconKey, dp(18)), null, null, null)
+        button.compoundDrawablePadding = dp(6)
+        button.contentDescription = button.text
+    }
+    private fun iconForAction(action: String): String = when (action) {
+        "exitFullscreen" -> "fullscreenExit"
+        "previous" -> "previous"
+        "stop" -> "stop"
+        "next" -> "next"
+        "pickSubtitle" -> "subtitleFile"
+        else -> "settings"
+    }
+    private fun optionIcon(key: String): String = when (key) {
+        "rate" -> "speed"
+        "aspect" -> "aspect"
+        "brightness" -> "brightness"
+        "repeat" -> "repeat"
+        "shuffle" -> "shuffle"
+        "resume" -> "resume"
+        "backgroundAudio" -> "audio"
+        "volume" -> "volume"
+        "muted" -> "mute"
+        "audioTrack" -> "audio"
+        "subtitleTrack", "subtitleEncoding", "subtitleDelayMs", "subtitleSize", "subtitleColor" -> "subtitles"
+        "subtitle" -> "subtitles"
+        else -> "settings"
+    }
     private fun dispatch(action: String, fields: JSONObject = JSONObject()) {
         if (!active || disposed || snapshot.optBoolean("locked") && action != "lock") return
         resetHideTimer()
@@ -397,10 +432,15 @@ internal class NativeVideoFullscreenControls(
     }
 
     private fun actionButton(parent: LinearLayout, title: String, action: String, allowed: (JSONObject) -> Boolean = { true }): Button =
-        button(parent, title) { dispatch(action) }.also { enabledViews += it to allowed }
+        button(parent, title, iconForAction(action)) { dispatch(action) }.also { enabledViews += it to allowed }
 
-    private fun button(parent: LinearLayout, title: String, action: () -> Unit): Button = Button(activity).apply {
+    private fun button(parent: LinearLayout, title: String, iconKey: String? = null, action: () -> Unit): Button = Button(activity).apply {
         text = title; textSize = 14f; isAllCaps = false
+        if (iconKey != null) {
+            setCompoundDrawablesRelativeWithIntrinsicBounds(VideoOptionIcon(activity, iconKey, dp(18)), null, null, null)
+            compoundDrawablePadding = dp(6)
+            contentDescription = title
+        }
         setTextColor(white); minWidth = 0; minimumWidth = 0; minHeight = dp(44); minimumHeight = dp(44)
         setPadding(dp(10), dp(4), dp(10), dp(4))
         background = GradientDrawable().apply { cornerRadius = dp(4).toFloat(); setColor(0x20FFFFFF); setStroke(dp(1), 0x40FFFFFF) }
@@ -408,11 +448,22 @@ internal class NativeVideoFullscreenControls(
         parent.addView(this, LinearLayout.LayoutParams(-2, -2).apply { marginEnd = dp(4); topMargin = dp(2); bottomMargin = dp(2) })
     }
 
-    private fun label(title: String, size: Float = 14f): TextView = TextView(activity).apply {
+    private fun label(title: String, size: Float = 14f, iconKey: String? = null): TextView = TextView(activity).apply {
         text = title; textSize = size; setTextColor(Color.WHITE); gravity = Gravity.CENTER_VERTICAL
+        if (iconKey != null) {
+            setCompoundDrawablesRelativeWithIntrinsicBounds(VideoOptionIcon(activity, iconKey, dp(if (size >= 16f) 18 else 16)), null, null, null)
+            compoundDrawablePadding = dp(7)
+        }
     }
     private fun header(title: String) {
-        settingsContent.addView(label(title, 16f), LinearLayout.LayoutParams(-1, -2).apply { topMargin = dp(14); bottomMargin = dp(8) })
+        val key = when {
+            title == text("播放与画面", "Playback and display") -> "video"
+            title == text("音频", "Audio") -> "audio"
+            title == text("字幕", "Subtitles") -> "subtitles"
+            title == text("睡眠定时", "Sleep timer") -> "timer"
+            else -> "repeat"
+        }
+        settingsContent.addView(label(title, 16f, key), LinearLayout.LayoutParams(-1, -2).apply { topMargin = dp(14); bottomMargin = dp(8) })
     }
     private fun horizontalRow(): LinearLayout {
         val scroll = HorizontalScrollView(activity).apply { isHorizontalScrollBarEnabled = false }
@@ -424,6 +475,8 @@ internal class NativeVideoFullscreenControls(
     private fun optionCheck(title: String, key: String, default: Boolean = false) {
         val checkbox = CheckBox(activity).apply {
             text = title; textSize = 14f; setTextColor(white); buttonTintList = white
+            setCompoundDrawablesRelativeWithIntrinsicBounds(VideoOptionIcon(activity, optionIcon(key), dp(16)), null, null, null)
+            compoundDrawablePadding = dp(7)
             minHeight = dp(44); isChecked = default
             setOnCheckedChangeListener { _, checked -> if (!syncing) configure(key, checked) }
         }
@@ -432,8 +485,9 @@ internal class NativeVideoFullscreenControls(
     }
     private fun optionSlider(title: String, key: String, max: Int, read: (JSONObject) -> Int, value: (Int) -> Number, format: (Int) -> String) {
         val row = LinearLayout(activity).apply { orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL }
-        val valueLabel = label("")
-        row.addView(label(title), LinearLayout.LayoutParams(0, -2, 1f)); row.addView(valueLabel)
+        val iconKey = optionIcon(key)
+        val valueLabel = label("", iconKey = null)
+        row.addView(label(title, iconKey = iconKey), LinearLayout.LayoutParams(0, -2, 1f)); row.addView(valueLabel)
         settingsContent.addView(row, LinearLayout.LayoutParams(-1, -2).apply { topMargin = dp(8) })
         val bar = SeekBar(activity).apply {
             this.max = max; contentDescription = title
@@ -448,7 +502,7 @@ internal class NativeVideoFullscreenControls(
         optionSliders += SliderBinding(bar, valueLabel, read, format); enabledViews += bar to { true }
     }
     private fun optionEditor(title: String, key: String, default: String, numeric: Boolean, parse: (String) -> Any?) {
-        settingsContent.addView(label(title), LinearLayout.LayoutParams(-1, -2).apply { topMargin = dp(10) })
+        settingsContent.addView(label(title, iconKey = optionIcon(key)), LinearLayout.LayoutParams(-1, -2).apply { topMargin = dp(10) })
         val row = LinearLayout(activity).apply { orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL }
         val editor = EditText(activity).apply {
             setTextColor(white); setHintTextColor(0xA0FFFFFF.toInt()); textSize = 14f
@@ -466,7 +520,7 @@ internal class NativeVideoFullscreenControls(
             if (value == null) editor.error = if (numeric) text("请输入 -600000 到 600000 的整数", "Enter an integer from -600000 to 600000") else text("请输入 #RRGGBB 格式颜色", "Enter a color as #RRGGBB")
             else { editor.error = null; configure(key, value); editor.clearFocus() }
         }
-        val apply = button(row, text("应用", "Apply")) { commit() }
+        val apply = button(row, text("应用", "Apply"), "apply") { commit() }
         editor.setOnEditorActionListener { _, actionId, _ ->
             if (actionId == EditorInfo.IME_ACTION_DONE) { commit(); true } else false
         }
@@ -475,11 +529,11 @@ internal class NativeVideoFullscreenControls(
         enabledViews += editor to { true }; enabledViews += apply to { true }
     }
     private fun optionChoice(title: String, key: String, values: List<String>, names: List<String>, default: String) {
-        choice(title, values, names, { it.optJSONObject("options")?.optString(key, default) ?: default }) { configure(key, it) }
+        choice(title, values, names, { it.optJSONObject("options")?.optString(key, default) ?: default }, optionIcon(key)) { configure(key, it) }
     }
-    private fun choice(title: String, values: List<String>, names: List<String>, read: (JSONObject) -> String, selected: (String) -> Unit): ChoiceBinding {
+    private fun choice(title: String, values: List<String>, names: List<String>, read: (JSONObject) -> String, iconKey: String = "settings", selected: (String) -> Unit): ChoiceBinding {
         val row = LinearLayout(activity).apply { orientation = LinearLayout.VERTICAL }
-        row.addView(label(title), LinearLayout.LayoutParams(-1, -2).apply { topMargin = dp(6) })
+        row.addView(label(title, iconKey = iconKey), LinearLayout.LayoutParams(-1, -2).apply { topMargin = dp(6) })
         val spinner = Spinner(activity).apply { contentDescription = title; setPopupBackgroundDrawable(ColorDrawable(PANEL_COLOR)) }
         val binding = ChoiceBinding(spinner, values.toMutableList(), names.toMutableList(), read)
         spinner.adapter = WhiteAdapter(binding.names)
@@ -498,7 +552,7 @@ internal class NativeVideoFullscreenControls(
         choices += binding; enabledViews += spinner to { true }; return binding
     }
     private fun trackChoice(title: String, array: String, selection: String, action: String, subtitle: Boolean) {
-        val binding = choice(title, emptyList(), emptyList(), { it.optInt(selection, -1).toString() }) {
+        val binding = choice(title, emptyList(), emptyList(), { it.optInt(selection, -1).toString() }, optionIcon(selection)) {
             dispatch(action, JSONObject().put("trackId", it.toInt()))
         }
         trackChoices += TrackBinding(binding, array, subtitle)
@@ -546,5 +600,64 @@ internal class NativeVideoFullscreenControls(
     private companion object {
         const val PANEL_COLOR = 0xD1000000.toInt()
         const val SEEK_STEPS = 10000
+    }
+}
+
+/** Small self-contained line icons, avoiding external assets and preserving platform tinting. */
+private class VideoOptionIcon(
+    private val activity: ComponentActivity,
+    private val kind: String,
+    private val size: Int
+) : Drawable() {
+    private val paint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
+        color = Color.WHITE
+        style = Paint.Style.STROKE
+        strokeWidth = 2f
+        strokeCap = Paint.Cap.ROUND
+        strokeJoin = Paint.Join.ROUND
+    }
+    override fun getIntrinsicWidth() = size
+    override fun getIntrinsicHeight() = size
+    override fun setAlpha(alpha: Int) { paint.alpha = alpha; invalidateSelf() }
+    override fun setColorFilter(colorFilter: android.graphics.ColorFilter?) { paint.colorFilter = colorFilter; invalidateSelf() }
+    @Deprecated("Deprecated in Java")
+    override fun getOpacity() = android.graphics.PixelFormat.TRANSLUCENT
+
+    override fun draw(canvas: Canvas) {
+        val save = canvas.save()
+        val b = bounds
+        canvas.translate(b.left.toFloat(), b.top.toFloat())
+        canvas.scale(b.width() / 24f, b.height() / 24f)
+        fun line(x1: Float, y1: Float, x2: Float, y2: Float) = canvas.drawLine(x1, y1, x2, y2, paint)
+        fun circle(x: Float, y: Float, r: Float) = canvas.drawCircle(x, y, r, paint)
+        fun rect(l: Float, t: Float, r: Float, bot: Float, radius: Float = 2f) = canvas.drawRoundRect(RectF(l, t, r, bot), radius, radius, paint)
+        when (kind) {
+            "play" -> { val p = Path().apply { moveTo(7f, 4f); lineTo(20f, 12f); lineTo(7f, 20f); close() }; canvas.drawPath(p, paint.apply { style = Paint.Style.FILL }); paint.style = Paint.Style.STROKE }
+            "pause" -> { rect(6f, 4f, 10f, 20f); rect(14f, 4f, 18f, 20f) }
+            "stop" -> rect(5f, 5f, 19f, 19f, 1f)
+            "previous" -> { line(6f, 4f, 6f, 20f); line(19f, 4f, 19f, 20f); val p = Path().apply { moveTo(18f, 5f); lineTo(7f, 12f); lineTo(18f, 19f) }; canvas.drawPath(p, paint) }
+            "next" -> { line(18f, 4f, 18f, 20f); line(5f, 4f, 5f, 20f); val p = Path().apply { moveTo(6f, 5f); lineTo(17f, 12f); lineTo(6f, 19f) }; canvas.drawPath(p, paint) }
+            "lock" -> { rect(5f, 10f, 19f, 21f); val p = Path().apply { moveTo(8f, 10f); lineTo(8f, 7f); cubicTo(8f, 1f, 16f, 1f, 16f, 7f); lineTo(16f, 10f) }; canvas.drawPath(p, paint); circle(12f, 15f, 1f) }
+            "unlock" -> { rect(5f, 10f, 19f, 21f); val p = Path().apply { moveTo(16f, 10f); lineTo(16f, 7f); cubicTo(16f, 1f, 8f, 1f, 8f, 7f) }; canvas.drawPath(p, paint); circle(12f, 15f, 1f) }
+            "fullscreenExit" -> { line(4f, 9f, 4f, 4f); line(4f, 4f, 9f, 4f); line(15f, 4f, 20f, 4f); line(20f, 4f, 20f, 9f); line(4f, 15f, 4f, 20f); line(4f, 20f, 9f, 20f); line(15f, 20f, 20f, 20f); line(20f, 20f, 20f, 15f); line(8f, 8f, 16f, 16f) }
+            "settings" -> { circle(12f, 12f, 3f); circle(12f, 12f, 8f); for (i in 0..7) { val a = i * Math.PI / 4; line((12 + 8 * kotlin.math.cos(a)).toFloat(), (12 + 8 * kotlin.math.sin(a)).toFloat(), (12 + 10 * kotlin.math.cos(a)).toFloat(), (12 + 10 * kotlin.math.sin(a)).toFloat()) } }
+            "timer" -> { circle(12f, 13f, 8f); line(12f, 13f, 12f, 8f); line(12f, 13f, 16f, 15f); line(9f, 2f, 15f, 2f); line(12f, 2f, 12f, 5f) }
+            "video" -> { rect(2f, 5f, 22f, 19f); val p = Path().apply { moveTo(9f, 8f); lineTo(16f, 12f); lineTo(9f, 16f); close() }; canvas.drawPath(p, paint) }
+            "audio", "volume" -> { val p = Path().apply { moveTo(3f, 9f); lineTo(7f, 9f); lineTo(12f, 5f); lineTo(12f, 19f); lineTo(7f, 15f); lineTo(3f, 15f); close() }; canvas.drawPath(p, paint); canvas.drawArc(RectF(10f, 6f, 20f, 18f), -55f, 110f, false, paint); canvas.drawArc(RectF(10f, 3f, 24f, 21f), -55f, 110f, false, paint) }
+            "mute" -> { rect(2f, 9f, 7f, 15f); line(7f, 9f, 12f, 5f); line(12f, 5f, 12f, 19f); line(12f, 19f, 7f, 15f); line(16f, 9f, 21f, 15f); line(21f, 9f, 16f, 15f) }
+            "subtitles", "subtitleFile" -> { rect(2f, 4f, 22f, 20f); line(6f, 10f, 18f, 10f); line(6f, 14f, 14f, 14f); if (kind == "subtitleFile") { line(18f, 14f, 21f, 17f); line(21f, 17f, 18f, 20f) } }
+            "speed" -> { circle(12f, 13f, 9f); line(12f, 13f, 17f, 8f); line(6f, 20f, 18f, 20f) }
+            "aspect" -> { rect(3f, 5f, 21f, 19f, 1f); line(7f, 9f, 17f, 9f); line(7f, 15f, 17f, 15f) }
+            "brightness" -> { circle(12f, 12f, 4f); for (i in 0..7) { val a = i * Math.PI / 4; line((12 + 7 * kotlin.math.cos(a)).toFloat(), (12 + 7 * kotlin.math.sin(a)).toFloat(), (12 + 10 * kotlin.math.cos(a)).toFloat(), (12 + 10 * kotlin.math.sin(a)).toFloat()) } }
+            "repeat" -> { line(4f, 8f, 19f, 8f); line(19f, 8f, 16f, 5f); line(19f, 8f, 16f, 11f); line(20f, 16f, 5f, 16f); line(5f, 16f, 8f, 13f); line(5f, 16f, 8f, 19f) }
+            "shuffle" -> { line(4f, 7f, 8f, 7f); line(8f, 7f, 16f, 17f); line(16f, 17f, 20f, 17f); line(17f, 14f, 20f, 17f); line(20f, 17f, 17f, 20f); line(4f, 17f, 8f, 17f); line(8f, 17f, 15f, 7f); line(15f, 7f, 20f, 7f); line(17f, 4f, 20f, 7f); line(20f, 7f, 17f, 10f) }
+            "resume" -> { circle(12f, 12f, 9f); line(12f, 7f, 12f, 12f); line(12f, 12f, 16f, 14f) }
+            "markerA" -> { circle(12f, 12f, 9f); line(7f, 17f, 12f, 6f); line(12f, 6f, 17f, 17f); line(9f, 14f, 15f, 14f) }
+            "markerB" -> { circle(12f, 12f, 9f); line(7f, 6f, 7f, 18f); canvas.drawArc(RectF(5f, 6f, 17f, 13f), -90f, 180f, false, paint); canvas.drawArc(RectF(5f, 11f, 17f, 18f), -90f, 180f, false, paint) }
+            "clear" -> { circle(12f, 12f, 9f); line(8f, 8f, 16f, 16f); line(16f, 8f, 8f, 16f) }
+            "apply" -> { line(4f, 12f, 10f, 18f); line(10f, 18f, 20f, 6f) }
+            else -> { circle(12f, 12f, 8f); line(12f, 8f, 12f, 12f); circle(12f, 16f, .6f) }
+        }
+        canvas.restoreToCount(save)
     }
 }

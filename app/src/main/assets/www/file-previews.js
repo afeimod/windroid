@@ -6,6 +6,7 @@
   let cacheBytes = 0, running = 0;
   function kindOf(file) {
     if (!file || file.kind === 'directory' || file.type === 'folder' || file.target) return null;
+    if (/\.(exe|dll)$/i.test(file.name || '') && file.session && file.entryId) return 'executable';
     if (XP.fileKind) { const kind = XP.fileKind(file); return ['image', 'video', 'audio', 'document'].includes(kind) ? kind : null; }
     const mime = XP.fileMime?.(file.name, file.mime) || file.mime || '';
     if (mime.startsWith('image/')) return 'image';
@@ -110,7 +111,7 @@
         let result = canCache ? cached(key, content) : null;
         const controller = new AbortController(); controllers.add(controller);
         try {
-          if (!result) result = await schedule(() => native ? nativeRaster(file) : ['image', 'video'].includes(kind) ? localRaster(content, kind, controller.signal) : null, valid);
+          if (!result) result = await schedule(() => kind === 'executable' ? XP.loadPeIcon?.(file) : native ? nativeRaster(file) : ['image', 'video'].includes(kind) ? localRaster(content, kind, controller.signal) : null, valid);
           if (!valid() || controller.signal.aborted) return;
           if (!result) { slot.dataset.previewState = 'unavailable'; slot.title = XP.t('暂无缩略图，双击打开文件','No thumbnail available; double-click to open'); return; }
           image.onload = () => { if (valid()) { if (canCache) remember(key, result, content); slot.classList.add('ready'); slot.dataset.previewState = 'ready'; } };

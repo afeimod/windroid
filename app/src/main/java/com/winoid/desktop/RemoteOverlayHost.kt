@@ -7,7 +7,6 @@ import android.graphics.RectF
 import android.view.MotionEvent
 import android.view.View
 import android.widget.FrameLayout
-import kotlin.math.ceil
 
 /** A transparent sibling above the trusted desktop; input-only holes do not clip rendering. */
 internal class RemoteOverlayHost(context: Context, private val onFocus: () -> Unit) : FrameLayout(context) {
@@ -29,8 +28,9 @@ internal class RemoteOverlayHost(context: Context, private val onFocus: () -> Un
     private var cursorScale = 1f
     private var cursorWidth = 24f
     private var cursorHeight = 24f
+    private var directTouchEnabled = false
     private var ownedTouch = false
-    private var gestureStarted = 0L
+    private var lastOwnedTouch: MotionEvent? = null
     private var active: View? = null
     private var paused = false
     private val paint = Paint(Paint.ANTI_ALIAS_FLAG)
@@ -61,6 +61,17 @@ internal class RemoteOverlayHost(context: Context, private val onFocus: () -> Un
         importantForAccessibility = View.IMPORTANT_FOR_ACCESSIBILITY_NO
     }
 
+    fun setDirectTouchEnabled(enabled: Boolean) {
+        directTouchEnabled = enabled
+    }
+
+    fun acceptsDirectTouchAt(windowX: Float, windowY: Float): Boolean {
+        if (!directTouchEnabled || visibility != View.VISIBLE) return false
+        val location = IntArray(2)
+        getLocationInWindow(location)
+        return accepts(windowX - location[0], windowY - location[1])
+    }
+
     fun setPage(view: View?) {
         if (active === view) { invalidate(); return }
         cancelGesture()
@@ -78,9 +89,12 @@ internal class RemoteOverlayHost(context: Context, private val onFocus: () -> Un
                     kind: String = "default", showCursor: Boolean = true,
                     hotspotX: Float = 3f, hotspotY: Float = 5f,
                     scale: Float = 1f, width: Float = 24f, height: Float = 24f,
-                    enabled: Boolean = true, inputHoles: List<RectF> = emptyList()) {
-        // A gesture already accepted by the remote view keeps its route across ordinary movement.
-        if (!visible || trackpad != isTrackpad || slot != rect || holes != occluders || inputOnlyHoles != inputHoles) cancelGesture()
+                    enabled: Boolean = true, inputHoles: List<RectF> = emptyList()): Boolean {
+        // Hit-test occluders only at DOWN: changing focus/popups must not steal an owned drag.
+        // Only changes to the actual child transform, visibility, or routing mode cancel it.
+        val cancelsContact = AppWindowTouchLayout.cancelsContact(visible, trackpad, isTrackpad,
+            pageBounds(slot), pageBounds(rect))
+        if (cancelsContact) cancelGesture()
         slot = RectF(rect)
         visibleRect = RectF(clip)
         holes = occluders.map(::RectF)
@@ -100,6 +114,7 @@ internal class RemoteOverlayHost(context: Context, private val onFocus: () -> Un
         ready = true
         updatePageParameters()
         updateVisibility()
+        return cancelsContact
     }
 
     fun invalidateLayout() {
@@ -127,10 +142,13 @@ internal class RemoteOverlayHost(context: Context, private val onFocus: () -> Un
 
     fun pagePoint(x: Float, y: Float): Pair<Float, Float> = Pair(x - slot.left.toInt(), y - slot.top.toInt())
 
-    private fun pageParameters() = LayoutParams(ceil(slot.width().toDouble()).toInt().coerceAtLeast(1),
-        ceil(slot.height().toDouble()).toInt().coerceAtLeast(1)).apply {
-        leftMargin = slot.left.toInt()
-        topMargin = slot.top.toInt()
+    private fun pageBounds(rect: RectF) = AppWindowPageBounds.from(rect.left, rect.top, rect.width(), rect.height())
+
+    private fun pageParameters() = pageBounds(slot).let { bounds ->
+        LayoutParams(bounds.width, bounds.height).apply {
+            leftMargin = bounds.left
+            topMargin = bounds.top
+        }
     }
 
     private fun updatePageParameters() {
@@ -236,18 +254,39 @@ internal class RemoteOverlayHost(context: Context, private val onFocus: () -> Un
 
     override fun dispatchTouchEvent(event: MotionEvent): Boolean {
         if (event.actionMasked == MotionEvent.ACTION_DOWN) {
-            ownedTouch = false
-            if ((trackpad && event.isFromSource(android.view.InputDevice.SOURCE_TOUCHSCREEN)) || !accepts(event.x, event.y)) return false
-            gestureStarted = event.downTime
+            cancelGesture()
+            // Phone app windows always preserve real touchscreen semantics. The desktop's
+            // trackpad mode is for cursor gestures; routing fingers through it turns a swipe
+            // into a delayed mouse drag that only begins after the desktop hold threshold.
+            if (!accepts(event.x, event.y)) return false
+            // This is a direct app contact, not a nested scroll belonging to the host desktop.
+            // Keep the whole stream on the chosen VirtualDisplay, including long swipe sequences.
+            parent?.requestDisallowInterceptTouchEvent(true)
             active?.requestFocus()
-            onFocus()
-            ownedTouch = super.dispatchTouchEvent(event)
-            return ownedTouch
+            ownedTouch = true
+            rememberTouch(event)
+            val accepted = super.dispatchTouchEvent(event)
+            if (!accepted) finishGesture()
+            else if (ownedTouch) onFocus()
+            return accepted
         }
         if (!ownedTouch) return false
+        rememberTouch(event)
         super.dispatchTouchEvent(event)
-        if (event.actionMasked == MotionEvent.ACTION_UP || event.actionMasked == MotionEvent.ACTION_CANCEL) ownedTouch = false
+        if (event.actionMasked == MotionEvent.ACTION_UP || event.actionMasked == MotionEvent.ACTION_CANCEL) finishGesture()
         return true
+    }
+
+    private fun rememberTouch(event: MotionEvent) {
+        lastOwnedTouch?.recycle()
+        lastOwnedTouch = MotionEvent.obtainNoHistory(event)
+    }
+
+    private fun finishGesture() {
+        ownedTouch = false
+        lastOwnedTouch?.recycle()
+        lastOwnedTouch = null
+        parent?.requestDisallowInterceptTouchEvent(false)
     }
 
     override fun dispatchGenericMotionEvent(event: MotionEvent): Boolean {
@@ -257,9 +296,13 @@ internal class RemoteOverlayHost(context: Context, private val onFocus: () -> Un
 
     private fun cancelGesture() {
         if (!ownedTouch) return
-        val event = MotionEvent.obtain(gestureStarted, android.os.SystemClock.uptimeMillis(), MotionEvent.ACTION_CANCEL, 0f, 0f, 0)
-        super.dispatchTouchEvent(event)
-        event.recycle()
-        ownedTouch = false
+        // Preserve every pointer ID/tool/coordinate in a multi-touch cancellation. A fabricated
+        // single pointer 0 cannot reliably terminate a stream whose active IDs are different.
+        val event = lastOwnedTouch?.let(MotionEvent::obtainNoHistory)
+        finishGesture() // Clear ownership before dispatch so lifecycle callbacks cannot recurse.
+        if (event != null) {
+            try { event.action = MotionEvent.ACTION_CANCEL; super.dispatchTouchEvent(event) }
+            finally { event.recycle() }
+        }
     }
 }

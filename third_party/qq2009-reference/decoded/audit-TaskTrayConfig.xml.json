@@ -1,0 +1,723 @@
+[
+  {
+    "key": "PopupTipFrame_TipButton",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "PopupTipFrame_TipButton"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "PopupTipFrame_TipButton"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFButton"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "normalColor",
+                "type": 6,
+                "value": {
+                  "hex": "c17200ff",
+                  "ints": [
+                    -16747839
+                  ]
+                }
+              },
+              {
+                "key": "highlightColor",
+                "type": 6,
+                "value": {
+                  "hex": "eb7016ff",
+                  "ints": [
+                    -15306517
+                  ]
+                }
+              },
+              {
+                "key": "pushedColor",
+                "type": 6,
+                "value": {
+                  "hex": "eb7016ff",
+                  "ints": [
+                    -15306517
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "PopupTipFrame_TipButton_Disable",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "PopupTipFrame_TipButton_Disable"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "PopupTipFrame_TipButton_Disable"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFButton"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "normalColor",
+                "type": 6,
+                "value": {
+                  "hex": "808080ff",
+                  "ints": [
+                    -8355712
+                  ]
+                }
+              },
+              {
+                "key": "highlightColor",
+                "type": 6,
+                "value": {
+                  "hex": "808080ff",
+                  "ints": [
+                    -8355712
+                  ]
+                }
+              },
+              {
+                "key": "pushedColor",
+                "type": 6,
+                "value": {
+                  "hex": "808080ff",
+                  "ints": [
+                    -8355712
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "VipTipFrame_VipTipBack",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "VipTipFrame_VipTipBack"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "VipTipFrame_VipTipBack"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFStandardWin"
+          },
+          {
+            "key": "comboConfig",
+            "type": 8,
+            "value": "tipwindow"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "clientBkg",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "CCC3CACE-E43D-45DC-A326-548C8FB058B6"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "background",
+                        "type": 11,
+                        "value": [
+                          {
+                            "key": "iid",
+                            "type": 8,
+                            "value": "40C0A0B4-33E3-4091-AE36-918F9C09E350"
+                          },
+                          {
+                            "key": "properties",
+                            "type": 11,
+                            "value": [
+                              {
+                                "key": "colorize",
+                                "type": 1,
+                                "value": {
+                                  "hex": "01000000",
+                                  "ints": [
+                                    1
+                                  ]
+                                }
+                              },
+                              {
+                                "key": "file",
+                                "type": 8,
+                                "value": "platformres:vip\\VipTipFrame_VipTipBack_clientBkg.png"
+                              },
+                              {
+                                "key": "drawMode",
+                                "type": 7,
+                                "value": {
+                                  "hex": "01000000",
+                                  "ints": [
+                                    1
+                                  ]
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "key": "children",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "1",
+                        "type": 11,
+                        "value": [
+                          {
+                            "key": "iid",
+                            "type": 8,
+                            "value": "40C0A0B4-33E3-4091-AE36-918F9C09E350"
+                          },
+                          {
+                            "key": "properties",
+                            "type": 11,
+                            "value": [
+                              {
+                                "key": "file",
+                                "type": 8,
+                                "value": "platformres:vip\\All_VipTipFrame_VipTipBack_clientBkg_hightlight.png"
+                              }
+                            ]
+                          },
+                          {
+                            "key": "attachParam",
+                            "type": 11,
+                            "value": [
+                              {
+                                "key": "autoHeight",
+                                "type": 1,
+                                "value": {
+                                  "hex": "01000000",
+                                  "ints": [
+                                    1
+                                  ]
+                                }
+                              },
+                              {
+                                "key": "autoWidth",
+                                "type": 1,
+                                "value": {
+                                  "hex": "01000000",
+                                  "ints": [
+                                    1
+                                  ]
+                                }
+                              },
+                              {
+                                "key": "anchor",
+                                "type": 8,
+                                "value": "RIGHTCENTER"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "SafeTipFrame_SafeTipBack",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "SafeTipFrame_SafeTipBack"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "SafeTipFrame_SafeTipBack"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFStandardWin"
+          },
+          {
+            "key": "comboConfig",
+            "type": 8,
+            "value": "tipwindow"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "clientBkg",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "CCC3CACE-E43D-45DC-A326-548C8FB058B6"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "background",
+                        "type": 11,
+                        "value": [
+                          {
+                            "key": "iid",
+                            "type": 8,
+                            "value": "40C0A0B4-33E3-4091-AE36-918F9C09E350"
+                          },
+                          {
+                            "key": "properties",
+                            "type": 11,
+                            "value": [
+                              {
+                                "key": "colorize",
+                                "type": 1,
+                                "value": {
+                                  "hex": "01000000",
+                                  "ints": [
+                                    1
+                                  ]
+                                }
+                              },
+                              {
+                                "key": "file",
+                                "type": 8,
+                                "value": "platformres:Safe\\safe_client_bkg.png"
+                              },
+                              {
+                                "key": "drawMode",
+                                "type": 7,
+                                "value": {
+                                  "hex": "01000000",
+                                  "ints": [
+                                    1
+                                  ]
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "key": "children",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "1",
+                        "type": 11,
+                        "value": [
+                          {
+                            "key": "iid",
+                            "type": 8,
+                            "value": "40C0A0B4-33E3-4091-AE36-918F9C09E350"
+                          },
+                          {
+                            "key": "properties",
+                            "type": 11,
+                            "value": [
+                              {
+                                "key": "file",
+                                "type": 8,
+                                "value": "platformres:Safe\\safe_client_bkg_pic.png"
+                              }
+                            ]
+                          },
+                          {
+                            "key": "attachParam",
+                            "type": 11,
+                            "value": [
+                              {
+                                "key": "autoHeight",
+                                "type": 1,
+                                "value": {
+                                  "hex": "01000000",
+                                  "ints": [
+                                    1
+                                  ]
+                                }
+                              },
+                              {
+                                "key": "autoWidth",
+                                "type": 1,
+                                "value": {
+                                  "hex": "01000000",
+                                  "ints": [
+                                    1
+                                  ]
+                                }
+                              },
+                              {
+                                "key": "anchor",
+                                "type": 8,
+                                "value": "RIGHTCENTER"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "RSReConnectTipTitle",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "RSReConnectTipTitle"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "RSReConnectTipTitle"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFRichStatic"
+          },
+          {
+            "key": "comboConfig",
+            "type": 8,
+            "value": "richstatic"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "textFont",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "208308FE-CD22-4420-BF71-80396E326181"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "height",
+                        "type": 15,
+                        "value": {
+                          "hex": "0000000000002240",
+                          "ints": [
+                            0,
+                            1075970048
+                          ]
+                        }
+                      },
+                      {
+                        "key": "weight",
+                        "type": 7,
+                        "value": {
+                          "hex": "58020000",
+                          "ints": [
+                            600
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "RSReConnectTipLinkItem",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "RSReConnectTipLinkItem"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "RSReConnectTipLinkItem"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFRSLinkItem"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "font",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "208308FE-CD22-4420-BF71-80396E326181"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "height",
+                        "type": 15,
+                        "value": {
+                          "hex": "0000000000002240",
+                          "ints": [
+                            0,
+                            1075970048
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "key": "fontLButtonDown",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "208308FE-CD22-4420-BF71-80396E326181"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "height",
+                        "type": 15,
+                        "value": {
+                          "hex": "0000000000002240",
+                          "ints": [
+                            0,
+                            1075970048
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "key": "fontMouseOn",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "208308FE-CD22-4420-BF71-80396E326181"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "height",
+                        "type": 15,
+                        "value": {
+                          "hex": "0000000000002240",
+                          "ints": [
+                            0,
+                            1075970048
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "ReconnectTip_CloseBtn",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "ReconnectTip_CloseBtn"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "ReconnectTip_CloseBtn"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFButton"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "highlightBackground",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "40C0A0B4-33E3-4091-AE36-918F9C09E350"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "file",
+                        "type": 8,
+                        "value": "platformtheme:BubbleTip\\tips_close_mouseover.png"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

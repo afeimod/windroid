@@ -41,6 +41,7 @@ internal class DesktopInputController(
     private val root: DesktopInputRootLayout,
     private val desktop: WebView,
     private val browser: ReferenceBrowserController,
+    private val appWindows: NativeAppWindowController,
     private val trustedDesktop: () -> Boolean
 ) : GamepadController.InputRouter {
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate)
@@ -51,8 +52,10 @@ internal class DesktopInputController(
     private var domPointerX = 0f
     private var domPointerY = 0f
     private var browserTarget = false
+    private var appWindowSession: String? = null
     private data class BrowserKeyId(val keyCode: Int, val deviceId: Int, val scanCode: Int)
     private val browserKeyRoutes = mutableSetOf<BrowserKeyId>()
+    private val appWindowKeyRoutes = mutableMapOf<BrowserKeyId, String>()
     private var viewportWidth = 0f
     private var viewportHeight = 0f
     private var paused = false
@@ -68,6 +71,11 @@ internal class DesktopInputController(
             return true
         }
         override fun insertText(text: String) {
+            if (paused || !trustedDesktop()) return
+            if (appWindowSession != null) {
+                appWindows.commitGlobalText(text)
+                return
+            }
             if (browserTarget && browser.commitGlobalText(text)) return
             emit(JSONObject().put("action", "text").put("text", text))
         }
@@ -117,7 +125,8 @@ internal class DesktopInputController(
         VirtualKeyboardController.setFallbackTarget(
             keyboard,
             showSystemIme = {
-                if (browserTarget) browser.showSystemKeyboard()
+                if (appWindowSession != null) appWindows.showSystemKeyboard()
+                else if (browserTarget) browser.showSystemKeyboard()
                 else {
                     desktop.requestFocus()
                     if (desktop is com.linbox.apps.browser.ExposedWebView) desktop.showSystemKeyboard()
@@ -128,7 +137,8 @@ internal class DesktopInputController(
                 }
             },
             hideSystemIme = {
-                if (browserTarget) browser.hideSystemKeyboard()
+                if (appWindowSession != null) appWindows.hideSystemKeyboard()
+                else if (browserTarget) browser.hideSystemKeyboard()
                 else {
                     if (desktop is com.linbox.apps.browser.ExposedWebView) desktop.hideSystemKeyboard()
                     else {
@@ -145,14 +155,18 @@ internal class DesktopInputController(
     fun focusBrowser() = setTarget(true)
     fun focusDesktop() = setTarget(false)
 
-    private fun setTarget(wantsBrowser: Boolean) {
-        val next = wantsBrowser && browser.isInputAvailable()
-        if (next == browserTarget) return
+    private fun setTarget(wantsBrowser: Boolean, wantsAppSession: String? = null) {
+        val nextAppSession = wantsAppSession?.takeIf { !wantsBrowser && it.isNotBlank() }
+        val next = nextAppSession == null && wantsBrowser && browser.isInputAvailable()
+        if (next == browserTarget && nextAppSession == appWindowSession) return
         GamepadController.releaseAllKeys()
         if (browserTarget && !next) browser.cancelGlobalKeys()
-        if (!next && browserTarget) VirtualKeyboardController.hide()
-        browserTarget = next
+        if (appWindowSession != nextAppSession) appWindows.cancelGlobalKeys()
+        if (browserTarget || appWindowSession != null) VirtualKeyboardController.hide()
         if (!next) VirtualKeyboardController.clearFocusedTarget()
+        browserTarget = next
+        appWindowSession = nextAppSession
+        appWindows.setInputSession(if (paused) null else nextAppSession)
     }
 
     /** Called only by the main-frame, origin-restricted desktop bridge. */
@@ -185,7 +199,8 @@ internal class DesktopInputController(
                 val viewport = message.optJSONObject("viewport")
                 viewport?.optDouble("width")?.takeIf { it.isFinite() && it in 1.0..100000.0 }?.let { viewportWidth = it.toFloat() }
                 viewport?.optDouble("height")?.takeIf { it.isFinite() && it in 1.0..100000.0 }?.let { viewportHeight = it.toFloat() }
-                setTarget(message.optString("target") == "browser")
+                val target = message.optString("target")
+                setTarget(target == "browser", message.optString("appSessionId").takeIf { target == "appWindow" })
                 val cursor = message.optJSONObject("cursor")
                 if (cursor != null && viewportWidth > 0f && viewportHeight > 0f) {
                     val x = cursor.optDouble("x")
@@ -287,14 +302,34 @@ internal class DesktopInputController(
             browser.dispatchGlobalKey(event)
             return
         }
-        if (event.keyCode != KeyEvent.KEYCODE_META_LEFT && event.keyCode != KeyEvent.KEYCODE_META_RIGHT &&
-            event.action == KeyEvent.ACTION_DOWN && browserTarget && browser.dispatchGlobalKey(event)) {
-            browserKeyRoutes.add(keyId)
-            return
+        if (event.action == KeyEvent.ACTION_UP) {
+            val appRoute = appWindowKeyRoutes.remove(keyId)
+            if (appRoute != null) {
+                // A focus change has already released the original app's key.
+                // Its late UP must never become input to the newly selected app.
+                if (appRoute == appWindowSession) appWindows.dispatchGlobalKey(event)
+                return
+            }
+        }
+        val desktopMeta = event.keyCode == KeyEvent.KEYCODE_META_LEFT || event.keyCode == KeyEvent.KEYCODE_META_RIGHT
+        if (!desktopMeta && event.action == KeyEvent.ACTION_DOWN) {
+            val appSession = appWindowSession
+            if (appSession != null) {
+                if (appWindows.dispatchGlobalKey(event)) {
+                    browserKeyRoutes.remove(keyId)
+                    appWindowKeyRoutes[keyId] = appSession
+                }
+                return
+            }
+            if (browserTarget && browser.dispatchGlobalKey(event)) {
+                appWindowKeyRoutes.remove(keyId)
+                browserKeyRoutes.add(keyId)
+                return
+            }
         }
         // Real Chromium key events preserve editing, clipboard and game key semantics.
         // Win is interpreted by XP because Android otherwise treats it as an OS key.
-        if (event.keyCode != KeyEvent.KEYCODE_META_LEFT && event.keyCode != KeyEvent.KEYCODE_META_RIGHT) {
+        if (!desktopMeta) {
             desktop.dispatchKeyEvent(event)
         } else {
             emit(JSONObject().put("action", "key").put("type", if (event.action == KeyEvent.ACTION_DOWN) "down" else "up")
@@ -371,6 +406,7 @@ internal class DesktopInputController(
         VirtualKeyboardController.hide()
         GamepadController.releaseAllKeys()
         browser.cancelGlobalKeys()
+        appWindows.cancelGlobalKeys()
         root.setTrackpadEnabled(false)
         root.cancelInputTouches()
         focusDesktop()
@@ -402,10 +438,16 @@ internal class DesktopInputController(
         VirtualKeyboardController.hide()
         GamepadController.releaseAllKeys()
         browser.cancelGlobalKeys()
+        appWindows.cancelGlobalKeys()
+        appWindows.setInputSession(null)
         root.cancelInputTouches()
         paused = true
     }
-    fun resume() { paused = false; host.bringToFront() }
+    fun resume() {
+        paused = false
+        appWindows.setInputSession(appWindowSession)
+        host.bringToFront()
+    }
     fun destroy() {
         pause()
         if (GamepadController.inputRouter === this) GamepadController.inputRouter = null
@@ -444,6 +486,8 @@ internal data class DesktopTouchPoint(val id: Int, val x: Float, val y: Float)
 /** Split real contacts at DOWN: overlay contacts stay native, page contacts are routed once. */
 internal class DesktopInputRootLayout(context: Context) : FrameLayout(context) {
     var inputHost: InputComposeHost? = null
+    var routeNativeTouches: () -> Boolean = { false }
+    private var nativeTouchStream = false
     var onTrackpadTouches: ((String, List<DesktopTouchPoint>, List<DesktopTouchPoint>) -> Unit)? = null
     private val inputPointers = mutableSetOf<Int>()
     private val canceledPointers = mutableSetOf<Int>()
@@ -470,7 +514,28 @@ internal class DesktopInputRootLayout(context: Context) : FrameLayout(context) {
         trackpadEnabled = enabled
     }
 
+    private fun isDirectNativeTouchTarget(event: MotionEvent): Boolean {
+        if (!event.isFromSource(android.view.InputDevice.SOURCE_TOUCHSCREEN) || event.pointerCount == 0) return false
+        val index = event.actionIndex.coerceIn(0, event.pointerCount - 1)
+        val rootLocation = IntArray(2)
+        getLocationInWindow(rootLocation)
+        val windowX = rootLocation[0] + event.getX(index)
+        val windowY = rootLocation[1] + event.getY(index)
+        for (childIndex in childCount - 1 downTo 0) {
+            val child = getChildAt(childIndex) as? RemoteOverlayHost ?: continue
+            if (child.acceptsDirectTouchAt(windowX, windowY)) return true
+        }
+        return false
+    }
+
     override fun dispatchTouchEvent(event: MotionEvent): Boolean {
+        if (nativeTouchStream || (event.actionMasked == MotionEvent.ACTION_DOWN &&
+                (routeNativeTouches() || isDirectNativeTouchTarget(event)))) {
+            if (event.actionMasked == MotionEvent.ACTION_DOWN) nativeTouchStream = true
+            val handled = super.dispatchTouchEvent(event)
+            if (event.actionMasked == MotionEvent.ACTION_UP || event.actionMasked == MotionEvent.ACTION_CANCEL) nativeTouchStream = false
+            return handled
+        }
         val host = inputHost ?: return super.dispatchTouchEvent(event)
         val action = event.actionMasked
         val isCancel = action == MotionEvent.ACTION_CANCEL
@@ -640,9 +705,6 @@ internal class DesktopInputRootLayout(context: Context) : FrameLayout(context) {
     }
 
     private fun partition(event: MotionEvent, indices: List<Int>, downTime: Long): MotionEvent {
-        val properties = Array(indices.size) { MotionEvent.PointerProperties() }
-        val coords = Array(indices.size) { MotionEvent.PointerCoords() }
-        indices.forEachIndexed { target, source -> event.getPointerProperties(source, properties[target]); event.getPointerCoords(source, coords[target]) }
         val changed = indices.indexOf(event.actionIndex)
         val action = when (event.actionMasked) {
             MotionEvent.ACTION_DOWN, MotionEvent.ACTION_POINTER_DOWN -> if (changed < 0) MotionEvent.ACTION_MOVE else
@@ -651,8 +713,6 @@ internal class DesktopInputRootLayout(context: Context) : FrameLayout(context) {
                 if (indices.size == 1) MotionEvent.ACTION_UP else MotionEvent.ACTION_POINTER_UP or (changed shl MotionEvent.ACTION_POINTER_INDEX_SHIFT)
             else -> event.actionMasked
         }
-        return MotionEvent.obtain(downTime, event.eventTime, action, indices.size, properties, coords,
-            event.metaState, event.buttonState, event.xPrecision, event.yPrecision, event.deviceId,
-            event.edgeFlags, event.source, event.flags)
+        return AppWindowMotionEvents.map(event, indices, downTime, action)
     }
 }

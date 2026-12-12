@@ -1,0 +1,1712 @@
+[
+  {
+    "key": "CameraToolbarOwnerWindow",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "CameraToolbarOwnerWindow"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "CameraToolbarOwnerWindow"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFStandardWin"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "showMinButton",
+                "type": 1,
+                "value": {
+                  "hex": "00000000",
+                  "ints": [
+                    0
+                  ]
+                }
+              },
+              {
+                "key": "showMaxButton",
+                "type": 1,
+                "value": {
+                  "hex": "00000000",
+                  "ints": [
+                    0
+                  ]
+                }
+              },
+              {
+                "key": "showCloseButton",
+                "type": 1,
+                "value": {
+                  "hex": "00000000",
+                  "ints": [
+                    0
+                  ]
+                }
+              },
+              {
+                "key": "windowBkg",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "40C0A0B4-33E3-4091-AE36-918F9C09E350"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "drawMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "02000000",
+                          "ints": [
+                            2
+                          ]
+                        }
+                      },
+                      {
+                        "key": "file",
+                        "type": 8,
+                        "value": "platformres:Camera\\\\ToolbarBkg.bmp"
+                      },
+                      {
+                        "key": "trans",
+                        "type": 1,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "coordMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "00000000",
+                          "ints": [
+                            0
+                          ]
+                        }
+                      },
+                      {
+                        "key": "internalMargins",
+                        "type": 9,
+                        "value": {
+                          "hex": "0000000000002440000000000000244000000000000026400000000000002640",
+                          "ints": [
+                            0,
+                            1076101120,
+                            0,
+                            1076101120,
+                            0,
+                            1076232192,
+                            0,
+                            1076232192
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "DynaTipDlg",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "DynaTipDlg"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "DynaTipDlg"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFStandardWin"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "showMinButton",
+                "type": 1,
+                "value": {
+                  "hex": "00000000",
+                  "ints": [
+                    0
+                  ]
+                }
+              },
+              {
+                "key": "showMaxButton",
+                "type": 1,
+                "value": {
+                  "hex": "00000000",
+                  "ints": [
+                    0
+                  ]
+                }
+              },
+              {
+                "key": "showCloseButton",
+                "type": 1,
+                "value": {
+                  "hex": "00000000",
+                  "ints": [
+                    0
+                  ]
+                }
+              },
+              {
+                "key": "windowBkg",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "40C0A0B4-33E3-4091-AE36-918F9C09E350"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "drawMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "02000000",
+                          "ints": [
+                            2
+                          ]
+                        }
+                      },
+                      {
+                        "key": "file",
+                        "type": 8,
+                        "value": "platformres:Camera\\\\DynaCapture\\\\TipDlgBk.bmp"
+                      },
+                      {
+                        "key": "trans",
+                        "type": 1,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "coordMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "00000000",
+                          "ints": [
+                            0
+                          ]
+                        }
+                      },
+                      {
+                        "key": "internalMargins",
+                        "type": 9,
+                        "value": {
+                          "hex": "0000000000002440000000000000244000000000000026400000000000002640",
+                          "ints": [
+                            0,
+                            1076101120,
+                            0,
+                            1076101120,
+                            0,
+                            1076232192,
+                            0,
+                            1076232192
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "CameraToolbarButton",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "CameraToolbarButton"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "CameraToolbarButton"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFButton"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "autoWidth",
+                "type": 1,
+                "value": {
+                  "hex": "01000000",
+                  "ints": [
+                    1
+                  ]
+                }
+              },
+              {
+                "key": "autoHeight",
+                "type": 1,
+                "value": {
+                  "hex": "01000000",
+                  "ints": [
+                    1
+                  ]
+                }
+              },
+              {
+                "key": "margin",
+                "type": 9,
+                "value": {
+                  "hex": "02000000010000000200000000000000",
+                  "ints": [
+                    2,
+                    1,
+                    2,
+                    0
+                  ]
+                }
+              },
+              {
+                "key": "border",
+                "type": 9,
+                "value": {
+                  "hex": "00000000000000000000000000000000",
+                  "ints": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              },
+              {
+                "key": "sinkage",
+                "type": 9,
+                "value": {
+                  "hex": "0000000000000000",
+                  "ints": [
+                    0,
+                    0
+                  ]
+                }
+              },
+              {
+                "key": "colorizeBackground",
+                "type": 1,
+                "value": {
+                  "hex": "00000000",
+                  "ints": [
+                    0
+                  ]
+                }
+              },
+              {
+                "key": "highlightBackground",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "40C0A0B4-33E3-4091-AE36-918F9C09E350"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "trans",
+                        "type": 1,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "file",
+                        "type": 8,
+                        "value": "platformtheme:Button\\\\CameraToolbar_BtnHover.bmp"
+                      },
+                      {
+                        "key": "coordMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "00000000",
+                          "ints": [
+                            0
+                          ]
+                        }
+                      },
+                      {
+                        "key": "drawMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "internalMargins",
+                        "type": 9,
+                        "value": {
+                          "hex": "0000000000000840000000000000084000000000000032400000000000003240",
+                          "ints": [
+                            0,
+                            1074266112,
+                            0,
+                            1074266112,
+                            0,
+                            1077018624,
+                            0,
+                            1077018624
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "key": "pushedBackground",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "40C0A0B4-33E3-4091-AE36-918F9C09E350"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "trans",
+                        "type": 1,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "file",
+                        "type": 8,
+                        "value": "platformtheme:Button\\\\CameraToolbar_BtnDown.bmp"
+                      },
+                      {
+                        "key": "coordMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "00000000",
+                          "ints": [
+                            0
+                          ]
+                        }
+                      },
+                      {
+                        "key": "drawMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "internalMargins",
+                        "type": 9,
+                        "value": {
+                          "hex": "0000000000000840000000000000084000000000000032400000000000003240",
+                          "ints": [
+                            0,
+                            1074266112,
+                            0,
+                            1074266112,
+                            0,
+                            1077018624,
+                            0,
+                            1077018624
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "CameraToolbarButtonHover",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "CameraToolbarButtonHover"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "CameraToolbarButtonHover"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFButton"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "autoWidth",
+                "type": 1,
+                "value": {
+                  "hex": "01000000",
+                  "ints": [
+                    1
+                  ]
+                }
+              },
+              {
+                "key": "autoHeight",
+                "type": 1,
+                "value": {
+                  "hex": "01000000",
+                  "ints": [
+                    1
+                  ]
+                }
+              },
+              {
+                "key": "margin",
+                "type": 9,
+                "value": {
+                  "hex": "02000000010000000200000000000000",
+                  "ints": [
+                    2,
+                    1,
+                    2,
+                    0
+                  ]
+                }
+              },
+              {
+                "key": "border",
+                "type": 9,
+                "value": {
+                  "hex": "00000000000000000000000000000000",
+                  "ints": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              },
+              {
+                "key": "sinkage",
+                "type": 9,
+                "value": {
+                  "hex": "0000000000000000",
+                  "ints": [
+                    0,
+                    0
+                  ]
+                }
+              },
+              {
+                "key": "colorizeBackground",
+                "type": 1,
+                "value": {
+                  "hex": "00000000",
+                  "ints": [
+                    0
+                  ]
+                }
+              },
+              {
+                "key": "highlightBackground",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "40C0A0B4-33E3-4091-AE36-918F9C09E350"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "trans",
+                        "type": 1,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "file",
+                        "type": 8,
+                        "value": "platformtheme:Button\\\\CameraToolbar_BtnHover.bmp"
+                      },
+                      {
+                        "key": "coordMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "00000000",
+                          "ints": [
+                            0
+                          ]
+                        }
+                      },
+                      {
+                        "key": "drawMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "internalMargins",
+                        "type": 9,
+                        "value": {
+                          "hex": "0000000000000840000000000000084000000000000032400000000000003240",
+                          "ints": [
+                            0,
+                            1074266112,
+                            0,
+                            1074266112,
+                            0,
+                            1077018624,
+                            0,
+                            1077018624
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "key": "pushedBackground",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "40C0A0B4-33E3-4091-AE36-918F9C09E350"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "trans",
+                        "type": 1,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "file",
+                        "type": 8,
+                        "value": "platformtheme:Button\\\\CameraToolbar_BtnDown.bmp"
+                      },
+                      {
+                        "key": "coordMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "00000000",
+                          "ints": [
+                            0
+                          ]
+                        }
+                      },
+                      {
+                        "key": "drawMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "internalMargins",
+                        "type": 9,
+                        "value": {
+                          "hex": "0000000000000840000000000000084000000000000032400000000000003240",
+                          "ints": [
+                            0,
+                            1074266112,
+                            0,
+                            1074266112,
+                            0,
+                            1077018624,
+                            0,
+                            1077018624
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "CameraPaintPalletteButton",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "CameraPaintPalletteButton"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "CameraPaintPalletteButton"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFButton"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "margin",
+                "type": 9,
+                "value": {
+                  "hex": "01000000010000000100000001000000",
+                  "ints": [
+                    1,
+                    1,
+                    1,
+                    1
+                  ]
+                }
+              },
+              {
+                "key": "size",
+                "type": 9,
+                "value": {
+                  "hex": "0d0000000d000000",
+                  "ints": [
+                    13,
+                    13
+                  ]
+                }
+              },
+              {
+                "key": "padding",
+                "type": 9,
+                "value": {
+                  "hex": "01000000010000000100000001000000",
+                  "ints": [
+                    1,
+                    1,
+                    1,
+                    1
+                  ]
+                }
+              },
+              {
+                "key": "style",
+                "type": 7,
+                "value": {
+                  "hex": "00000000",
+                  "ints": [
+                    0
+                  ]
+                }
+              },
+              {
+                "key": "colorizeBackground",
+                "type": 1,
+                "value": {
+                  "hex": "00000000",
+                  "ints": [
+                    0
+                  ]
+                }
+              },
+              {
+                "key": "paddingDraw",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "E80B5869-91D5-40e0-A777-E0DC242B8306"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "shape",
+                        "type": 7,
+                        "value": {
+                          "hex": "00000000",
+                          "ints": [
+                            0
+                          ]
+                        }
+                      },
+                      {
+                        "key": "clrBorder",
+                        "type": 6,
+                        "value": {
+                          "hex": "915b33ff",
+                          "ints": [
+                            -13411439
+                          ]
+                        }
+                      },
+                      {
+                        "key": "borderWidth",
+                        "type": 7,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "CameraPaintPalletteButtonHover",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "CameraPaintPalletteButtonHover"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "CameraPaintPalletteButtonHover"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFButton"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "margin",
+                "type": 9,
+                "value": {
+                  "hex": "00000000000000000000000000000000",
+                  "ints": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              },
+              {
+                "key": "size",
+                "type": 9,
+                "value": {
+                  "hex": "0f0000000f000000",
+                  "ints": [
+                    15,
+                    15
+                  ]
+                }
+              },
+              {
+                "key": "padding",
+                "type": 9,
+                "value": {
+                  "hex": "02000000020000000200000002000000",
+                  "ints": [
+                    2,
+                    2,
+                    2,
+                    2
+                  ]
+                }
+              },
+              {
+                "key": "style",
+                "type": 7,
+                "value": {
+                  "hex": "00000000",
+                  "ints": [
+                    0
+                  ]
+                }
+              },
+              {
+                "key": "colorizeBackground",
+                "type": 1,
+                "value": {
+                  "hex": "00000000",
+                  "ints": [
+                    0
+                  ]
+                }
+              },
+              {
+                "key": "paddingDraw",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "E80B5869-91D5-40e0-A777-E0DC242B8306"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "shape",
+                        "type": 7,
+                        "value": {
+                          "hex": "00000000",
+                          "ints": [
+                            0
+                          ]
+                        }
+                      },
+                      {
+                        "key": "clrBorder",
+                        "type": 6,
+                        "value": {
+                          "hex": "915b33ff",
+                          "ints": [
+                            -13411439
+                          ]
+                        }
+                      },
+                      {
+                        "key": "borderWidth",
+                        "type": 7,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "fill",
+                        "type": 11,
+                        "value": [
+                          {
+                            "key": "iid",
+                            "type": 8,
+                            "value": "E80B5869-91D5-40e0-A777-E0DC242B8306"
+                          },
+                          {
+                            "key": "properties",
+                            "type": 11,
+                            "value": [
+                              {
+                                "key": "shape",
+                                "type": 7,
+                                "value": {
+                                  "hex": "00000000",
+                                  "ints": [
+                                    0
+                                  ]
+                                }
+                              },
+                              {
+                                "key": "clrBorder",
+                                "type": 6,
+                                "value": {
+                                  "hex": "ffffffff",
+                                  "ints": [
+                                    -1
+                                  ]
+                                }
+                              },
+                              {
+                                "key": "borderWidth",
+                                "type": 7,
+                                "value": {
+                                  "hex": "01000000",
+                                  "ints": [
+                                    1
+                                  ]
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "CameraToolbar",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "CameraToolbar"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "CameraToolbar"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFToolbar"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "scrollable",
+                "type": 1,
+                "value": {
+                  "hex": "01000000",
+                  "ints": [
+                    1
+                  ]
+                }
+              },
+              {
+                "key": "padding",
+                "type": 9,
+                "value": {
+                  "hex": "00000000000000000000000000000000",
+                  "ints": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "CameraToolbarLineWidthButton",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "CameraToolbarLineWidthButton"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "CameraToolbarLineWidthButton"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFButton"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "border",
+                "type": 9,
+                "value": {
+                  "hex": "00000000000000000000000000000000",
+                  "ints": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              },
+              {
+                "key": "sinkage",
+                "type": 9,
+                "value": {
+                  "hex": "0000000000000000",
+                  "ints": [
+                    0,
+                    0
+                  ]
+                }
+              },
+              {
+                "key": "colorizeBackground",
+                "type": 1,
+                "value": {
+                  "hex": "00000000",
+                  "ints": [
+                    0
+                  ]
+                }
+              },
+              {
+                "key": "highlightBackground",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "40C0A0B4-33E3-4091-AE36-918F9C09E350"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "trans",
+                        "type": 1,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "file",
+                        "type": 8,
+                        "value": "platformtheme:Button\\\\CameraToolbar_BtnHover.bmp"
+                      },
+                      {
+                        "key": "coordMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "00000000",
+                          "ints": [
+                            0
+                          ]
+                        }
+                      },
+                      {
+                        "key": "drawMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "internalMargins",
+                        "type": 9,
+                        "value": {
+                          "hex": "0000000000000840000000000000084000000000000032400000000000003240",
+                          "ints": [
+                            0,
+                            1074266112,
+                            0,
+                            1074266112,
+                            0,
+                            1077018624,
+                            0,
+                            1077018624
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "key": "pushedBackground",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "40C0A0B4-33E3-4091-AE36-918F9C09E350"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "trans",
+                        "type": 1,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "file",
+                        "type": 8,
+                        "value": "platformtheme:Button\\\\CameraToolbar_BtnDown.bmp"
+                      },
+                      {
+                        "key": "coordMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "00000000",
+                          "ints": [
+                            0
+                          ]
+                        }
+                      },
+                      {
+                        "key": "drawMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "internalMargins",
+                        "type": 9,
+                        "value": {
+                          "hex": "0000000000000840000000000000084000000000000032400000000000003240",
+                          "ints": [
+                            0,
+                            1074266112,
+                            0,
+                            1074266112,
+                            0,
+                            1077018624,
+                            0,
+                            1077018624
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "key": "normalBackground",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "40C0A0B4-33E3-4091-AE36-918F9C09E350"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "trans",
+                        "type": 1,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "file",
+                        "type": 8,
+                        "value": "platformtheme:Button\\\\CameraToolbar_BtnNormal.bmp"
+                      },
+                      {
+                        "key": "coordMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "00000000",
+                          "ints": [
+                            0
+                          ]
+                        }
+                      },
+                      {
+                        "key": "drawMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "internalMargins",
+                        "type": 9,
+                        "value": {
+                          "hex": "0000000000000840000000000000084000000000000032400000000000003240",
+                          "ints": [
+                            0,
+                            1074266112,
+                            0,
+                            1074266112,
+                            0,
+                            1077018624,
+                            0,
+                            1077018624
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "CameraToolbarLineWidthButtonHover",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "CameraToolbarLineWidthButtonHover"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "CameraToolbarLineWidthButtonHover"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFButton"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "border",
+                "type": 9,
+                "value": {
+                  "hex": "00000000000000000000000000000000",
+                  "ints": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              },
+              {
+                "key": "sinkage",
+                "type": 9,
+                "value": {
+                  "hex": "0000000000000000",
+                  "ints": [
+                    0,
+                    0
+                  ]
+                }
+              },
+              {
+                "key": "colorizeBackground",
+                "type": 1,
+                "value": {
+                  "hex": "00000000",
+                  "ints": [
+                    0
+                  ]
+                }
+              },
+              {
+                "key": "highlightBackground",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "40C0A0B4-33E3-4091-AE36-918F9C09E350"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "trans",
+                        "type": 1,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "file",
+                        "type": 8,
+                        "value": "platformtheme:Button\\\\CameraToolbar_BtnDown.bmp"
+                      },
+                      {
+                        "key": "coordMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "00000000",
+                          "ints": [
+                            0
+                          ]
+                        }
+                      },
+                      {
+                        "key": "drawMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "internalMargins",
+                        "type": 9,
+                        "value": {
+                          "hex": "0000000000000840000000000000084000000000000032400000000000003240",
+                          "ints": [
+                            0,
+                            1074266112,
+                            0,
+                            1074266112,
+                            0,
+                            1077018624,
+                            0,
+                            1077018624
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "key": "pushedBackground",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "40C0A0B4-33E3-4091-AE36-918F9C09E350"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "trans",
+                        "type": 1,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "file",
+                        "type": 8,
+                        "value": "platformtheme:Button\\\\CameraToolbar_BtnDown.bmp"
+                      },
+                      {
+                        "key": "coordMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "00000000",
+                          "ints": [
+                            0
+                          ]
+                        }
+                      },
+                      {
+                        "key": "drawMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "internalMargins",
+                        "type": 9,
+                        "value": {
+                          "hex": "0000000000000840000000000000084000000000000032400000000000003240",
+                          "ints": [
+                            0,
+                            1074266112,
+                            0,
+                            1074266112,
+                            0,
+                            1077018624,
+                            0,
+                            1077018624
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "key": "normalBackground",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "40C0A0B4-33E3-4091-AE36-918F9C09E350"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "trans",
+                        "type": 1,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "file",
+                        "type": 8,
+                        "value": "platformtheme:Button\\\\CameraToolbar_BtnDown.bmp"
+                      },
+                      {
+                        "key": "coordMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "00000000",
+                          "ints": [
+                            0
+                          ]
+                        }
+                      },
+                      {
+                        "key": "drawMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "internalMargins",
+                        "type": 9,
+                        "value": {
+                          "hex": "0000000000000840000000000000084000000000000032400000000000003240",
+                          "ints": [
+                            0,
+                            1074266112,
+                            0,
+                            1074266112,
+                            0,
+                            1077018624,
+                            0,
+                            1077018624
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -120,7 +120,7 @@
 .app-mine-counter{min-width:47px;height:31px;padding:0 2px;background:#160000;color:#f5251b;border:1px inset #eee;font:29px/29px "Courier New",monospace;text-align:right;letter-spacing:-1px;text-shadow:0 0 2px #f00}
 .xp-app .app-mine-face{display:flex;align-items:center;justify-content:center;width:34px;height:34px;min-height:34px;padding:1px;border:2px outset #eee;border-radius:0;background:#c0c0c0;box-shadow:none!important;font:23px/26px Arial,sans-serif}
 .xp-app .app-mine-face:active{border-style:inset;background:#c0c0c0}
-.app-mine-grid{display:grid;flex:1 1 0;align-content:start;justify-content:start;width:100%;min-width:0;min-height:0;gap:0;border:3px inset #eee;background:#c0c0c0;overflow:auto;scrollbar-gutter:stable;touch-action:manipulation}
+.app-mine-grid{display:grid;flex:1 1 0;align-content:start;justify-content:start;width:100%;min-width:0;min-height:0;gap:0;border:3px inset #eee;background:#c0c0c0;overflow:auto;touch-action:manipulation}
 .xp-window-body .app-minesweeper .app-mine-grid{scrollbar-width:thin;scrollbar-color:#888 #c0c0c0}
 .xp-window-body .app-minesweeper .app-mine-grid::-webkit-scrollbar{width:12px;height:12px}
 .xp-window-body .app-minesweeper .app-mine-grid::-webkit-scrollbar-track{background:#c0c0c0}

@@ -1,0 +1,99 @@
+/* Explicitly prevent QQ textures being repeated over desktop settings and chat panes. */
+.qq09-settings,.qq09-add-form,.qq09-move-form,.qq09-find,.qq09-profile-body,.qq09-history,.qq09-local-tools,.qq09-local-compose,.qq09-call,.qq09-schedule-note,.qq09-schedule-toggle,.qq09-gift-picker,.qq09-auth,.qq09-auth *{background-image:none!important}
+.qq09-settings,.qq09-add-form,.qq09-move-form,.qq09-find,.qq09-profile-body,.qq09-history,.qq09-local-tools,.qq09-local-compose,.qq09-call,.qq09-schedule-note,.qq09-schedule-toggle,.qq09-gift-picker{background-color:#eaf2f7!important}
+.qq09-auth{background:#e5f2f8!important}
+.qq09-chat,.qq09-messages{background-image:none!important}.qq09-chat{background-color:#edf5f9!important}.qq09-messages{background-color:#fff!important}
+.qq09-friend-area,.qq09-list{background:#fff!important;background-image:none!important}
+.qq09-frame{background:#eaf3f8!important;background-image:none!important}
+.qq09-login-window .xp-window-body{flex:1;min-height:0;position:relative;overflow:hidden;padding:0!important}
+.qq09-login-window{height:400px!important}
+.qq09-login-window .xp-titlebar{height:28px;min-height:28px;background:linear-gradient(#48bff1,#1594ce)!important;border-radius:5px 5px 0 0}
+.qq09-login-window .xp-window-body>.qq09-auth{height:100%;min-height:0}
+/* Login window follows the 2009 layout: 334x64 banner, compact paired fields and options. */
+.qq09-auth{position:relative;width:100%;height:100%;min-height:0;overflow:hidden;padding:0;font:12px Tahoma,'Microsoft YaHei',sans-serif;color:#263d50}
+.qq09-auth-banner{position:absolute;left:50%;top:4px;transform:translateX(-50%);width:min(100% - 12px,334px);height:64px;overflow:hidden;background:#149fd5}
+.qq09-auth-banner-art{position:absolute;inset:0;width:100%;height:100%;object-fit:fill}
+.qq09-auth-brand-icon,.qq09-auth-brand-text{display:none!important}
+.qq09-auth-form{position:absolute;left:0;right:0;top:73px;bottom:0;display:block;margin:0;padding:0 14px}
+.qq09-auth-account-row{position:absolute;left:14px;right:12px;top:3px;height:28px;display:flex;align-items:center;gap:3px}
+.qq09-auth-password-row{position:absolute;left:14px;right:20px;top:44px;height:28px;display:flex;align-items:center;gap:3px}
+.qq09-auth-label{width:39px;flex:none;font-weight:normal;color:#364c5e}
+.qq09-auth-account-row>.qq09-auth-input{height:26px;min-width:0;flex:1;border:1px solid #8cb5ca;border-radius:2px;background:#fff;padding:3px 5px;font-size:12px}
+.qq09-auth-account-picker{position:static;flex:none;width:19px;height:25px;border:1px solid #a7c4d2;background:#eff8fc;opacity:1}
+.qq09-auth-link{border:0;padding:0 2px;background:transparent;color:#1876ad;text-decoration:none;white-space:nowrap;font:10px Tahoma,'Microsoft YaHei',sans-serif}
+.qq09-auth-link:hover{text-decoration:underline;color:#e46a24}
+.qq09-auth-account-row>.qq09-auth-link{position:static;width:68px;flex:none;text-align:center}
+.qq09-auth-pwdborder{height:26px;flex:1;min-width:0;display:flex;align-items:center;border:1px solid #8cb5ca;background:#fff}
+.qq09-auth-keyboard{width:22px;height:23px;flex:none;padding:3px;border:0;background:transparent}
+.qq09-auth-keyboard img{width:17px;height:17px;object-fit:contain}
+.qq09-auth-pwdborder .qq09-auth-input{height:22px;flex:1;min-width:0;border:0;outline:0;padding:2px 4px;background:transparent}
+.qq09-auth-forget{position:absolute;right:19px;top:71px}
+.qq09-auth-confirm-row{position:absolute;left:14px;right:19px;top:72px;height:27px;display:flex;align-items:center;gap:3px}
+.qq09-auth-confirm-row[hidden]{display:none}
+.qq09-auth-confirm-row .qq09-auth-input{height:25px;flex:1;min-width:0;border:1px solid #a2bfce;background:white;padding:3px 5px}
+.qq09-auth-status-row{position:absolute;left:16px;right:11px;top:79px;height:25px;display:flex;align-items:center;gap:2px}
+.qq09-auth-status-select{width:57px;height:22px;border:0;background:transparent;color:#344d5f;font:10px Tahoma,'Microsoft YaHei',sans-serif}
+.qq09-remember{display:flex;align-items:center;gap:2px;white-space:nowrap;font-size:9px;color:#435968}
+.qq09-remember input{width:13px;height:13px;margin:0}
+.qq09-auto-login{margin-left:1px}
+.qq09-auth-footer{position:absolute;left:16px;right:16px;top:116px;height:30px;display:flex;align-items:center;justify-content:space-between}
+.qq09-auth-setting{height:28px;min-width:76px;display:flex;align-items:center;justify-content:center;gap:4px;border:1px solid #8bb2c7;border-radius:3px;background:url('assets/qq2009/login/MiniLoginPanel_BtnBkg.bmp') center/100% 100% no-repeat;color:#28495d;font-size:11px}
+.qq09-auth-setting img{width:18px;height:18px;object-fit:contain}
+.qq09-auth-submit{height:30px;width:69px;flex:none;border:0;background:url('assets/qq2009/login/LoginPanel_LoginButton_background_background.bmp') center/100% 100% no-repeat;color:#174b68;font-size:11px;font-weight:bold;text-shadow:0 1px #fff}
+.qq09-auth-submit:disabled{opacity:.6}
+.qq09-auth-info{position:absolute;left:10px;right:8px;bottom:1px;height:31px;display:flex;align-items:center;gap:5px;border-top:1px solid #b4d0df;color:#526b7b;font-size:8px;pointer-events:none}
+.qq09-auth-info img{width:23px;height:23px;flex:none;object-fit:contain}
+.qq09-auth-info p{margin:0;line-height:1.1}
+.qq09-auth-local{position:absolute;right:7px;bottom:0;color:#546d79;font-size:8px}
+.qq09-auth-confirm-row:not([hidden])~.qq09-auth-forget{top:100px}
+.qq09-auth-confirm-row:not([hidden])~.qq09-auth-status-row{top:108px}
+.qq09-auth-confirm-row:not([hidden])~.qq09-auth-footer{top:140px}
+.qq09-auth-confirm-row:not([hidden])~.qq09-auth-info{height:25px}
+.qq09-auth-status-message{position:absolute;pointer-events:none;z-index:2;left:49px;right:10px;bottom:37px;min-height:12px;margin:0;color:#b54132;font-size:9px}
+.qq09-profile,.qq09-add-form,.qq09-settings,.qq09-find,.qq09-local-picker{background-color:#eaf2f7!important;background-image:none!important}
+.qq09-settings{height:100%;overflow:auto;padding:12px;color:#263f51}
+.qq09-settings h2,.qq09-settings h3{margin:3px 0 10px;color:#234c65}
+.qq09-settings p{margin:7px 0;line-height:1.4}
+.qq09-schedule-toggle{display:flex;align-items:center;gap:7px;padding:6px 0}
+.qq09-schedule-label{display:block;margin:6px 0}
+.qq09-settings select{height:28px;min-width:120px;border:1px solid #94b9c9;background:#fff;padding:3px}
+.qq09-toolbar-flyout{position:absolute;bottom:28px;left:4px;z-index:60;min-width:180px;max-height:240px;overflow:auto;border:1px solid #77a9c1;background:#f7fbfd;box-shadow:1px 2px 5px #536e7a66}
+.qq09-toolbar-flyout button{width:100%;height:27px;border:0;background:transparent;text-align:left;padding:3px 7px;color:#24485e}.qq09-toolbar-flyout button:hover{background:#cce9f5}
+.qq09-history{height:100%;display:flex;flex-direction:column;gap:4px;padding:5px;background:#f8fbfd}.qq09-history-toolbar{height:27px;display:flex;gap:4px;flex:none}.qq09-history-list{flex:1;min-height:0;overflow:auto;background:white;border:1px solid #a8c3d1}.qq09-history-item{padding:6px;border-bottom:1px solid #e0eaf0}.qq09-history-item small{color:#69808f}.qq09-history-item p{margin:3px 0}.qq09-message-image{display:block;max-width:180px;max-height:160px;object-fit:contain;margin-top:4px}.qq09-message-attachment{display:inline-block;margin:4px;color:#176b9a;text-decoration:underline}.qq09-face-inline{width:24px;height:24px;object-fit:contain;vertical-align:middle}.qq09-local-picker{height:100%;display:flex;flex-direction:column;gap:5px;padding:6px}.qq09-local-picker-list{flex:1;min-height:0;overflow:auto;background:white;border:1px solid #9cbac9}.qq09-local-file{width:100%;height:36px;display:flex;align-items:center;gap:6px;border:0;border-bottom:1px solid #e6edf1;background:white;text-align:left;padding:3px}.qq09-local-file img{width:26px;height:26px;object-fit:contain}.qq09-gift-picker{padding:10px;background:#f3f8fa;display:flex;flex-wrap:wrap;gap:6px}.qq09-gift-choice{width:72px;height:55px;border:1px solid #a8cbd9;background:#fff;color:#36586a}.qq09-call{height:100%;padding:15px;text-align:center;background:#edf5f8}.qq09-call-avatar{width:64px;height:64px;object-fit:cover}.qq09-call-state{margin:15px}.qq09-local-tools{display:flex;flex-direction:column;gap:4px;padding:7px;background:#eef6fa}.qq09-local-tool{min-height:43px;display:flex;flex-direction:column;gap:3px;text-align:left;border:1px solid #c4dce7;background:#fff;padding:5px 8px;color:#2c5066}.qq09-local-tool small{font-size:10px;color:#6b8290}.qq09-setting-row{display:flex;align-items:center;gap:8px;margin:8px 0}.qq09-setting-row span{width:52px}.qq09-color{width:42px;height:28px}.qq09-shake{animation:qq09-shake .12s linear 3}@keyframes qq09-shake{0%{transform:translateX(0)}25%{transform:translateX(-8px)}75%{transform:translateX(8px)}100%{transform:translateX(0)}}
+
+/* Final screenshot-sized LoginPanel. Source banner is 334x64 and scales proportionally to 470x90. */
+.qq09-login-window{width:482px!important;height:428px!important;min-width:482px!important;min-height:428px!important}
+.qq09-login-window .xp-titlebar{height:40px!important;min-height:40px!important;padding-left:5px!important;font-size:15px!important}
+.qq09-login-window .xp-titlebar>img{width:16px!important;height:16px!important}
+.qq09-login-window .xp-window-body{height:388px!important;min-height:388px!important;flex:0 0 388px!important}
+.qq09-auth{width:100%;height:388px!important;min-height:388px!important;overflow:hidden;background:#e4f2f9!important;background-image:none!important;font-size:13px!important}
+.qq09-auth-banner{top:0!important;left:50%!important;width:470px!important;height:90px!important;max-width:calc(100% - 10px)!important;transform:translateX(-50%)!important;background:#129fd5!important}
+.qq09-auth-banner-art{width:100%!important;height:90px!important;object-fit:fill!important}
+.qq09-auth-form{top:101px!important;left:0!important;right:0!important;bottom:0!important;padding:0!important}
+.qq09-auth-account-row{top:12px!important;left:28px!important;right:8px!important;height:36px!important;gap:3px!important}
+.qq09-auth-account-row .qq09-auth-label{width:49px!important;font-size:13px!important}
+.qq09-auth-account-row>.qq09-auth-input{width:260px!important;max-width:260px!important;height:34px!important;flex:0 1 260px!important;padding:4px 8px!important;border:1px solid #91b8cc!important;border-radius:2px!important;font-size:15px!important;background:#fff!important}
+.qq09-auth-account-picker{width:50px!important;height:36px!important;flex:0 0 50px!important;position:static!important;border:1px solid #9fb9c6!important;background:linear-gradient(#fff,#dcebf2)!important}
+.qq09-auth-account-row>.qq09-auth-link{width:67px!important;flex:0 0 67px!important;font-size:12px!important}
+.qq09-auth-password-row{top:62px!important;left:28px!important;right:32px!important;height:37px!important;gap:3px!important}
+.qq09-auth-password-row .qq09-auth-label{width:49px!important;font-size:13px!important}
+.qq09-auth-pwdborder{height:34px!important;max-width:260px!important;flex:0 0 260px!important;border:1px solid #91b8cc!important}
+.qq09-auth-keyboard{width:25px!important;height:28px!important}
+.qq09-auth-pwdborder .qq09-auth-input{height:30px!important;font-size:15px!important}
+.qq09-auth-forget{right:24px!important;top:108px!important;font-size:12px!important}
+.qq09-auth-status-row{top:124px!important;left:30px!important;right:25px!important;height:31px!important;gap:4px!important}
+.qq09-auth-status-row>.qq09-auth-label{width:43px!important;font-size:13px!important}
+.qq09-auth-status-select{width:107px!important;height:29px!important;font-size:13px!important;border:1px solid #a1bdca!important;background:#fff!important}
+.qq09-remember{font-size:11px!important;gap:3px!important}.qq09-remember input{width:19px!important;height:19px!important}
+.qq09-auth-footer{top:170px!important;left:32px!important;right:19px!important;height:37px!important}
+.qq09-auth-setting{width:116px!important;height:35px!important;font-size:13px!important}
+.qq09-auth-submit{width:78px!important;height:30px!important;font-size:13px!important;background:url('assets/qq2009/login/LoginPanel_LoginButton_background_background.bmp') center/100% 100% no-repeat!important}
+.qq09-auth-info{left:14px!important;right:15px!important;bottom:3px!important;height:54px!important;display:flex!important;align-items:center!important;gap:6px!important;padding-top:4px!important;border-top:1px solid #b9d1df!important;font-size:10px!important;color:#506c7c!important}
+.qq09-auth-info img{width:30px!important;height:30px!important;object-fit:contain!important}
+.qq09-auth-info p{font-size:10px!important;line-height:1.25!important}
+.qq09-auth-status-message{left:50px!important;right:16px!important;bottom:53px!important;font-size:10px!important}
+.qq09-auth-confirm-row:not([hidden]){top:101px!important;left:28px!important;right:32px!important;height:31px!important}
+.qq09-auth-confirm-row~.qq09-auth-forget{top:132px!important}
+.qq09-auth-confirm-row~.qq09-auth-status-row{top:151px!important}
+.qq09-auth-confirm-row~.qq09-auth-footer{top:192px!important}
+.qq09-auth-confirm-row~.qq09-auth-info{height:48px!important}

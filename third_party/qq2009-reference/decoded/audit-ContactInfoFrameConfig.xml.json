@@ -1,0 +1,3423 @@
+[
+  {
+    "key": "ContactInfoFrame_StaticEdit",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "ContactInfoFrame_StaticEdit"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "ContactInfoFrame_StaticEdit"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFEdit"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "font",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "208308FE-CD22-4420-BF71-80396E326181"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "height",
+                        "type": 15,
+                        "value": {
+                          "hex": "0000000000002240",
+                          "ints": [
+                            0,
+                            1075970048
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "key": "staticBkColor",
+                "type": 6,
+                "value": {
+                  "hex": "ffffffff",
+                  "ints": [
+                    -1
+                  ]
+                }
+              },
+              {
+                "key": "readOnly",
+                "type": 1,
+                "value": {
+                  "hex": "01000000",
+                  "ints": [
+                    1
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "ContactInfoFrame_FieldEdit",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "ContactInfoFrame_FieldEdit"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "ContactInfoFrame_FieldEdit"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFEdit"
+          },
+          {
+            "key": "comboConfig",
+            "type": 8,
+            "value": "edit"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "staticBkColor",
+                "type": 6,
+                "value": {
+                  "hex": "f0f0f0ff",
+                  "ints": [
+                    -986896
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "ContactInfoFrame_checkbutton",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "ContactInfoFrame_checkbutton"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "ContactInfoFrame_checkbutton"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFCheckButton"
+          },
+          {
+            "key": "comboConfig",
+            "type": 8,
+            "value": "checkbutton"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "clrText",
+                "type": 6,
+                "value": {
+                  "hex": "000000ff",
+                  "ints": [
+                    -16777216
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "ContactInfoFrame_ShrinkButton",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "ContactInfoFrame_ShrinkButton"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "ContactInfoFrame_ShrinkButton"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFButton"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "highlightColor",
+                "type": 6,
+                "value": {
+                  "hex": "301c00ff",
+                  "ints": [
+                    -16770000
+                  ]
+                }
+              },
+              {
+                "key": "normalColor",
+                "type": 6,
+                "value": {
+                  "hex": "301c00ff",
+                  "ints": [
+                    -16770000
+                  ]
+                }
+              },
+              {
+                "key": "pushedColor",
+                "type": 6,
+                "value": {
+                  "hex": "301c00ff",
+                  "ints": [
+                    -16770000
+                  ]
+                }
+              },
+              {
+                "key": "highlightBackground",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "E80B5869-91D5-40e0-A777-E0DC242B8306"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "clrBorder",
+                        "type": 6,
+                        "value": {
+                          "hex": "e4ad07ff",
+                          "ints": [
+                            -16273948
+                          ]
+                        }
+                      },
+                      {
+                        "key": "shape",
+                        "type": 7,
+                        "value": {
+                          "hex": "00000000",
+                          "ints": [
+                            0
+                          ]
+                        }
+                      },
+                      {
+                        "key": "borderWidth",
+                        "type": 7,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "fill",
+                        "type": 11,
+                        "value": [
+                          {
+                            "key": "iid",
+                            "type": 8,
+                            "value": "E80B5869-91D5-40e0-A777-E0DC242B8306"
+                          },
+                          {
+                            "key": "properties",
+                            "type": 11,
+                            "value": [
+                              {
+                                "key": "clrBorder",
+                                "type": 6,
+                                "value": {
+                                  "hex": "ffffffff",
+                                  "ints": [
+                                    -1
+                                  ]
+                                }
+                              },
+                              {
+                                "key": "shape",
+                                "type": 7,
+                                "value": {
+                                  "hex": "00000000",
+                                  "ints": [
+                                    0
+                                  ]
+                                }
+                              },
+                              {
+                                "key": "borderWidth",
+                                "type": 7,
+                                "value": {
+                                  "hex": "01000000",
+                                  "ints": [
+                                    1
+                                  ]
+                                }
+                              },
+                              {
+                                "key": "fill",
+                                "type": 11,
+                                "value": [
+                                  {
+                                    "key": "iid",
+                                    "type": 8,
+                                    "value": "02E0D433-A732-417b-9109-4054079CDD74"
+                                  },
+                                  {
+                                    "key": "properties",
+                                    "type": 11,
+                                    "value": [
+                                      {
+                                        "key": "drawType",
+                                        "type": 7,
+                                        "value": {
+                                          "hex": "01000000",
+                                          "ints": [
+                                            1
+                                          ]
+                                        }
+                                      },
+                                      {
+                                        "key": "clrFrom",
+                                        "type": 6,
+                                        "value": {
+                                          "hex": "fcf9e5ff",
+                                          "ints": [
+                                            -1705476
+                                          ]
+                                        }
+                                      },
+                                      {
+                                        "key": "clrTo",
+                                        "type": 6,
+                                        "value": {
+                                          "hex": "f7ea99ff",
+                                          "ints": [
+                                            -6690057
+                                          ]
+                                        }
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "key": "pushedBackground",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "E80B5869-91D5-40e0-A777-E0DC242B8306"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "clrBorder",
+                        "type": 6,
+                        "value": {
+                          "hex": "e4ad07ff",
+                          "ints": [
+                            -16273948
+                          ]
+                        }
+                      },
+                      {
+                        "key": "shape",
+                        "type": 7,
+                        "value": {
+                          "hex": "00000000",
+                          "ints": [
+                            0
+                          ]
+                        }
+                      },
+                      {
+                        "key": "borderWidth",
+                        "type": 7,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "fill",
+                        "type": 11,
+                        "value": [
+                          {
+                            "key": "iid",
+                            "type": 8,
+                            "value": "E80B5869-91D5-40e0-A777-E0DC242B8306"
+                          },
+                          {
+                            "key": "properties",
+                            "type": 11,
+                            "value": [
+                              {
+                                "key": "clrBorder",
+                                "type": 6,
+                                "value": {
+                                  "hex": "ffffffff",
+                                  "ints": [
+                                    -1
+                                  ]
+                                }
+                              },
+                              {
+                                "key": "shape",
+                                "type": 7,
+                                "value": {
+                                  "hex": "00000000",
+                                  "ints": [
+                                    0
+                                  ]
+                                }
+                              },
+                              {
+                                "key": "borderWidth",
+                                "type": 7,
+                                "value": {
+                                  "hex": "01000000",
+                                  "ints": [
+                                    1
+                                  ]
+                                }
+                              },
+                              {
+                                "key": "fill",
+                                "type": 11,
+                                "value": [
+                                  {
+                                    "key": "iid",
+                                    "type": 8,
+                                    "value": "02E0D433-A732-417b-9109-4054079CDD74"
+                                  },
+                                  {
+                                    "key": "properties",
+                                    "type": 11,
+                                    "value": [
+                                      {
+                                        "key": "drawType",
+                                        "type": 7,
+                                        "value": {
+                                          "hex": "01000000",
+                                          "ints": [
+                                            1
+                                          ]
+                                        }
+                                      },
+                                      {
+                                        "key": "clrFrom",
+                                        "type": 6,
+                                        "value": {
+                                          "hex": "f7ea99ff",
+                                          "ints": [
+                                            -6690057
+                                          ]
+                                        }
+                                      },
+                                      {
+                                        "key": "clrTo",
+                                        "type": 6,
+                                        "value": {
+                                          "hex": "fcf9e5ff",
+                                          "ints": [
+                                            -1705476
+                                          ]
+                                        }
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "key": "texture",
+                "type": 8,
+                "value": "platformres:ContactInfoFrame\\ContactInfoFrame_ShrinkButton_texture.bmp"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "ContactInfoFrame_ExpandButton",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "ContactInfoFrame_ExpandButton"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "ContactInfoFrame_ExpandButton"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFButton"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "highlightColor",
+                "type": 6,
+                "value": {
+                  "hex": "301c00ff",
+                  "ints": [
+                    -16770000
+                  ]
+                }
+              },
+              {
+                "key": "normalColor",
+                "type": 6,
+                "value": {
+                  "hex": "301c00ff",
+                  "ints": [
+                    -16770000
+                  ]
+                }
+              },
+              {
+                "key": "pushedColor",
+                "type": 6,
+                "value": {
+                  "hex": "301c00ff",
+                  "ints": [
+                    -16770000
+                  ]
+                }
+              },
+              {
+                "key": "highlightBackground",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "E80B5869-91D5-40e0-A777-E0DC242B8306"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "clrBorder",
+                        "type": 6,
+                        "value": {
+                          "hex": "e4ad07ff",
+                          "ints": [
+                            -16273948
+                          ]
+                        }
+                      },
+                      {
+                        "key": "shape",
+                        "type": 7,
+                        "value": {
+                          "hex": "00000000",
+                          "ints": [
+                            0
+                          ]
+                        }
+                      },
+                      {
+                        "key": "borderWidth",
+                        "type": 7,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "fill",
+                        "type": 11,
+                        "value": [
+                          {
+                            "key": "iid",
+                            "type": 8,
+                            "value": "E80B5869-91D5-40e0-A777-E0DC242B8306"
+                          },
+                          {
+                            "key": "properties",
+                            "type": 11,
+                            "value": [
+                              {
+                                "key": "clrBorder",
+                                "type": 6,
+                                "value": {
+                                  "hex": "ffffffff",
+                                  "ints": [
+                                    -1
+                                  ]
+                                }
+                              },
+                              {
+                                "key": "shape",
+                                "type": 7,
+                                "value": {
+                                  "hex": "00000000",
+                                  "ints": [
+                                    0
+                                  ]
+                                }
+                              },
+                              {
+                                "key": "borderWidth",
+                                "type": 7,
+                                "value": {
+                                  "hex": "01000000",
+                                  "ints": [
+                                    1
+                                  ]
+                                }
+                              },
+                              {
+                                "key": "fill",
+                                "type": 11,
+                                "value": [
+                                  {
+                                    "key": "iid",
+                                    "type": 8,
+                                    "value": "02E0D433-A732-417b-9109-4054079CDD74"
+                                  },
+                                  {
+                                    "key": "properties",
+                                    "type": 11,
+                                    "value": [
+                                      {
+                                        "key": "drawType",
+                                        "type": 7,
+                                        "value": {
+                                          "hex": "01000000",
+                                          "ints": [
+                                            1
+                                          ]
+                                        }
+                                      },
+                                      {
+                                        "key": "clrFrom",
+                                        "type": 6,
+                                        "value": {
+                                          "hex": "fcf9e5ff",
+                                          "ints": [
+                                            -1705476
+                                          ]
+                                        }
+                                      },
+                                      {
+                                        "key": "clrTo",
+                                        "type": 6,
+                                        "value": {
+                                          "hex": "f7ea99ff",
+                                          "ints": [
+                                            -6690057
+                                          ]
+                                        }
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "key": "pushedBackground",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "E80B5869-91D5-40e0-A777-E0DC242B8306"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "clrBorder",
+                        "type": 6,
+                        "value": {
+                          "hex": "e4ad07ff",
+                          "ints": [
+                            -16273948
+                          ]
+                        }
+                      },
+                      {
+                        "key": "shape",
+                        "type": 7,
+                        "value": {
+                          "hex": "00000000",
+                          "ints": [
+                            0
+                          ]
+                        }
+                      },
+                      {
+                        "key": "borderWidth",
+                        "type": 7,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "fill",
+                        "type": 11,
+                        "value": [
+                          {
+                            "key": "iid",
+                            "type": 8,
+                            "value": "E80B5869-91D5-40e0-A777-E0DC242B8306"
+                          },
+                          {
+                            "key": "properties",
+                            "type": 11,
+                            "value": [
+                              {
+                                "key": "clrBorder",
+                                "type": 6,
+                                "value": {
+                                  "hex": "ffffffff",
+                                  "ints": [
+                                    -1
+                                  ]
+                                }
+                              },
+                              {
+                                "key": "shape",
+                                "type": 7,
+                                "value": {
+                                  "hex": "00000000",
+                                  "ints": [
+                                    0
+                                  ]
+                                }
+                              },
+                              {
+                                "key": "borderWidth",
+                                "type": 7,
+                                "value": {
+                                  "hex": "01000000",
+                                  "ints": [
+                                    1
+                                  ]
+                                }
+                              },
+                              {
+                                "key": "fill",
+                                "type": 11,
+                                "value": [
+                                  {
+                                    "key": "iid",
+                                    "type": 8,
+                                    "value": "02E0D433-A732-417b-9109-4054079CDD74"
+                                  },
+                                  {
+                                    "key": "properties",
+                                    "type": 11,
+                                    "value": [
+                                      {
+                                        "key": "drawType",
+                                        "type": 7,
+                                        "value": {
+                                          "hex": "01000000",
+                                          "ints": [
+                                            1
+                                          ]
+                                        }
+                                      },
+                                      {
+                                        "key": "clrFrom",
+                                        "type": 6,
+                                        "value": {
+                                          "hex": "f7ea99ff",
+                                          "ints": [
+                                            -6690057
+                                          ]
+                                        }
+                                      },
+                                      {
+                                        "key": "clrTo",
+                                        "type": 6,
+                                        "value": {
+                                          "hex": "fcf9e5ff",
+                                          "ints": [
+                                            -1705476
+                                          ]
+                                        }
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "key": "texture",
+                "type": 8,
+                "value": "platformres:ContactInfoFrame\\ContactInfoFrame_ExpandButton_texture.bmp"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "ContactInfoFrame_TabButton",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "ContactInfoFrame_TabButton"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "ContactInfoFrame_TabButton"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFTabButton"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "unpushedHighlightTextColor",
+                "type": 6,
+                "value": {
+                  "hex": "da7003ff",
+                  "ints": [
+                    -16551718
+                  ]
+                }
+              },
+              {
+                "key": "unpushedNormalTextColor",
+                "type": 6,
+                "value": {
+                  "hex": "301c00ff",
+                  "ints": [
+                    -16770000
+                  ]
+                }
+              },
+              {
+                "key": "unpushedPushedTextColor",
+                "type": 6,
+                "value": {
+                  "hex": "301c00ff",
+                  "ints": [
+                    -16770000
+                  ]
+                }
+              },
+              {
+                "key": "pushedHighlightBkg",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "40C0A0B4-33E3-4091-AE36-918F9C09E350"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "file",
+                        "type": 8,
+                        "value": "platformres:ConfigCenter\\All_ConfigCenterFrame_TabButton_pushedPushedBkg.bmp"
+                      },
+                      {
+                        "key": "drawMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "trans",
+                        "type": 1,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "coordMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "00000000",
+                          "ints": [
+                            0
+                          ]
+                        }
+                      },
+                      {
+                        "key": "internalMargins",
+                        "type": 9,
+                        "value": {
+                          "hex": "0000000000003e4000000000000000000000000000003f400000000000003540",
+                          "ints": [
+                            0,
+                            1077805056,
+                            0,
+                            0,
+                            0,
+                            1077870592,
+                            0,
+                            1077215232
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "key": "pushedHighlightTextColor",
+                "type": 6,
+                "value": {
+                  "hex": "ffffffff",
+                  "ints": [
+                    -1
+                  ]
+                }
+              },
+              {
+                "key": "pushedNormalBkg",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "40C0A0B4-33E3-4091-AE36-918F9C09E350"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "file",
+                        "type": 8,
+                        "value": "platformres:ConfigCenter\\All_ConfigCenterFrame_TabButton_pushedPushedBkg.bmp"
+                      },
+                      {
+                        "key": "drawMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "trans",
+                        "type": 1,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "coordMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "00000000",
+                          "ints": [
+                            0
+                          ]
+                        }
+                      },
+                      {
+                        "key": "internalMargins",
+                        "type": 9,
+                        "value": {
+                          "hex": "0000000000003e4000000000000000000000000000003f400000000000003540",
+                          "ints": [
+                            0,
+                            1077805056,
+                            0,
+                            0,
+                            0,
+                            1077870592,
+                            0,
+                            1077215232
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "key": "pushedNormalTextColor",
+                "type": 6,
+                "value": {
+                  "hex": "ffffffff",
+                  "ints": [
+                    -1
+                  ]
+                }
+              },
+              {
+                "key": "pushedPushedBkg",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "40C0A0B4-33E3-4091-AE36-918F9C09E350"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "file",
+                        "type": 8,
+                        "value": "platformres:ConfigCenter\\All_ConfigCenterFrame_TabButton_pushedPushedBkg.bmp"
+                      },
+                      {
+                        "key": "drawMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "trans",
+                        "type": 1,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "coordMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "00000000",
+                          "ints": [
+                            0
+                          ]
+                        }
+                      },
+                      {
+                        "key": "internalMargins",
+                        "type": 9,
+                        "value": {
+                          "hex": "0000000000003e4000000000000000000000000000003f400000000000003540",
+                          "ints": [
+                            0,
+                            1077805056,
+                            0,
+                            0,
+                            0,
+                            1077870592,
+                            0,
+                            1077215232
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "key": "pushedPushedTextColor",
+                "type": 6,
+                "value": {
+                  "hex": "ffffffff",
+                  "ints": [
+                    -1
+                  ]
+                }
+              },
+              {
+                "key": "margin",
+                "type": 9,
+                "value": {
+                  "hex": "04000000000000000400000000000000",
+                  "ints": [
+                    4,
+                    0,
+                    4,
+                    0
+                  ]
+                }
+              },
+              {
+                "key": "autoWidth",
+                "type": 1,
+                "value": {
+                  "hex": "00000000",
+                  "ints": [
+                    0
+                  ]
+                }
+              },
+              {
+                "key": "size",
+                "type": 9,
+                "value": {
+                  "hex": "7f00000017000000",
+                  "ints": [
+                    127,
+                    23
+                  ]
+                }
+              },
+              {
+                "key": "align",
+                "type": 7,
+                "value": {
+                  "hex": "00000000",
+                  "ints": [
+                    0
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "ContactInfoFrame_SepLine",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "ContactInfoFrame_SepLine"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "ContactInfoFrame_SepLine"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFFrame"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "background",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "40C0A0B4-33E3-4091-AE36-918F9C09E350"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "drawMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "02000000",
+                          "ints": [
+                            2
+                          ]
+                        }
+                      },
+                      {
+                        "key": "file",
+                        "type": 8,
+                        "value": "platformres:misc\\\\Normal_CutLine.png"
+                      },
+                      {
+                        "key": "trans",
+                        "type": 1,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "coordMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "00000000",
+                          "ints": [
+                            0
+                          ]
+                        }
+                      },
+                      {
+                        "key": "internalMargins",
+                        "type": 9,
+                        "value": {
+                          "hex": "000000000000f03f000000000000f03f00000000000008400000000000000040",
+                          "ints": [
+                            0,
+                            1072693248,
+                            0,
+                            1072693248,
+                            0,
+                            1074266112,
+                            0,
+                            1073741824
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "ContactInfoFrame_SepTittle",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "ContactInfoFrame_SepTittle"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "ContactInfoFrame_SepTittle"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFFrame"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "background",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "40C0A0B4-33E3-4091-AE36-918F9C09E350"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "drawMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "04000000",
+                          "ints": [
+                            4
+                          ]
+                        }
+                      },
+                      {
+                        "key": "file",
+                        "type": 8,
+                        "value": "platformres:ContactInfoFrame\\\\ContactInfoFrame_SepTittle_background.png"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "ContactInfoSimpleOuterFrame",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "ContactInfoSimpleOuterFrame"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "ContactInfoSimpleOuterFrame"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFStandardWin"
+          },
+          {
+            "key": "comboConfig",
+            "type": 8,
+            "value": "window"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "smallIcon",
+                "type": 8,
+                "value": "platformres:Common\\All_logo16-#os.ico"
+              },
+              {
+                "key": "bigIcon",
+                "type": 8,
+                "value": "platformres:Common\\All_logo32-#os.ico"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "ContactInfoNormalWnd_Window",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "ContactInfoNormalWnd_Window"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "ContactInfoNormalWnd_Window"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFStandardWin"
+          },
+          {
+            "key": "comboConfig",
+            "type": 8,
+            "value": "window"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "size",
+                "type": 9,
+                "value": {
+                  "hex": "8a020000a9010000",
+                  "ints": [
+                    650,
+                    425
+                  ]
+                }
+              },
+              {
+                "key": "smallIcon",
+                "type": 8,
+                "value": "platformres:Common\\All_logo16-#os.ico"
+              },
+              {
+                "key": "bigIcon",
+                "type": 8,
+                "value": "platformres:Common\\All_logo32-#os.ico"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "ContactInfoNormalWnd_WindowEx",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "ContactInfoNormalWnd_WindowEx"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "ContactInfoNormalWnd_WindowEx"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFStandardWin"
+          },
+          {
+            "key": "comboConfig",
+            "type": 8,
+            "value": "window"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "size",
+                "type": 9,
+                "value": {
+                  "hex": "04020000b0010000",
+                  "ints": [
+                    516,
+                    432
+                  ]
+                }
+              },
+              {
+                "key": "smallIcon",
+                "type": 8,
+                "value": "platformres:Common\\All_logo16-#os.ico"
+              },
+              {
+                "key": "bigIcon",
+                "type": 8,
+                "value": "platformres:Common\\All_logo32-#os.ico"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "ContactInfoShrink_Window",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "ContactInfoShrink_Window"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "ContactInfoShrink_Window"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFStandardWin"
+          },
+          {
+            "key": "comboConfig",
+            "type": 8,
+            "value": "window"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "size",
+                "type": 9,
+                "value": {
+                  "hex": "f4010000a9010000",
+                  "ints": [
+                    500,
+                    425
+                  ]
+                }
+              },
+              {
+                "key": "smallIcon",
+                "type": 8,
+                "value": "platformres:Common\\All_logo16-#os.ico"
+              },
+              {
+                "key": "bigIcon",
+                "type": 8,
+                "value": "platformres:Common\\All_logo32-#os.ico"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "ContactInfoFrame_NickErrorBubbleTip",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "ContactInfoFrame_NickErrorBubbleTip"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "ContactInfoFrame_NickErrorBubbleTip"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFBubbleTip"
+          },
+          {
+            "key": "comboConfig",
+            "type": 8,
+            "value": "BubbleTip"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "size",
+                "type": 9,
+                "value": {
+                  "hex": "e600000040000000",
+                  "ints": [
+                    230,
+                    64
+                  ]
+                }
+              },
+              {
+                "key": "text",
+                "type": 8,
+                "value": "$platform:ContactInfo_Tips_NickError"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "ContactInfoFrame_AgeErrorBubbleTip",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "ContactInfoFrame_AgeErrorBubbleTip"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "ContactInfoFrame_AgeErrorBubbleTip"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFBubbleTip"
+          },
+          {
+            "key": "comboConfig",
+            "type": 8,
+            "value": "BubbleTip"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "size",
+                "type": 9,
+                "value": {
+                  "hex": "e600000040000000",
+                  "ints": [
+                    230,
+                    64
+                  ]
+                }
+              },
+              {
+                "key": "text",
+                "type": 8,
+                "value": "$platform:ContactInfo_Tips_AgeError"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "ContactInfoFrame_EmailErrorBubbleTip",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "ContactInfoFrame_EmailErrorBubbleTip"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "ContactInfoFrame_EmailErrorBubbleTip"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFBubbleTip"
+          },
+          {
+            "key": "comboConfig",
+            "type": 8,
+            "value": "BubbleTip"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "size",
+                "type": 9,
+                "value": {
+                  "hex": "e600000040000000",
+                  "ints": [
+                    230,
+                    64
+                  ]
+                }
+              },
+              {
+                "key": "text",
+                "type": 8,
+                "value": "$platform:ContactInfo_Tips_EmailError"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "ContactInfoFrame_BirthErrorBubbleTip",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "ContactInfoFrame_BirthErrorBubbleTip"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "ContactInfoFrame_BirthErrorBubbleTip"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFBubbleTip"
+          },
+          {
+            "key": "comboConfig",
+            "type": 8,
+            "value": "BubbleTip"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "size",
+                "type": 9,
+                "value": {
+                  "hex": "e600000040000000",
+                  "ints": [
+                    230,
+                    64
+                  ]
+                }
+              },
+              {
+                "key": "text",
+                "type": 8,
+                "value": "$platform:ContactInfo_Tips_BirthError"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "ContactInfoFrame_HeadPaddingAll",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "ContactInfoFrame_HeadPaddingAll"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "ContactInfoFrame_HeadPaddingAll"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFControl"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "size",
+                "type": 9,
+                "value": {
+                  "hex": "3600000036000000",
+                  "ints": [
+                    54,
+                    54
+                  ]
+                }
+              },
+              {
+                "key": "padding",
+                "type": 9,
+                "value": {
+                  "hex": "07000000070000000700000007000000",
+                  "ints": [
+                    7,
+                    7,
+                    7,
+                    7
+                  ]
+                }
+              },
+              {
+                "key": "paddingDraw",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "40C0A0B4-33E3-4091-AE36-918F9C09E350"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "file",
+                        "type": 8,
+                        "value": "platformres:ContactInfoFrame\\\\ContactInfoFrame_HeadPaddingAll_paddingDraw.bmp"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "ContactInfoFrame_NoHeadPadding",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "ContactInfoFrame_NoHeadPadding"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "ContactInfoFrame_NoHeadPadding"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFControl"
+          },
+          {
+            "key": "configEffect",
+            "type": 12,
+            "value": {
+              "hex": "54410101010000000b2d04000054440101020008060090f990f99df948000000f3b780b783b7f3b7f2b7f1b785b78eb79ab780b78fb782b78fb79ab783b786b7f3b782b79ab78eb785b7f1b784b79ab781b782b7f2b785b781b7f2b7f5b7f5b783b7f2b787b784b70b14009beb99eb84eb9beb8eeb99eb9feb82eb8eeb98ebb7030000544401010400090e0081f190f195f195f198f19ff196f110000000eaefefefeaefefefeaefefefeaefefef0b140085eb84eb99eb86eb8aeb87ebafeb99eb8aeb9ceb1101000054440101020008060090f990f99df94800000083b787b7f4b787b7f6b787b7f5b783b79ab784b784b7f2b784b79ab783b787b78eb786b79ab7f6b7f2b784b781b79ab78eb786b78fb7f1b78eb7f4b787b78eb7f2b784b782b787b70b14009beb99eb84eb9beb8eeb99eb9feb82eb8eeb98eb9b00000054440101010008080091f79ef79bf792f7860000000979157918790d791f7916790b7914790d7911791c7914791c79437934791879107917792979187917791c791579257934791879107917792979187917791c79157926793a79167917790d7918791a790d7931791c7918791d79377916790b791479187915792679097918791d791d79107917791e793d790b7918790e795779097917791e790b160084e986e99ce99ae98ce9a6e987e9ade99be988e99ee91101000054440101020008060090f990f99df94800000083b787b7f4b787b7f6b787b7f5b783b79ab784b784b7f2b784b79ab783b787b78eb786b79ab7f6b7f2b784b781b79ab78eb786b78fb7f1b78eb7f4b787b78eb7f2b784b782b787b70b14009beb99eb84eb9beb8eeb99eb9feb82eb8eeb98eb9b00000054440101010008080091f79ef79bf792f7860000000979157918790d791f7916790b7914790d7911791c7914791c79437934791879107917792979187917791c791579257934791879107917792979187917791c79157926793a79167917790d7918791a790d7931791c7918791d792a791c7915791c791a790d792679097918791d791d79107917791e793d790b7918790e795779097917791e790b1a0088e58ae590e596e580e5a1e58ae592e58be5a1e597e584e592e51101000054440101020008060090f990f99df94800000083b787b7f4b787b7f6b787b7f5b783b79ab784b784b7f2b784b79ab783b787b78eb786b79ab7f6b7f2b784b781b79ab78eb786b78fb7f1b78eb7f4b787b78eb7f2b784b782b787b70b14009beb99eb84eb9beb8eeb99eb9feb82eb8eeb98eb9b00000054440101010008080091f79ef79bf792f7860000000979157918790d791f7916790b7914790d7911791c7914791c79437934791879107917792979187917791c791579257934791879107917792979187917791c79157926793a79167917790d7918791a790d7931791c7918791d792a791c7915791c791a790d792679097918791d791d79107917791e793d790b7918790e795779097917791e79"
+            }
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "size",
+                "type": 9,
+                "value": {
+                  "hex": "3400000034000000",
+                  "ints": [
+                    52,
+                    52
+                  ]
+                }
+              },
+              {
+                "key": "padding",
+                "type": 9,
+                "value": {
+                  "hex": "05000000050000000500000005000000",
+                  "ints": [
+                    5,
+                    5,
+                    5,
+                    5
+                  ]
+                }
+              },
+              {
+                "key": "paddingDraw",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "40C0A0B4-33E3-4091-AE36-918F9C09E350"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "file",
+                        "type": 8,
+                        "value": "platformtheme:MainPanel\\MainPanel_ContactHeadNormal_paddingDraw.png"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "ContactInfoFrame_NoHeadPadding2",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "ContactInfoFrame_NoHeadPadding2"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "ContactInfoFrame_NoHeadPadding2"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFControl"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "size",
+                "type": 9,
+                "value": {
+                  "hex": "3400000034000000",
+                  "ints": [
+                    52,
+                    52
+                  ]
+                }
+              },
+              {
+                "key": "padding",
+                "type": 9,
+                "value": {
+                  "hex": "06000000060000000600000006000000",
+                  "ints": [
+                    6,
+                    6,
+                    6,
+                    6
+                  ]
+                }
+              },
+              {
+                "key": "paddingDraw",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "40C0A0B4-33E3-4091-AE36-918F9C09E350"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "file",
+                        "type": 8,
+                        "value": "platformtheme:MainPanel\\MainPanel_ContactHeadNormal_paddingDraw.png"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "ContactInfoFrame_TabTitleButton",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "ContactInfoFrame_TabTitleButton"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "ContactInfoFrame_TabTitleButton"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFButton"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "font",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "208308FE-CD22-4420-BF71-80396E326181"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "height",
+                        "type": 15,
+                        "value": {
+                          "hex": "0000000000002240",
+                          "ints": [
+                            0,
+                            1075970048
+                          ]
+                        }
+                      },
+                      {
+                        "key": "weight",
+                        "type": 7,
+                        "value": {
+                          "hex": "58020000",
+                          "ints": [
+                            600
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "key": "highlightBackground",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "40C0A0B4-33E3-4091-AE36-918F9C09E350"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "drawMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "02000000",
+                          "ints": [
+                            2
+                          ]
+                        }
+                      },
+                      {
+                        "key": "file",
+                        "type": 8,
+                        "value": "platformres:ConfigCenter\\\\All_TabTitleButton_highlightBackground.bmp"
+                      },
+                      {
+                        "key": "trans",
+                        "type": 1,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "internalMargins",
+                        "type": 9,
+                        "value": {
+                          "hex": "9a9999999999c93f9a9999999999c93f9a9999999999e93f9a9999999999e93f",
+                          "ints": [
+                            -1717986918,
+                            1070176665,
+                            -1717986918,
+                            1070176665,
+                            -1717986918,
+                            1072273817,
+                            -1717986918,
+                            1072273817
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "key": "highlightColor",
+                "type": 6,
+                "value": {
+                  "hex": "301c00ff",
+                  "ints": [
+                    -16770000
+                  ]
+                }
+              },
+              {
+                "key": "normalBackground",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "40C0A0B4-33E3-4091-AE36-918F9C09E350"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "drawMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "02000000",
+                          "ints": [
+                            2
+                          ]
+                        }
+                      },
+                      {
+                        "key": "file",
+                        "type": 8,
+                        "value": "platformres:ConfigCenter\\\\All_TabTitleButton_normalBackground.bmp"
+                      },
+                      {
+                        "key": "trans",
+                        "type": 1,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "internalMargins",
+                        "type": 9,
+                        "value": {
+                          "hex": "9a9999999999c93f9a9999999999c93f9a9999999999e93f9a9999999999e93f",
+                          "ints": [
+                            -1717986918,
+                            1070176665,
+                            -1717986918,
+                            1070176665,
+                            -1717986918,
+                            1072273817,
+                            -1717986918,
+                            1072273817
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "key": "normalColor",
+                "type": 6,
+                "value": {
+                  "hex": "301c00ff",
+                  "ints": [
+                    -16770000
+                  ]
+                }
+              },
+              {
+                "key": "pushedBackground",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "40C0A0B4-33E3-4091-AE36-918F9C09E350"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "drawMode",
+                        "type": 7,
+                        "value": {
+                          "hex": "02000000",
+                          "ints": [
+                            2
+                          ]
+                        }
+                      },
+                      {
+                        "key": "file",
+                        "type": 8,
+                        "value": "platformres:ConfigCenter\\\\All_TabTitleButton_pushedBackground.bmp"
+                      },
+                      {
+                        "key": "trans",
+                        "type": 1,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      },
+                      {
+                        "key": "internalMargins",
+                        "type": 9,
+                        "value": {
+                          "hex": "9a9999999999c93f9a9999999999c93f9a9999999999e93f9a9999999999e93f",
+                          "ints": [
+                            -1717986918,
+                            1070176665,
+                            -1717986918,
+                            1070176665,
+                            -1717986918,
+                            1072273817,
+                            -1717986918,
+                            1072273817
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "key": "pushedColor",
+                "type": 6,
+                "value": {
+                  "hex": "301c00ff",
+                  "ints": [
+                    -16770000
+                  ]
+                }
+              },
+              {
+                "key": "border",
+                "type": 9,
+                "value": {
+                  "hex": "0f000000000000000000000000000000",
+                  "ints": [
+                    15,
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              },
+              {
+                "key": "horizontalAlignment",
+                "type": 7,
+                "value": {
+                  "hex": "00000000",
+                  "ints": [
+                    0
+                  ]
+                }
+              },
+              {
+                "key": "margin",
+                "type": 9,
+                "value": {
+                  "hex": "01000000000000000300000000000000",
+                  "ints": [
+                    1,
+                    0,
+                    3,
+                    0
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "contactinfoframe_linkitem",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "contactinfoframe_linkitem"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "contactinfoframe_linkitem"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFRSLinkItem"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "color",
+                "type": 6,
+                "value": {
+                  "hex": "eb7016ff",
+                  "ints": [
+                    -15306517
+                  ]
+                }
+              },
+              {
+                "key": "colorMouseOn",
+                "type": 6,
+                "value": {
+                  "hex": "eb7016ff",
+                  "ints": [
+                    -15306517
+                  ]
+                }
+              },
+              {
+                "key": "colorLButtonDown",
+                "type": 6,
+                "value": {
+                  "hex": "eb7016ff",
+                  "ints": [
+                    -15306517
+                  ]
+                }
+              },
+              {
+                "key": "font",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "208308FE-CD22-4420-BF71-80396E326181"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "height",
+                        "type": 15,
+                        "value": {
+                          "hex": "0000000000002240",
+                          "ints": [
+                            0,
+                            1075970048
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "key": "fontMouseOn",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "208308FE-CD22-4420-BF71-80396E326181"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "height",
+                        "type": 15,
+                        "value": {
+                          "hex": "0000000000002240",
+                          "ints": [
+                            0,
+                            1075970048
+                          ]
+                        }
+                      },
+                      {
+                        "key": "underline",
+                        "type": 1,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "key": "fontLButtonDown",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "208308FE-CD22-4420-BF71-80396E326181"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "height",
+                        "type": 15,
+                        "value": {
+                          "hex": "0000000000002240",
+                          "ints": [
+                            0,
+                            1075970048
+                          ]
+                        }
+                      },
+                      {
+                        "key": "underline",
+                        "type": 1,
+                        "value": {
+                          "hex": "01000000",
+                          "ints": [
+                            1
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "key": "sink",
+                "type": 1,
+                "value": {
+                  "hex": "01000000",
+                  "ints": [
+                    1
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "CustomHead_HeadFace",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "CustomHead_HeadFace"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "CustomHead_HeadFace"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFControl"
+          },
+          {
+            "key": "configEffect",
+            "type": 12,
+            "value": {
+              "hex": "54410101010000000b2d04000054440101020008060090f990f99df948000000f3b780b783b7f3b7f2b7f1b785b78eb79ab780b78fb782b78fb79ab783b786b7f3b782b79ab78eb785b7f1b784b79ab781b782b7f2b785b781b7f2b7f5b7f5b783b7f2b787b784b70b14009beb99eb84eb9beb8eeb99eb9feb82eb8eeb98ebb7030000544401010400090e0081f190f195f195f198f19ff196f110000000eaefefefeaefefefeaefefefeaefefef0b140085eb84eb99eb86eb8aeb87ebafeb99eb8aeb9ceb1101000054440101020008060090f990f99df94800000083b787b7f4b787b7f6b787b7f5b783b79ab784b784b7f2b784b79ab783b787b78eb786b79ab7f6b7f2b784b781b79ab78eb786b78fb7f1b78eb7f4b787b78eb7f2b784b782b787b70b14009beb99eb84eb9beb8eeb99eb9feb82eb8eeb98eb9b00000054440101010008080091f79ef79bf792f7860000000979157918790d791f7916790b7914790d7911791c7914791c79437934791879107917792979187917791c791579257934791879107917792979187917791c79157926793a79167917790d7918791a790d7931791c7918791d79377916790b791479187915792679097918791d791d79107917791e793d790b7918790e795779097917791e790b160084e986e99ce99ae98ce9a6e987e9ade99be988e99ee91101000054440101020008060090f990f99df94800000083b787b7f4b787b7f6b787b7f5b783b79ab784b784b7f2b784b79ab783b787b78eb786b79ab7f6b7f2b784b781b79ab78eb786b78fb7f1b78eb7f4b787b78eb7f2b784b782b787b70b14009beb99eb84eb9beb8eeb99eb9feb82eb8eeb98eb9b00000054440101010008080091f79ef79bf792f7860000000979157918790d791f7916790b7914790d7911791c7914791c79437934791879107917792979187917791c791579257934791879107917792979187917791c79157926793a79167917790d7918791a790d7931791c7918791d792a791c7915791c791a790d792679097918791d791d79107917791e793d790b7918790e795779097917791e790b1a0088e58ae590e596e580e5a1e58ae592e58be5a1e597e584e592e51101000054440101020008060090f990f99df94800000083b787b7f4b787b7f6b787b7f5b783b79ab784b784b7f2b784b79ab783b787b78eb786b79ab7f6b7f2b784b781b79ab78eb786b78fb7f1b78eb7f4b787b78eb7f2b784b782b787b70b14009beb99eb84eb9beb8eeb99eb9feb82eb8eeb98eb9b00000054440101010008080091f79ef79bf792f7860000000979157918790d791f7916790b7914790d7911791c7914791c79437934791879107917792979187917791c791579257934791879107917792979187917791c79157926793a79167917790d7918791a790d7931791c7918791d792a791c7915791c791a790d792679097918791d791d79107917791e793d790b7918790e795779097917791e79"
+            }
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "padding",
+                "type": 9,
+                "value": {
+                  "hex": "05000000050000000500000005000000",
+                  "ints": [
+                    5,
+                    5,
+                    5,
+                    5
+                  ]
+                }
+              },
+              {
+                "key": "paddingDraw",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "40C0A0B4-33E3-4091-AE36-918F9C09E350"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "file",
+                        "type": 8,
+                        "value": "platformtheme:MainPanel\\MainPanel_ContactHeadNormal_paddingDraw.png"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "CustomHead_HeadFacePreview",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "CustomHead_HeadFacePreview"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "CustomHead_HeadFacePreview"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFFrame"
+          },
+          {
+            "key": "configEffect",
+            "type": 12,
+            "value": {
+              "hex": "54410101010000000b2d04000054440101020008060090f990f99df948000000f3b780b783b7f3b7f2b7f1b785b78eb79ab780b78fb782b78fb79ab783b786b7f3b782b79ab78eb785b7f1b784b79ab781b782b7f2b785b781b7f2b7f5b7f5b783b7f2b787b784b70b14009beb99eb84eb9beb8eeb99eb9feb82eb8eeb98ebb7030000544401010400090e0081f190f195f195f198f19ff196f110000000eaefefefeaefefefeaefefefeaefefef0b140085eb84eb99eb86eb8aeb87ebafeb99eb8aeb9ceb1101000054440101020008060090f990f99df94800000083b787b7f4b787b7f6b787b7f5b783b79ab784b784b7f2b784b79ab783b787b78eb786b79ab7f6b7f2b784b781b79ab78eb786b78fb7f1b78eb7f4b787b78eb7f2b784b782b787b70b14009beb99eb84eb9beb8eeb99eb9feb82eb8eeb98eb9b00000054440101010008080091f79ef79bf792f7860000000979157918790d791f7916790b7914790d7911791c7914791c79437934791879107917792979187917791c791579257934791879107917792979187917791c79157926793a79167917790d7918791a790d7931791c7918791d79377916790b791479187915792679097918791d791d79107917791e793d790b7918790e795779097917791e790b160084e986e99ce99ae98ce9a6e987e9ade99be988e99ee91101000054440101020008060090f990f99df94800000083b787b7f4b787b7f6b787b7f5b783b79ab784b784b7f2b784b79ab783b787b78eb786b79ab7f6b7f2b784b781b79ab78eb786b78fb7f1b78eb7f4b787b78eb7f2b784b782b787b70b14009beb99eb84eb9beb8eeb99eb9feb82eb8eeb98eb9b00000054440101010008080091f79ef79bf792f7860000000979157918790d791f7916790b7914790d7911791c7914791c79437934791879107917792979187917791c791579257934791879107917792979187917791c79157926793a79167917790d7918791a790d7931791c7918791d792a791c7915791c791a790d792679097918791d791d79107917791e793d790b7918790e795779097917791e790b1a0088e58ae590e596e580e5a1e58ae592e58be5a1e597e584e592e51101000054440101020008060090f990f99df94800000083b787b7f4b787b7f6b787b7f5b783b79ab784b784b7f2b784b79ab783b787b78eb786b79ab7f6b7f2b784b781b79ab78eb786b78fb7f1b78eb7f4b787b78eb7f2b784b782b787b70b14009beb99eb84eb9beb8eeb99eb9feb82eb8eeb98eb9b00000054440101010008080091f79ef79bf792f7860000000979157918790d791f7916790b7914790d7911791c7914791c79437934791879107917792979187917791c791579257934791879107917792979187917791c79157926793a79167917790d7918791a790d7931791c7918791d792a791c7915791c791a790d792679097918791d791d79107917791e793d790b7918790e795779097917791e79"
+            }
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "padding",
+                "type": 9,
+                "value": {
+                  "hex": "05000000050000000500000005000000",
+                  "ints": [
+                    5,
+                    5,
+                    5,
+                    5
+                  ]
+                }
+              },
+              {
+                "key": "paddingDraw",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "40C0A0B4-33E3-4091-AE36-918F9C09E350"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "file",
+                        "type": 8,
+                        "value": "platformtheme:MainPanel\\MainPanel_ContactHeadNormal_paddingDraw.png"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "ContactInfoFrame_SpecialNumber",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "ContactInfoFrame_SpecialNumber"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "ContactInfoFrame_SpecialNumber"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFImageStatic"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "autoHeight",
+                "type": 1,
+                "value": {
+                  "hex": "01000000",
+                  "ints": [
+                    1
+                  ]
+                }
+              },
+              {
+                "key": "autoWidth",
+                "type": 1,
+                "value": {
+                  "hex": "01000000",
+                  "ints": [
+                    1
+                  ]
+                }
+              },
+              {
+                "key": "file",
+                "type": 8,
+                "value": "platformres:Misc\\SpecialNumber.PNG"
+              },
+              {
+                "key": "cursor",
+                "type": 8,
+                "value": "hand"
+              },
+              {
+                "key": "client",
+                "type": 1,
+                "value": {
+                  "hex": "01000000",
+                  "ints": [
+                    1
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "ContactInfoFrame_SmartRichEdit",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "ContactInfoFrame_SmartRichEdit"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "ContactInfoFrame_SmartRichEdit"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "ITXSmartRichEdit"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "font",
+                "type": 11,
+                "value": [
+                  {
+                    "key": "iid",
+                    "type": 8,
+                    "value": "208308FE-CD22-4420-BF71-80396E326181"
+                  },
+                  {
+                    "key": "properties",
+                    "type": 11,
+                    "value": [
+                      {
+                        "key": "height",
+                        "type": 15,
+                        "value": {
+                          "hex": "0000000000002240",
+                          "ints": [
+                            0,
+                            1075970048
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "ContactInfoFrame_DotStatic",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "ContactInfoFrame_DotStatic"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "ContactInfoFrame_DotStatic"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFStatic"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "size",
+                "type": 9,
+                "value": {
+                  "hex": "040000000e000000",
+                  "ints": [
+                    4,
+                    14
+                  ]
+                }
+              },
+              {
+                "key": "text",
+                "type": 8,
+                "value": "$platform:Text_Dot"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "SelfInfoWnd_SysButton",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "SelfInfoWnd_SysButton"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "SelfInfoWnd_SysButton"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFSysButton"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "closeConfig",
+                "type": 8,
+                "value": "SelfInfoWnd_CloseConfig"
+              },
+              {
+                "key": "maximizeConfig",
+                "type": 8,
+                "value": "SelfInfoWnd_MaxButton"
+              },
+              {
+                "key": "minimizeConfig",
+                "type": 8,
+                "value": "SelfInfoWnd_MinButton"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "SelfInfoWnd_CloseConfig",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "SelfInfoWnd_CloseConfig"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "SelfInfoWnd_CloseConfig"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFButton"
+          },
+          {
+            "key": "comboConfig",
+            "type": 8,
+            "value": "closebutton"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "reportId",
+                "type": 8,
+                "value": "02AC6EAE-BAC6-4802-B665-2BAF1C9F70C0"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "SelfInfoWnd_MaxButton",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "SelfInfoWnd_MaxButton"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "SelfInfoWnd_MaxButton"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFButton"
+          },
+          {
+            "key": "comboConfig",
+            "type": 8,
+            "value": "maximizebutton"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "reportId",
+                "type": 8,
+                "value": "EF5F321D-6731-4AB7-B729-B66656E8F6A6"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "SelfInfoWnd_MinButton",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "SelfInfoWnd_MinButton"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "SelfInfoWnd_MinButton"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFButton"
+          },
+          {
+            "key": "comboConfig",
+            "type": 8,
+            "value": "minimizebutton"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "reportId",
+                "type": 8,
+                "value": "BF506B5E-1DCA-4AC5-9633-BECE965E9489"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "FriendInfoWnd_SysButton",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "FriendInfoWnd_SysButton"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "FriendInfoWnd_SysButton"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFSysButton"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "closeConfig",
+                "type": 8,
+                "value": "FriendInfoWnd_CloseConfig"
+              },
+              {
+                "key": "maximizeConfig",
+                "type": 8,
+                "value": "FriendInfoWnd_MaxButton"
+              },
+              {
+                "key": "minimizeConfig",
+                "type": 8,
+                "value": "FriendInfoWnd_MinButton"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "FriendInfoWnd_CloseConfig",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "FriendInfoWnd_CloseConfig"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "FriendInfoWnd_CloseConfig"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFButton"
+          },
+          {
+            "key": "comboConfig",
+            "type": 8,
+            "value": "closebutton"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "reportId",
+                "type": 8,
+                "value": "8CBC6D37-2235-4E62-B7C4-0389EBA70C98"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "FriendInfoWnd_MaxButton",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "FriendInfoWnd_MaxButton"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "FriendInfoWnd_MaxButton"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFButton"
+          },
+          {
+            "key": "comboConfig",
+            "type": 8,
+            "value": "maximizebutton"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "reportId",
+                "type": 8,
+                "value": "6F05EF98-8DEC-4A30-8DC6-1FE6735AA035"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "FriendInfoWnd_MinButton",
+    "type": 11,
+    "value": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "2F2DF1A2-2037-4116-B7A1-D38F87741CA2"
+      },
+      {
+        "key": "name",
+        "type": 8,
+        "value": "FriendInfoWnd_MinButton"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "name",
+            "type": 8,
+            "value": "FriendInfoWnd_MinButton"
+          },
+          {
+            "key": "configType",
+            "type": 8,
+            "value": "IGFButton"
+          },
+          {
+            "key": "comboConfig",
+            "type": 8,
+            "value": "minimizebutton"
+          },
+          {
+            "key": "configProp",
+            "type": 11,
+            "value": [
+              {
+                "key": "reportId",
+                "type": 8,
+                "value": "539B521B-5596-4E8A-A4E2-AEDAAF38B61E"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

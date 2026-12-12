@@ -1,0 +1,1281 @@
+[
+  {
+    "path": "/MainPanel",
+    "config": "LoginPanel_window",
+    "location": {
+      "hex": "9300000037000000",
+      "ints": [
+        147,
+        55
+      ]
+    },
+    "size": {
+      "hex": "eb00000058020000",
+      "ints": [
+        235,
+        600
+      ]
+    },
+    "minSize": {
+      "hex": "eb00000049010000",
+      "ints": [
+        235,
+        329
+      ]
+    }
+  },
+  {
+    "path": "/MainPanel/children/MainFrameTitle",
+    "location": {
+      "hex": "0600000004000000",
+      "ints": [
+        6,
+        4
+      ]
+    },
+    "config": "MainPanel_MainFrameTitle",
+    "size": {
+      "hex": "690000000f000000",
+      "ints": [
+        105,
+        15
+      ]
+    }
+  },
+  {
+    "path": "/MainPanel/children/TopBkg",
+    "location": {
+      "hex": "0000000000000000",
+      "ints": [
+        0,
+        0
+      ]
+    },
+    "size": {
+      "hex": "e60000005e000000",
+      "ints": [
+        230,
+        94
+      ]
+    }
+  },
+  {
+    "path": "/MainPanel/children/TopBkg/children/BkgImage"
+  },
+  {
+    "path": "/MainPanel/children/BanAltSpace",
+    "location": {
+      "hex": "9cffffff9cffffff",
+      "ints": [
+        -100,
+        -100
+      ]
+    }
+  },
+  {
+    "path": "/MainPanel/children/4"
+  },
+  {
+    "path": "/MainPanel/children/4/children/HeadPanel",
+    "size": {
+      "hex": "ffffffff4c000000",
+      "ints": [
+        -1,
+        76
+      ]
+    }
+  },
+  {
+    "path": "/MainPanel/children/4/children/HeadPanel/children/Weather",
+    "size": {
+      "hex": "3c00000032000000",
+      "ints": [
+        60,
+        50
+      ]
+    }
+  },
+  {
+    "path": "/MainPanel/children/4/children/HeadPanel/children/HeadImage",
+    "config": "MainPanel_MainHeadImage",
+    "location": {
+      "hex": "0f00000000000000",
+      "ints": [
+        15,
+        0
+      ]
+    }
+  },
+  {
+    "path": "/MainPanel/children/4/children/HeadPanel/children/nickstatus",
+    "size": {
+      "hex": "ae00000016000000",
+      "ints": [
+        174,
+        22
+      ]
+    },
+    "location": {
+      "hex": "5a00000005000000",
+      "ints": [
+        90,
+        5
+      ]
+    }
+  },
+  {
+    "path": "/MainPanel/children/4/children/HeadPanel/children/nickstatus/children/nickLable",
+    "size": {
+      "hex": "3400000011000000",
+      "ints": [
+        52,
+        17
+      ]
+    },
+    "text": "QQ2009",
+    "config": "MainPanel_MainPanelNick",
+    "location": {
+      "hex": "1600000004000000",
+      "ints": [
+        22,
+        4
+      ]
+    }
+  },
+  {
+    "path": "/MainPanel/children/4/children/HeadPanel/children/nickstatus/children/statusstatic",
+    "config": "MainPanel_MainPanelStatus",
+    "location": {
+      "hex": "5000000005000000",
+      "ints": [
+        80,
+        5
+      ]
+    },
+    "size": {
+      "hex": "5000000016000000",
+      "ints": [
+        80,
+        22
+      ]
+    }
+  },
+  {
+    "path": "/MainPanel/children/4/children/HeadPanel/children/LongNick",
+    "location": {
+      "hex": "3800000019000000",
+      "ints": [
+        56,
+        25
+      ]
+    },
+    "size": {
+      "hex": "4e00000017000000",
+      "ints": [
+        78,
+        23
+      ]
+    },
+    "config": "MainPanel_LongNick"
+  },
+  {
+    "path": "/MainPanel/children/4/children/HeadPanel/children/5",
+    "size": {
+      "hex": "5300000012000000",
+      "ints": [
+        83,
+        18
+      ]
+    }
+  },
+  {
+    "path": "/MainPanel/children/4/children/HeadPanel/children/5/children/1",
+    "size": {
+      "hex": "1400000014000000",
+      "ints": [
+        20,
+        20
+      ]
+    }
+  },
+  {
+    "path": "/MainPanel/children/4/children/HeadPanel/children/5/children/1/children/AdjustColor",
+    "size": {
+      "hex": "1400000012000000",
+      "ints": [
+        20,
+        18
+      ]
+    },
+    "config": "MainPanel_MainFlagBtnBase"
+  },
+  {
+    "path": "/MainPanel/children/4/children/HeadPanel/children/5/children/2",
+    "size": {
+      "hex": "0000000014000000",
+      "ints": [
+        0,
+        20
+      ]
+    }
+  },
+  {
+    "path": "/MainPanel/children/4/children/HeadPanel/children/5/children/2/children/OpenMsgBox",
+    "size": {
+      "hex": "2800000012000000",
+      "ints": [
+        40,
+        18
+      ]
+    },
+    "config": "iconbutton"
+  },
+  {
+    "path": "/MainPanel/children/4/children/HeadPanel/children/5/children/2/children/OpenMsgBox/children/staMiniBlog",
+    "location": {
+      "hex": "0800000001000000",
+      "ints": [
+        8,
+        1
+      ]
+    }
+  },
+  {
+    "path": "/MainPanel/children/4/children/HeadPanel/children/5/children/2/children/OpenMsgBox/children/staMiniBlog/children/staMiniBlogCount",
+    "text": "16",
+    "font": [
+      {
+        "key": "iid",
+        "type": 8,
+        "value": "208308FE-CD22-4420-BF71-80396E326181"
+      },
+      {
+        "key": "properties",
+        "type": 11,
+        "value": [
+          {
+            "key": "config",
+            "type": 8,
+            "value": "MiniBlogCountFont"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/MainPanel/children/4/children/HeadPanel/children/5/children/2/children/OpenMsgBox/children/staMiniBlog/children/staMiniBlogCount/properties/font",
+    "config": "MiniBlogCountFont"
+  },
+  {
+    "path": "/MainPanel/children/4/children/HeadPanel/children/5/children/ServiceBar",
+    "size": {
+      "hex": "5300000012000000",
+      "ints": [
+        83,
+        18
+      ]
+    }
+  },
+  {
+    "path": "/MainPanel/children/4/children/HeadPanel/children/statusEdit",
+    "location": {
+      "hex": "7200000007000000",
+      "ints": [
+        114,
+        7
+      ]
+    },
+    "size": {
+      "hex": "8c00000014000000",
+      "ints": [
+        140,
+        20
+      ]
+    },
+    "config": "edit"
+  },
+  {
+    "path": "/MainPanel/children/4/children/HeadPanel/children/LabelButton",
+    "config": "MainPanel_StatusButton",
+    "location": {
+      "hex": "3600000006000000",
+      "ints": [
+        54,
+        6
+      ]
+    },
+    "size": {
+      "hex": "2000000016000000",
+      "ints": [
+        32,
+        22
+      ]
+    }
+  },
+  {
+    "path": "/MainPanel/children/4/children/SearchInfo",
+    "location": {
+      "hex": "5100000064000000",
+      "ints": [
+        81,
+        100
+      ]
+    },
+    "size": {
+      "hex": "5000000016000000",
+      "ints": [
+        80,
+        22
+      ]
+    },
+    "config": "MainPanel_SearchContact"
+  },
+  {
+    "path": "/MainPanel/children/4/children/YellowBar",
+    "config": "MainPanel_YellowBar",
+    "location": {
+      "hex": "510000007d000000",
+      "ints": [
+        81,
+        125
+      ]
+    },
+    "size": {
+      "hex": "5000000016000000",
+      "ints": [
+        80,
+        22
+      ]
+    }
+  },
+  {
+    "path": "/MainPanel/children/4/children/YellowBar/children/1"
+  },
+  {
+    "path": "/MainPanel/children/4/children/YellowBar/children/1/children/showAction"
+  },
+  {
+    "path": "/MainPanel/children/4/children/YellowBar/children/1/children/showAction/children/1"
+  },
+  {
+    "path": "/MainPanel/children/4/children/YellowBar/children/1/children/showAction/children/1/children/1"
+  },
+  {
+    "path": "/MainPanel/children/4/children/YellowBar/children/1/children/showAction/children/1/children/2"
+  },
+  {
+    "path": "/MainPanel/children/4/children/YellowBar/children/1/children/hideAction"
+  },
+  {
+    "path": "/MainPanel/children/4/children/YellowBar/children/1/children/hideAction/children/1"
+  },
+  {
+    "path": "/MainPanel/children/4/children/YellowBar/children/1/children/hideAction/children/1/children/1"
+  },
+  {
+    "path": "/MainPanel/children/4/children/YellowBar/children/1/children/hideAction/children/1/children/2"
+  },
+  {
+    "path": "/MainPanel/children/4/children/4",
+    "size": {
+      "hex": "cd00000032000000",
+      "ints": [
+        205,
+        50
+      ]
+    },
+    "location": {
+      "hex": "000000000d010000",
+      "ints": [
+        0,
+        269
+      ]
+    }
+  },
+  {
+    "path": "/MainPanel/children/4/children/4/children/SideBarHideBtn",
+    "size": {
+      "hex": "0f0000000f000000",
+      "ints": [
+        15,
+        15
+      ]
+    },
+    "location": {
+      "hex": "03000000ffffffff",
+      "ints": [
+        3,
+        -1
+      ]
+    }
+  },
+  {
+    "path": "/MainPanel/children/4/children/4/children/SideBarHideBtn/properties/highlightBackground"
+  },
+  {
+    "path": "/MainPanel/children/4/children/4/children/SideBarHideBtn/properties/normalBackground"
+  },
+  {
+    "path": "/MainPanel/children/4/children/4/children/SideBarHideBtn/properties/pushedBackground"
+  },
+  {
+    "path": "/MainPanel/children/4/children/4/children/SideBarHideBtn/properties/highlightBackground2"
+  },
+  {
+    "path": "/MainPanel/children/4/children/4/children/SideBarHideBtn/properties/normalBackground2"
+  },
+  {
+    "path": "/MainPanel/children/4/children/4/children/SideBarHideBtn/properties/pushedBackground2"
+  },
+  {
+    "path": "/MainPanel/children/4/children/4/children/BottomBkg",
+    "size": {
+      "hex": "840000002f000000",
+      "ints": [
+        132,
+        47
+      ]
+    }
+  },
+  {
+    "path": "/MainPanel/children/4/children/4/children/QuickRunBar",
+    "location": {
+      "hex": "2f00000003000000",
+      "ints": [
+        47,
+        3
+      ]
+    },
+    "config": "toolbarH",
+    "size": {
+      "hex": "1800000016000000",
+      "ints": [
+        24,
+        22
+      ]
+    }
+  },
+  {
+    "path": "/MainPanel/children/4/children/4/children/MainMenu",
+    "config": "MainPanel_MainMenuButton",
+    "location": {
+      "hex": "000000000b000000",
+      "ints": [
+        0,
+        11
+      ]
+    },
+    "size": {
+      "hex": "2a0000002a000000",
+      "ints": [
+        42,
+        42
+      ]
+    }
+  },
+  {
+    "path": "/MainPanel/children/4/children/4/children/5",
+    "config": "HorizonLine",
+    "size": {
+      "hex": "8a01000002000000",
+      "ints": [
+        394,
+        2
+      ]
+    },
+    "location": {
+      "hex": "000000001c000000",
+      "ints": [
+        0,
+        28
+      ]
+    }
+  },
+  {
+    "path": "/MainPanel/children/4/children/4/children/MsgManager",
+    "config": "iconbutton",
+    "location": {
+      "hex": "480000001d000000",
+      "ints": [
+        72,
+        29
+      ]
+    },
+    "size": {
+      "hex": "1600000014000000",
+      "ints": [
+        22,
+        20
+      ]
+    }
+  },
+  {
+    "path": "/MainPanel/children/4/children/4/children/Finger_Btn",
+    "config": "iconbutton",
+    "location": {
+      "hex": "5d0000001d000000",
+      "ints": [
+        93,
+        29
+      ]
+    },
+    "size": {
+      "hex": "3900000014000000",
+      "ints": [
+        57,
+        20
+      ]
+    },
+    "text": "$platform:MAINFRAME_FIND"
+  },
+  {
+    "path": "/MainPanel/children/4/children/4/children/SettingButton",
+    "location": {
+      "hex": "2f0000001d000000",
+      "ints": [
+        47,
+        29
+      ]
+    },
+    "config": "iconbutton",
+    "size": {
+      "hex": "1600000014000000",
+      "ints": [
+        22,
+        20
+      ]
+    }
+  },
+  {
+    "path": "/MainPanel/children/4/children/5",
+    "location": {
+      "hex": "da00000070000000",
+      "ints": [
+        218,
+        112
+      ]
+    },
+    "size": {
+      "hex": "5000000016000000",
+      "ints": [
+        80,
+        22
+      ]
+    },
+    "config": "WhiteBkg"
+  },
+  {
+    "path": "/MainPanel/children/4/children/5/children/MainPanelSidebarFrame",
+    "size": {
+      "hex": "20000000d3000000",
+      "ints": [
+        32,
+        211
+      ]
+    },
+    "location": {
+      "hex": "0000000000000000",
+      "ints": [
+        0,
+        0
+      ]
+    },
+    "config": "MainPanelSidebarFrame"
+  },
+  {
+    "path": "/MainPanel/children/4/children/5/children/MainPanelSidebarFrame/properties/background"
+  },
+  {
+    "path": "/MainPanel/children/4/children/5/children/MainPanelSidebarFrame/children/MainPanelSideBar",
+    "location": {
+      "hex": "0000000000000000",
+      "ints": [
+        0,
+        0
+      ]
+    },
+    "size": {
+      "hex": "23000000be000000",
+      "ints": [
+        35,
+        190
+      ]
+    }
+  },
+  {
+    "path": "/MainPanel/children/4/children/5/children/MainPanelSidebarFrame/children/PanelCenter",
+    "size": {
+      "hex": "6400000016000000",
+      "ints": [
+        100,
+        22
+      ]
+    },
+    "config": "iconbutton"
+  },
+  {
+    "path": "/MainPanel/children/4/children/5/children/MainPanelSidebarFrame/children/SideBarSpace",
+    "size": {
+      "hex": "2300000064000000",
+      "ints": [
+        35,
+        100
+      ]
+    }
+  },
+  {
+    "path": "/MainPanel/children/4/children/5/children/Content",
+    "size": {
+      "hex": "6c010000d3000000",
+      "ints": [
+        364,
+        211
+      ]
+    },
+    "location": {
+      "hex": "2000000000000000",
+      "ints": [
+        32,
+        0
+      ]
+    }
+  },
+  {
+    "path": "/MainPanel/children/YellowBarLinkItem"
+  },
+  {
+    "path": "/StatusPromptFrame",
+    "size": {
+      "hex": "ef0000005c000000",
+      "ints": [
+        239,
+        92
+      ]
+    },
+    "location": {
+      "hex": "0000000000000000",
+      "ints": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "path": "/StatusPromptFrame/children/1",
+    "location": {
+      "hex": "0600000009000000",
+      "ints": [
+        6,
+        9
+      ]
+    },
+    "size": {
+      "hex": "300000000d000000",
+      "ints": [
+        48,
+        13
+      ]
+    },
+    "text": "$platform:SoundPrompt"
+  },
+  {
+    "path": "/StatusPromptFrame/children/2",
+    "location": {
+      "hex": "060000001e000000",
+      "ints": [
+        6,
+        30
+      ]
+    },
+    "size": {
+      "hex": "300000000d000000",
+      "ints": [
+        48,
+        13
+      ]
+    },
+    "text": "$platform:PopupNotify"
+  },
+  {
+    "path": "/StatusPromptFrame/children/3",
+    "location": {
+      "hex": "0600000035000000",
+      "ints": [
+        6,
+        53
+      ]
+    },
+    "size": {
+      "hex": "540000000d000000",
+      "ints": [
+        84,
+        13
+      ]
+    },
+    "text": "$platform:MsgNotifyPolicy"
+  },
+  {
+    "path": "/StatusPromptFrame/children/soundType",
+    "location": {
+      "hex": "6500000009000000",
+      "ints": [
+        101,
+        9
+      ]
+    },
+    "size": {
+      "hex": "500000000d000000",
+      "ints": [
+        80,
+        13
+      ]
+    },
+    "text": "$platform:BeOpen"
+  },
+  {
+    "path": "/StatusPromptFrame/children/notifyType",
+    "location": {
+      "hex": "6500000020000000",
+      "ints": [
+        101,
+        32
+      ]
+    },
+    "size": {
+      "hex": "500000000d000000",
+      "ints": [
+        80,
+        13
+      ]
+    },
+    "text": "$platform:BeOpen"
+  },
+  {
+    "path": "/StatusPromptFrame/children/msgType",
+    "location": {
+      "hex": "6500000035000000",
+      "ints": [
+        101,
+        53
+      ]
+    },
+    "size": {
+      "hex": "500000000d000000",
+      "ints": [
+        80,
+        13
+      ]
+    },
+    "text": "$platform:BeOpen"
+  },
+  {
+    "path": "/ContactPanel",
+    "size": {
+      "hex": "2c0100002c010000",
+      "ints": [
+        300,
+        300
+      ]
+    },
+    "config": "ContactPanel"
+  },
+  {
+    "path": "/ContactPanel/children/1",
+    "size": {
+      "hex": "640000001a000000",
+      "ints": [
+        100,
+        26
+      ]
+    }
+  },
+  {
+    "path": "/ContactPanel/children/1/children/BussinessToolBar",
+    "location": {
+      "hex": "0000000000000000",
+      "ints": [
+        0,
+        0
+      ]
+    },
+    "size": {
+      "hex": "2c0100001b000000",
+      "ints": [
+        300,
+        27
+      ]
+    }
+  },
+  {
+    "path": "/ContactPanel/children/1/children/BussinessToolBar/properties/background"
+  },
+  {
+    "path": "/ContactPanel/children/1/children/BussinessToolBar/children/ContactTabButton",
+    "location": {
+      "hex": "0000000000000000",
+      "ints": [
+        0,
+        0
+      ]
+    },
+    "size": {
+      "hex": "500000001e000000",
+      "ints": [
+        80,
+        30
+      ]
+    },
+    "config": "MainPanel_TabButtonBaseEx"
+  },
+  {
+    "path": "/ContactPanel/children/1/children/BussinessToolBar/children/ContactTabButton/properties/logoDraw",
+    "config": "MainPanelTabButton_Contact"
+  },
+  {
+    "path": "/ContactPanel/children/1/children/BussinessToolBar/children/GroupTabButton",
+    "location": {
+      "hex": "4f00000000000000",
+      "ints": [
+        79,
+        0
+      ]
+    },
+    "size": {
+      "hex": "500000001e000000",
+      "ints": [
+        80,
+        30
+      ]
+    },
+    "config": "MainPanel_TabButtonBaseEx"
+  },
+  {
+    "path": "/ContactPanel/children/1/children/BussinessToolBar/children/GroupTabButton/properties/logoDraw",
+    "config": "MainPanelTabButton_Group_UnSel"
+  },
+  {
+    "path": "/ContactPanel/children/1/children/BussinessToolBar/children/RecentTabButton",
+    "location": {
+      "hex": "9e00000000000000",
+      "ints": [
+        158,
+        0
+      ]
+    },
+    "size": {
+      "hex": "500000001e000000",
+      "ints": [
+        80,
+        30
+      ]
+    },
+    "config": "MainPanel_TabButtonBaseEx"
+  },
+  {
+    "path": "/ContactPanel/children/1/children/BussinessToolBar/children/RecentTabButton/properties/logoDraw",
+    "config": "MainPanelTabButton_Recent_UnSel"
+  },
+  {
+    "path": "/ContactPanel/children/1/children/PanelContainer",
+    "location": {
+      "hex": "000000006b000000",
+      "ints": [
+        0,
+        107
+      ]
+    },
+    "size": {
+      "hex": "f300000039010000",
+      "ints": [
+        243,
+        313
+      ]
+    }
+  },
+  {
+    "path": "/MainPanelHeadRightButtonMenu"
+  },
+  {
+    "path": "/MainPanelHeadRightButtonMenu/children/110",
+    "text": "$platform:IDS_Modify_Profile"
+  },
+  {
+    "path": "/MainPanelHeadRightButtonMenu/children/111",
+    "text": "$platform:IDS_Modify_Head"
+  },
+  {
+    "path": "/MainPanelHeadRightButtonMenu/children/112",
+    "text": "$platform:IDS_Modify_Setting"
+  },
+  {
+    "path": "/AuthErrDlg",
+    "config": "window",
+    "location": {
+      "hex": "0a0000000a000000",
+      "ints": [
+        10,
+        10
+      ]
+    },
+    "size": {
+      "hex": "510100009b000000",
+      "ints": [
+        337,
+        155
+      ]
+    }
+  },
+  {
+    "path": "/AuthErrDlg/children/1",
+    "size": {
+      "hex": "2800000028000000",
+      "ints": [
+        40,
+        40
+      ]
+    },
+    "location": {
+      "hex": "0d00000014000000",
+      "ints": [
+        13,
+        20
+      ]
+    }
+  },
+  {
+    "path": "/AuthErrDlg/children/Ok_Btn",
+    "location": {
+      "hex": "a30000009b000000",
+      "ints": [
+        163,
+        155
+      ]
+    },
+    "size": {
+      "hex": "4500000014000000",
+      "ints": [
+        69,
+        20
+      ]
+    },
+    "config": "button",
+    "text": "$platform:SYS_MESSAGEBOX_OK"
+  },
+  {
+    "path": "/AuthErrDlg/children/3",
+    "location": {
+      "hex": "3a00000013000000",
+      "ints": [
+        58,
+        19
+      ]
+    },
+    "size": {
+      "hex": "f300000013000000",
+      "ints": [
+        243,
+        19
+      ]
+    }
+  },
+  {
+    "path": "/AuthErrDlg/children/3/children/strErrorMsg",
+    "location": {
+      "hex": "4200000021000000",
+      "ints": [
+        66,
+        33
+      ]
+    },
+    "size": {
+      "hex": "f300000010000000",
+      "ints": [
+        243,
+        16
+      ]
+    },
+    "config": "richstatic"
+  },
+  {
+    "path": "/AuthErrDlg/children/3/children/KnowMore",
+    "location": {
+      "hex": "0000000016000000",
+      "ints": [
+        0,
+        22
+      ]
+    },
+    "size": {
+      "hex": "4b00000014000000",
+      "ints": [
+        75,
+        20
+      ]
+    },
+    "config": "LinkStaticAlwayUnderLine",
+    "text": "$platform:KnowMore"
+  },
+  {
+    "path": "/AuthErrDlg/children/updateNumber",
+    "location": {
+      "hex": "050000008f000000",
+      "ints": [
+        5,
+        143
+      ]
+    },
+    "size": {
+      "hex": "6900000014000000",
+      "ints": [
+        105,
+        20
+      ]
+    },
+    "config": "LinkStaticAlwayUnderLine",
+    "text": "$platform:UpdateToNumber"
+  },
+  {
+    "path": "/AuthSettingDlg",
+    "config": "window",
+    "location": {
+      "hex": "0a0000000a000000",
+      "ints": [
+        10,
+        10
+      ]
+    },
+    "size": {
+      "hex": "40010000a5000000",
+      "ints": [
+        320,
+        165
+      ]
+    }
+  },
+  {
+    "path": "/AuthSettingDlg/children/Prompt_Rs",
+    "location": {
+      "hex": "410000001e000000",
+      "ints": [
+        65,
+        30
+      ]
+    },
+    "size": {
+      "hex": "e900000010000000",
+      "ints": [
+        233,
+        16
+      ]
+    },
+    "text": ""
+  },
+  {
+    "path": "/AuthSettingDlg/children/2",
+    "size": {
+      "hex": "2800000028000000",
+      "ints": [
+        40,
+        40
+      ]
+    },
+    "location": {
+      "hex": "0f00000019000000",
+      "ints": [
+        15,
+        25
+      ]
+    }
+  },
+  {
+    "path": "/AuthSettingDlg/children/Ok_Btn",
+    "location": {
+      "hex": "a30000009b000000",
+      "ints": [
+        163,
+        155
+      ]
+    },
+    "size": {
+      "hex": "4500000014000000",
+      "ints": [
+        69,
+        20
+      ]
+    },
+    "config": "button",
+    "text": "$platform:SYS_MESSAGEBOX_OK"
+  },
+  {
+    "path": "/AuthSettingDlg/children/CheckNotTips",
+    "location": {
+      "hex": "0500000099000000",
+      "ints": [
+        5,
+        153
+      ]
+    },
+    "size": {
+      "hex": "6e00000016000000",
+      "ints": [
+        110,
+        22
+      ]
+    },
+    "config": "checkbutton",
+    "text": "$platform:Button_TipNotTips"
+  },
+  {
+    "path": "/DisastorRecover",
+    "size": {
+      "hex": "54010000a8000000",
+      "ints": [
+        340,
+        168
+      ]
+    },
+    "location": {
+      "hex": "3200000032000000",
+      "ints": [
+        50,
+        50
+      ]
+    },
+    "config": "window"
+  },
+  {
+    "path": "/DisastorRecover/children/LoginPrompt_Is",
+    "location": {
+      "hex": "0d0000000f000000",
+      "ints": [
+        13,
+        15
+      ]
+    }
+  },
+  {
+    "path": "/DisastorRecover/children/Prompt_Re",
+    "location": {
+      "hex": "3e00000012000000",
+      "ints": [
+        62,
+        18
+      ]
+    },
+    "size": {
+      "hex": "020100003f000000",
+      "ints": [
+        258,
+        63
+      ]
+    }
+  },
+  {
+    "path": "/NewErrorWnd",
+    "config": "window",
+    "location": {
+      "hex": "0000000000000000",
+      "ints": [
+        0,
+        0
+      ]
+    },
+    "size": {
+      "hex": "54010000dc000000",
+      "ints": [
+        340,
+        220
+      ]
+    }
+  },
+  {
+    "path": "/NewErrorWnd/children/errIcon",
+    "location": {
+      "hex": "0000000000000000",
+      "ints": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "path": "/NewErrorWnd/children/ErrorText",
+    "location": {
+      "hex": "1c00000043000000",
+      "ints": [
+        28,
+        67
+      ]
+    },
+    "text": "$platform:FaceRoam_Info_Text",
+    "size": {
+      "hex": "1501000040000000",
+      "ints": [
+        277,
+        64
+      ]
+    }
+  },
+  {
+    "path": "/NewErrorWnd/children/OpenVip",
+    "location": {
+      "hex": "b7000000c1000000",
+      "ints": [
+        183,
+        193
+      ]
+    },
+    "size": {
+      "hex": "4600000015000000",
+      "ints": [
+        70,
+        21
+      ]
+    },
+    "text": "$platform:Button_ClickInst_OpenVip",
+    "config": "defaultbutton"
+  },
+  {
+    "path": "/NewErrorWnd/children/ErrCancel",
+    "location": {
+      "hex": "05010000c1000000",
+      "ints": [
+        261,
+        193
+      ]
+    },
+    "size": {
+      "hex": "4600000015000000",
+      "ints": [
+        70,
+        21
+      ]
+    },
+    "text": "$platform:Btn_FaceEdit_Cancel",
+    "config": "defaultbutton"
+  },
+  {
+    "path": "/NewErrorWnd/children/ViewDetails",
+    "location": {
+      "hex": "1c00000072000000",
+      "ints": [
+        28,
+        114
+      ]
+    },
+    "config": "LinkStatic",
+    "text": "$platform:VipPre_Info_KnowMore"
+  },
+  {
+    "path": "/NewErrorWnd/children/ToBeingVip",
+    "location": {
+      "hex": "7000000072000000",
+      "ints": [
+        112,
+        114
+      ]
+    },
+    "config": "LinkStatic",
+    "text": "$platform:ToBeingVip_ThreeReasons"
+  }
+]
